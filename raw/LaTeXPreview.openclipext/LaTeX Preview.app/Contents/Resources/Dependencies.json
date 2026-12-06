@@ -1,0 +1,176 @@
+{
+  "packages": {
+    "\\begin{aligned}": [
+      "amsmath"
+    ],
+    "\\begin{alignedat}": [
+      "amsmath"
+    ],
+    "\\begin{align}": [
+      "amsmath"
+    ],
+    "\\begin{align*}": [
+      "amsmath"
+    ],
+    "\\begin{gather}": [
+      "amsmath"
+    ],
+    "\\begin{gather*}": [
+      "amsmath"
+    ],
+    "\\begin{multline}": [
+      "amsmath"
+    ],
+    "\\begin{split}": [
+      "amsmath"
+    ],
+    "\\begin{cases}": [
+      "amsmath"
+    ],
+    "\\begin{pmatrix}": [
+      "amsmath"
+    ],
+    "\\begin{bmatrix}": [
+      "amsmath"
+    ],
+    "\\text": [
+      "amsmath"
+    ],
+    "\\eqref": [
+      "amsmath"
+    ],
+    "\\dfrac": [
+      "amsmath"
+    ],
+    "\\mathbb": [
+      "amssymb"
+    ],
+    "\\varnothing": [
+      "amssymb"
+    ],
+    "\\defeq": [
+      "mathtools"
+    ],
+    "\\coloneqq": [
+      "mathtools"
+    ],
+    "\\mathclap": [
+      "mathtools"
+    ],
+    "\\begin{dcases}": [
+      "mathtools"
+    ],
+    "\\bm": [
+      "bm"
+    ],
+    "\\mathscr": [
+      "mathrsfs"
+    ],
+    "\\SI": [
+      "siunitx"
+    ],
+    "\\qty": [
+      "siunitx"
+    ],
+    "\\num": [
+      "siunitx"
+    ],
+    "\\unit": [
+      "siunitx"
+    ],
+    "\\ce": [
+      "mhchem"
+    ],
+    "\\pu": [
+      "mhchem"
+    ],
+    "\\begin{tikzpicture}": [
+      "tikz"
+    ],
+    "\\tikz": [
+      "tikz"
+    ],
+    "\\usetikzlibrary": [
+      "tikz"
+    ],
+    "\\begin{axis}": [
+      "pgfplots"
+    ],
+    "\\includegraphics": [
+      "graphicx"
+    ],
+    "\\resizebox": [
+      "graphicx"
+    ],
+    "\\textcolor": [
+      "xcolor"
+    ],
+    "\\definecolor": [
+      "xcolor"
+    ],
+    "\\color": [
+      "xcolor"
+    ],
+    "\\toprule": [
+      "booktabs"
+    ],
+    "\\midrule": [
+      "booktabs"
+    ],
+    "\\bottomrule": [
+      "booktabs"
+    ],
+    "\\multirow": [
+      "multirow"
+    ],
+    "\\begin{tabularx}": [
+      "tabularx"
+    ],
+    "\\begin{longtable}": [
+      "longtable"
+    ],
+    "\\cref": [
+      "hyperref",
+      "cleveref"
+    ],
+    "\\Cref": [
+      "hyperref",
+      "cleveref"
+    ],
+    "\\href": [
+      "hyperref"
+    ],
+    "\\url": [
+      "hyperref"
+    ],
+    "\\SIrange": [
+      "siunitx"
+    ],
+    "\\begin{algorithmic}": [
+      "algpseudocode"
+    ],
+    "\\begin{algorithm}": [
+      "algorithm"
+    ],
+    "\\begin{lstlisting}": [
+      "listings"
+    ],
+    "\\begin{forest}": [
+      "forest"
+    ],
+    "\\ch": [
+      "chemformula"
+    ],
+    "\\xrightarrow": [
+      "amsmath"
+    ],
+    "\\ubb": [
+      "amsmath"
+    ]
+  },
+  "definitions": {
+    "\\defeq": "\\providecommand{\\defeq}{\\mathrel{\\coloneqq}}",
+    "\\ubb": "\\providecommand{\\ubb}[2]{\\underbrace{#1}_{\\text{#2}}}",
+    "\\eqref": "\\AtBeginDocument{\\let\\latexprevieweqref\\eqref\\renewcommand{\\eqref}[1]{\\ifcsname r@#1\\endcsname\\latexprevieweqref{#1}\\else\\textnormal{[UND]}\\fi}}"
+  }
+}

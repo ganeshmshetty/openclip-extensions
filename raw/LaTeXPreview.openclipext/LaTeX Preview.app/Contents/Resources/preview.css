@@ -1,0 +1,23 @@
+:root { color-scheme: light dark; }
+body {
+  margin: 0;
+  color: CanvasText;
+  background: Canvas;
+  font: 16px/1.65 -apple-system, system-ui, sans-serif;
+}
+main {
+  padding: 20px 24px;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
+.katex { white-space: nowrap; }
+.katex-display {
+  overflow-x: auto;
+  overflow-y: hidden;
+  padding: 5px 2px 9px;
+}
+.katex-display > .katex { display: inline-block; min-width: 100%; }
+.error {
+  color: light-dark(#a12820, #ffaba3);
+  font-family: ui-monospace, monospace;
+}
