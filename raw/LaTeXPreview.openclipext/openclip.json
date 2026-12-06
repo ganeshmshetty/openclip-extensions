@@ -3,7 +3,7 @@
   "name": { "en": "LaTeX Preview" },
   "description": { "en": "Preview selected LaTeX equations and documents in a scrollable floating window." },
   "version": "1.0.0",
-  "releaseNotes": "Initial release with the floating LaTeX viewer and Tectonic support.",
+  "releaseNotes": "Initial release with a floating LaTeX viewer and bundled Tectonic for PDF previews.",
   "minOpenClipVersion": "1.1.0",
   "author": "AMR-aa1405465",
   "keywords": ["latex", "math", "equation", "tex"],
