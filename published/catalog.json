@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-10T07:47:49Z",
+  "updatedAt": "2026-12-10T10:28:42Z",
   "extensions": [
     {
       "id": "com.openclip.alternatingcase",
@@ -722,11 +722,11 @@
       "description": "Highlight the selected text with the frontmost app's own shortcut.",
       "author": "thanhqtran",
       "icon": "icon.svg",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "downloadCount": 0,
-      "downloadURL": "https://github.com/ganeshmshetty/openclip-extensions/releases/download/com.openclip.highlight@1.0.0/Highlight.openclipext.zip",
+      "downloadURL": "https://github.com/ganeshmshetty/openclip-extensions/releases/download/com.openclip.highlight@1.0.1/Highlight.openclipext.zip",
       "iconURL": "https://cdn.jsdelivr.net/gh/ganeshmshetty/openclip-extensions@main/published/icons/com.openclip.highlight.svg",
-      "publishedAt": "2026-12-10T13:17:23+05:30",
+      "publishedAt": "2026-12-10T15:58:23+05:30",
       "addedAt": "2026-12-10T13:17:23+05:30"
     },
     {
