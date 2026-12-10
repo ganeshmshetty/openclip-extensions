@@ -7,8 +7,8 @@
     "ja": "ハイライト",
     "fr": "Surligner"
   },
-  "version": "1.0.0",
-  "releaseNotes": "Initial release.",
+  "version": "1.0.1",
+  "releaseNotes": "Highlighter icon.",
   "minOpenClipVersion": "1.1.0",
   "author": "thanhqtran",
   "description": {
@@ -18,7 +18,14 @@
     "ja": "最前面のアプリのショートカットで選択したテキストをハイライトします。",
     "fr": "Surligne le texte sélectionné avec le raccourci de l'application active."
   },
-  "keywords": ["highlight", "annotate", "pdf", "skim", "preview", "notes"],
+  "keywords": [
+    "highlight",
+    "annotate",
+    "pdf",
+    "skim",
+    "preview",
+    "notes"
+  ],
   "actions": [
     {
       "title": {
@@ -97,7 +104,10 @@
       "type": "keypress",
       "keyPress": "shift+command+u",
       "requirements": {
-        "apps": ["pro.writer.mac", "net.ia.presenter"],
+        "apps": [
+          "pro.writer.mac",
+          "net.ia.presenter"
+        ],
         "appsMode": "allow"
       }
     },
@@ -113,7 +123,10 @@
       "type": "keypress",
       "keyPress": "option+shift+command+1",
       "requirements": {
-        "apps": ["com.smileonmymac.PDFpen", "com.smileonmymac.PDFpenPro"],
+        "apps": [
+          "com.smileonmymac.PDFpen",
+          "com.smileonmymac.PDFpenPro"
+        ],
         "appsMode": "allow"
       }
     },
@@ -129,7 +142,9 @@
       "type": "keypress",
       "keyPress": "shift+command+e",
       "requirements": {
-        "apps": ["com.apple.Notes"],
+        "apps": [
+          "com.apple.Notes"
+        ],
         "appsMode": "allow"
       }
     }
