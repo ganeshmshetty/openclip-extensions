@@ -1,0 +1,137 @@
+{
+  "identifier": "com.openclip.highlight",
+  "name": {
+    "en": "Highlight",
+    "zh-Hans": "高亮",
+    "zh-Hant": "高亮",
+    "ja": "ハイライト",
+    "fr": "Surligner"
+  },
+  "version": "1.0.0",
+  "releaseNotes": "Initial release.",
+  "minOpenClipVersion": "1.1.0",
+  "author": "thanhqtran",
+  "description": {
+    "en": "Highlight the selected text with the frontmost app's own shortcut.",
+    "zh-Hans": "使用当前应用自带的快捷键高亮所选文本。",
+    "zh-Hant": "使用目前應用程式內建的快速鍵醒目提示選取的文字。",
+    "ja": "最前面のアプリのショートカットで選択したテキストをハイライトします。",
+    "fr": "Surligne le texte sélectionné avec le raccourci de l'application active."
+  },
+  "keywords": ["highlight", "annotate", "pdf", "skim", "preview", "notes"],
+  "actions": [
+    {
+      "title": {
+        "en": "Highlight",
+        "zh-Hans": "高亮",
+        "zh-Hant": "高亮",
+        "ja": "ハイライト",
+        "fr": "Surligner"
+      },
+      "icon": "icon.svg",
+      "type": "keypress",
+      "keyPress": "control+command+h",
+      "requirements": {
+        "apps": [
+          "com.apple.Preview",
+          "com.readdle.PDFExpert-Mac",
+          "net.sourceforge.skim-app.skim",
+          "com.evernote.Evernote",
+          "md.obsidian",
+          "com.ngocluu.goodlinks"
+        ],
+        "appsMode": "allow"
+      }
+    },
+    {
+      "title": {
+        "en": "Highlight",
+        "zh-Hans": "高亮",
+        "zh-Hant": "高亮",
+        "ja": "ハイライト",
+        "fr": "Surligner"
+      },
+      "icon": "icon.svg",
+      "type": "keypress",
+      "keyPress": "shift+command+h",
+      "requirements": {
+        "apps": [
+          "com.apple.iWork.Pages",
+          "com.literatureandlatte.scrivener2",
+          "com.literatureandlatte.scrivener3",
+          "com.electron.logseq"
+        ],
+        "appsMode": "allow"
+      }
+    },
+    {
+      "title": {
+        "en": "Highlight",
+        "zh-Hans": "高亮",
+        "zh-Hant": "高亮",
+        "ja": "ハイライト",
+        "fr": "Surligner"
+      },
+      "icon": "icon.svg",
+      "type": "keypress",
+      "keyPress": "shift+command+l",
+      "requirements": {
+        "apps": [
+          "com.Alternote",
+          "com.devon-technologies.thinkpro2",
+          "com.devon-technologies.think3",
+          "com.devon-technologies.think"
+        ],
+        "appsMode": "allow"
+      }
+    },
+    {
+      "title": {
+        "en": "Highlight",
+        "zh-Hans": "高亮",
+        "zh-Hant": "高亮",
+        "ja": "ハイライト",
+        "fr": "Surligner"
+      },
+      "icon": "icon.svg",
+      "type": "keypress",
+      "keyPress": "shift+command+u",
+      "requirements": {
+        "apps": ["pro.writer.mac", "net.ia.presenter"],
+        "appsMode": "allow"
+      }
+    },
+    {
+      "title": {
+        "en": "Highlight",
+        "zh-Hans": "高亮",
+        "zh-Hant": "高亮",
+        "ja": "ハイライト",
+        "fr": "Surligner"
+      },
+      "icon": "icon.svg",
+      "type": "keypress",
+      "keyPress": "option+shift+command+1",
+      "requirements": {
+        "apps": ["com.smileonmymac.PDFpen", "com.smileonmymac.PDFpenPro"],
+        "appsMode": "allow"
+      }
+    },
+    {
+      "title": {
+        "en": "Highlight",
+        "zh-Hans": "高亮",
+        "zh-Hant": "高亮",
+        "ja": "ハイライト",
+        "fr": "Surligner"
+      },
+      "icon": "icon.svg",
+      "type": "keypress",
+      "keyPress": "shift+command+e",
+      "requirements": {
+        "apps": ["com.apple.Notes"],
+        "appsMode": "allow"
+      }
+    }
+  ]
+}
