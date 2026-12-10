@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-10T10:28:42Z",
+  "updatedAt": "2026-12-10T11:13:45Z",
   "extensions": [
     {
       "id": "com.openclip.alternatingcase",
@@ -1811,14 +1811,14 @@
     {
       "id": "com.openclip.underscore",
       "name": "Underscore",
-      "description": "Replace spaces with underscores.",
+      "description": "Replace spaces with underscores, and vice versa.",
       "author": "OpenClip Team",
       "icon": "icon.svg",
-      "version": "1.1.0",
+      "version": "1.2.0",
       "downloadCount": 118,
-      "downloadURL": "https://github.com/ganeshmshetty/openclip-extensions/releases/download/com.openclip.underscore@1.1.0/Underscore.openclipext.zip",
+      "downloadURL": "https://github.com/ganeshmshetty/openclip-extensions/releases/download/com.openclip.underscore@1.2.0/Underscore.openclipext.zip",
       "iconURL": "https://cdn.jsdelivr.net/gh/ganeshmshetty/openclip-extensions@main/published/icons/com.openclip.underscore.svg",
-      "publishedAt": "2026-09-24T23:46:29+05:30",
+      "publishedAt": "2026-12-10T16:43:27+05:30",
       "addedAt": "2026-08-20T21:44:44+05:30"
     },
     {
