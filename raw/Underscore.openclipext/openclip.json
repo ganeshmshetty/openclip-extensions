@@ -7,15 +7,15 @@
     "ja": "アンダースコア置換",
     "fr": "Soulignement de mots"
   },
-  "version": "1.1.0",
+  "version": "1.2.0",
   "minOpenClipVersion": "1.0.0",
   "author": "OpenClip Team",
   "description": {
-    "en": "Replace spaces with underscores.",
-    "zh-Hans": "将选中文本中的所有空格替换为下划线。",
-    "zh-Hant": "將選取文字中的所有空格替換為底線。",
-    "ja": "スペースをアンダースコア（_）に置き換えます。",
-    "fr": "Remplace les espaces par des tirets bas (underscores)."
+    "en": "Replace spaces with underscores, and vice versa.",
+    "zh-Hans": "在空格与下划线之间互相转换。",
+    "zh-Hant": "在空格與底線之間互相轉換。",
+    "ja": "スペースとアンダースコアを相互に変換します。",
+    "fr": "Remplace les espaces par des tirets bas, et inversement."
   },
   "action": {
     "title": {
@@ -29,5 +29,6 @@
     "type": "javascript",
     "script": "main.js",
     "output": "text"
-  }
+  },
+  "releaseNotes": "Converts both ways and uses a new icon. Contributed by @rogercrocha."
 }
