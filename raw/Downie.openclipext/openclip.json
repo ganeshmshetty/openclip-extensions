@@ -1,0 +1,50 @@
+{
+  "identifier": "com.openclip.downie",
+  "name": {
+    "en": "Downie",
+    "zh-Hans": "Downie",
+    "zh-Hant": "Downie",
+    "ja": "Downie",
+    "fr": "Downie"
+  },
+  "version": "1.0.0",
+  "releaseNotes": "Initial release: send selected HTTP/HTTPS links to Downie for video and audio downloading.",
+  "minOpenClipVersion": "1.1.0",
+  "author": "OpenClip Team",
+  "description": {
+    "en": "Download video or audio from selected links using Downie.",
+    "zh-Hans": "使用 Downie 从选中的链接下载视频或音频。",
+    "zh-Hant": "使用 Downie 從選取的連結下載影片或音訊。",
+    "ja": "選択したリンクから Downie を使って動画や音声をダウンロードします。",
+    "fr": "Téléchargez la vidéo ou l'audio des liens sélectionnés avec Downie."
+  },
+  "keywords": [
+    "downie",
+    "video",
+    "download",
+    "youtube",
+    "media",
+    "audio",
+    "link",
+    "url",
+    "下载",
+    "動画"
+  ],
+  "action": {
+    "id": "open",
+    "title": {
+      "en": "Downie",
+      "zh-Hans": "Downie",
+      "zh-Hant": "Downie",
+      "ja": "Downie",
+      "fr": "Downie"
+    },
+    "icon": "icon.svg",
+    "type": "shell",
+    "script": "open.sh",
+    "output": "none",
+    "requirements": {
+      "regex": "https?://[^\\s/?#<>\"]+"
+    }
+  }
+}
