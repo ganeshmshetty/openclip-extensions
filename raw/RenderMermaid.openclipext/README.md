@@ -1,6 +1,6 @@
 # Render Mermaid
 
-Turn selected Mermaid code into an SVG or PNG diagram using [Pele](https://pele.run/). Rendering happens entirely on your Mac, with no account, API key, or network connection required.
+Turn selected Mermaid code into an SVG or PNG diagram using official [Mermaid](https://mermaid.js.org/) (`13.0.0`). Rendering happens entirely on your Mac, with no account, API key, or network connection required.
 
 Select raw Mermaid code or a complete fenced `mermaid` block, open OpenClip, and choose **Render Mermaid**. The result card lets you preview, copy, save, or open the diagram. Right-click or Shift-click the action to copy the diagram file immediately.
 
@@ -25,10 +25,10 @@ flowchart LR
   B --> C[SVG diagram]
 ```
 
-Supports Pele's built-in diagram types, including flowcharts, sequences, class diagrams, state diagrams, Gantt charts, and pie charts. Exports use fixed colors for use in other apps. Colors set explicitly in Mermaid code override the theme. External images and clickable links are disabled. Invalid code shows an error instead of producing a file.
+Supports all 34 built-in Mermaid 13 diagram types, including flowcharts, sequence diagrams, class diagrams, state diagrams, ER diagrams, Gantt charts, pie charts, mindmaps, C4 diagrams, and architecture diagrams. Exports use fixed colors for use in other apps. Colors set explicitly in Mermaid code override the theme. External images and clickable links are disabled. Invalid code shows an error instead of producing a file.
 
-Requires **OpenClip 1.7.0 or later**. Pele is bundled; PNG conversion uses macOS's built-in image APIs. Node.js and additional tools are not needed to use this extension. The defaults work without configuration.
+Requires **OpenClip 1.7.0 or later**. Mermaid 13 is bundled; PNG conversion uses macOS's built-in image APIs. Node.js and additional tools are not needed to use this extension. The defaults work without configuration.
 
-Powered by [Pele](https://github.com/obsidianmd/pele), distributed under the MIT license. Third-party license notices are included in the package.
+Powered by [Mermaid](https://github.com/mermaid-js/mermaid), distributed under the MIT license. Third-party license notices are included in the package.
 
 The icon is a monochrome adaptation of the [Mermaid logo](https://mermaid.js.org/favicon.svg), with its MIT license included in the package.

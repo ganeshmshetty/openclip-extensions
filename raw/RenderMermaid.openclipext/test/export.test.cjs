@@ -67,9 +67,9 @@ test('native PNG export supports dark themes and transparency', { skip: process.
       assert.equal(color.alpha, 0);
     } else {
       assert.equal(color.alpha, 1);
-      assert.ok(Math.abs(color.red - 16 / 255) < 0.01);
-      assert.ok(Math.abs(color.green - 15 / 255) < 0.01);
-      assert.ok(Math.abs(color.blue - 15 / 255) < 0.01);
+      assert.ok(Math.abs(color.red - 19 / 255) < 0.01);
+      assert.ok(Math.abs(color.green - 20 / 255) < 0.01);
+      assert.ok(Math.abs(color.blue - 31 / 255) < 0.01);
     }
   }
 });
