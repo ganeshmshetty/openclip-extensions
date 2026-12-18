@@ -57,6 +57,9 @@ test('preserves Unicode labels and CSS-looking label text', async () => {
   assert.match(svg, /你好 café 🚀/);
   assert.match(svg, /var\(--_fg\)/);
   assert.match(svg, /終わり/);
+  assert.doesNotMatch(svg, /<tspan\b[^>]*\b(?:x|y)=/);
+  assert.match(svg, /<text\b[^>]*\bx="0"[^>]*\by="[^"]+"[^>]*>你好 café 🚀<\/text>/);
+  assert.match(svg, /<text\b[^>]*\bx="0"[^>]*\by="[^"]+"[^>]*>var\(--_fg\)<\/text>/);
 });
 
 test('secondary click copies the SVG file', async () => {

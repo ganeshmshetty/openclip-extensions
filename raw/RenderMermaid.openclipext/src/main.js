@@ -22,12 +22,46 @@ function viewBoxRect(svg, width, height) {
   return { x: 0, y: 0, width, height };
 }
 
+function splitMultilineTspans(svg) {
+  // macOS CoreSVG (NSImage) ignores x/y positioning on <tspan> elements and renders
+  // all lines sequentially on a single baseline; lift each positioned <tspan> into <text>.
+  return svg.replace(/<text([^>]*)>([\s\S]*?)<\/text>/g, (full, textAttrs, inner) => {
+    if (!/<tspan\b[^>]*\b(?:x|y)=/.test(inner)) return full;
+    const tokens = inner.match(/<tspan\b[^>]*>[\s\S]*?<\/tspan>|<tspan\b[^>]*\/>/g);
+    if (!tokens || tokens.join('') !== inner) return full;
+
+    const textX = textAttrs.match(/\bx="([^"]*)"/);
+    const textY = textAttrs.match(/\by="([^"]*)"/);
+    const lines = [];
+    for (const token of tokens) {
+      const openMatch = token.match(/^<tspan\b([^>]*)>([\s\S]*)<\/tspan>$/);
+      const selfMatch = openMatch ? null : token.match(/^<tspan\b([^>]*)\/>$/);
+      const spanAttrs = openMatch ? openMatch[1] : selfMatch[1];
+      const spanBody = openMatch ? openMatch[2] : '';
+      if (/\b(?:x|y)=/.test(spanAttrs) || lines.length === 0) {
+        let attrs = spanAttrs;
+        if (!/\bx=/.test(attrs) && textX) attrs += ` x="${textX[1]}"`;
+        if (!/\by=/.test(attrs) && textY) attrs += ` y="${textY[1]}"`;
+        lines.push({ attrs, body: spanBody });
+      } else {
+        lines[lines.length - 1].body += `<tspan${spanAttrs}>${spanBody}</tspan>`;
+      }
+    }
+    if (lines.length === 0) return full;
+
+    const groupAttrs = textAttrs.replace(/\s+\b(?:x|y)="[^"]*"/g, '');
+    const texts = lines.map(line => `<text${line.attrs}>${line.body}</text>`).join('');
+    return `<g${groupAttrs}>${texts}</g>`;
+  });
+}
+
 function portableSVG(svg, width, height, options) {
-  if (options.transparent === 'true') return svg;
+  const fixedText = splitMultilineTspans(svg);
+  if (options.transparent === 'true') return fixedText;
   const dark = options.theme === 'dark';
-  const box = viewBoxRect(svg, width, height);
+  const box = viewBoxRect(fixedText, width, height);
   const fill = dark ? '#13141f' : '#ffffff';
-  return svg.replace(
+  return fixedText.replace(
     /^(<svg\b[^>]*>)/,
     `$1<rect x="${box.x}" y="${box.y}" width="${box.width}" height="${box.height}" fill="${fill}"/>`
   );
