@@ -1,4 +1,5 @@
 ObjC.import('AppKit');
+ObjC.import('JavaScriptCore');
 
 function environment(key) {
   return ObjC.unwrap($.NSProcessInfo.processInfo.environment.objectForKey(key)) || '';
@@ -29,6 +30,45 @@ function pngData(payload, scale) {
   return ObjC.unwrap(png.base64EncodedStringWithOptions(0));
 }
 
+function runAction(bundlePath, selection, options, language) {
+  const bundle = $.NSString.stringWithContentsOfFileEncodingError(bundlePath, $.NSUTF8StringEncoding, null);
+  if (bundle.isNil()) throw new Error('Could not load the bundled Mermaid renderer.');
+  const ctx = $.JSContext.alloc.init;
+  ctx.evaluateScript('var module = { exports: {} }, exports = module.exports;');
+  ctx.evaluateScript(bundle);
+  if (!ctx.exception.isNil()) {
+    throw new Error(ObjC.unwrap(ctx.exception.toString));
+  }
+  ctx.setObjectForKeyedSubscript($(JSON.stringify({ selection, options, language })), $('__openclipInputJSON'));
+  // JSContext drains Promise microtasks before evaluateScript returns, unlike top-level JXA.
+  ctx.evaluateScript(`
+    var __openclipInput = JSON.parse(__openclipInputJSON);
+    var __openclipResult = null;
+    var __openclipError = null;
+    var openclip = {
+      input: { isSecondaryClick: false },
+      i18n: function(strings) { return strings[__openclipInput.language] || strings.en; },
+      file: function(payload) { __openclipResult = Object.assign({ type: 'file' }, payload); },
+      toast: function(message, style) { __openclipResult = { type: 'toast', message: message, style: style }; }
+    };
+    try {
+      Promise.resolve(module.exports(__openclipInput.selection, __openclipInput.options)).catch(function(error) {
+        __openclipError = error && error.message ? String(error.message) : String(error);
+      });
+    } catch (error) {
+      __openclipError = error && error.message ? String(error.message) : String(error);
+    }
+  `);
+  if (!ctx.exception.isNil()) {
+    throw new Error(ObjC.unwrap(ctx.exception.toString));
+  }
+  const errMsg = ObjC.unwrap(ctx.evaluateScript('__openclipError').toObject);
+  if (errMsg) throw new Error(errMsg);
+  const resultJSON = ObjC.unwrap(ctx.evaluateScript('__openclipResult ? JSON.stringify(__openclipResult) : ""').toObject);
+  if (!resultJSON) throw new Error('The renderer returned no result.');
+  return JSON.parse(resultJSON);
+}
+
 function run(args) {
   try {
     const options = {};
@@ -36,21 +76,9 @@ function run(args) {
       options[key] = environment('OPENCLIP_OPTION_' + key.toUpperCase());
     }
     const language = environment('OPENCLIP_LANGUAGE');
-    let result;
-    const openclip = {
-      input: { isSecondaryClick: false },
-      i18n: strings => strings[language] || strings.en,
-      file: payload => { result = { type: 'file', ...payload }; },
-      toast: (message, style) => { result = { type: 'toast', message, style }; }
-    };
-    const module = { exports: {} };
-    const bundle = $.NSString.stringWithContentsOfFileEncodingError(args[0], $.NSUTF8StringEncoding, null);
-    if (bundle.isNil()) throw new Error('Could not load the bundled Mermaid renderer.');
-    const renderer = new Function('module', 'openclip', ObjC.unwrap(bundle) + '\nreturn module.exports;')(module, openclip);
     const input = $.NSFileHandle.fileHandleWithStandardInput.readDataToEndOfFile;
     const selection = ObjC.unwrap($.NSString.alloc.initWithDataEncoding(input, $.NSUTF8StringEncoding));
-    renderer(selection || '', options);
-    if (!result) throw new Error('The renderer returned no result.');
+    const result = runAction(args[0], selection || '', options, language);
     if (result.type === 'file' && options.format === 'png') {
       const scale = ['1', '2', '3'].includes(options.scale) ? Number(options.scale) : 2;
       result.data = pngData(result, scale);

@@ -1,4 +1,4 @@
-import { render } from 'pele';
+import mermaid from 'mermaid';
 
 function sourceText(selection) {
   const text = selection.trim();
@@ -6,35 +6,38 @@ function sourceText(selection) {
   return fenced ? fenced[2].trim() : text;
 }
 
-function portableSVG(svg, width, height, options) {
-  const rootStyle = svg.match(/^<svg\b[^>]*\bstyle="([^"]*)"/)?.[1] || '';
-  const variables = Object.fromEntries(
-    Array.from(rootStyle.matchAll(/(--[\w-]+):([^;]+)(?:;|$)/g), match => [match[1], match[2]])
-  );
-  const dark = options.theme === 'dark';
-  if (dark) {
-    Object.assign(variables, {
-      '--pele-bg': '#100f0f', '--pele-fg': '#cecdc3', '--pele-muted': '#878580',
-      '--pele-line': '#cecdc3', '--pele-surface': '#1c1b1a', '--pele-surface-alt': '#282726',
-      '--pele-border': '#575653', '--pele-accent': '#4385be', '--pele-critical': '#d14d41'
-    });
-  }
-  // Native SVG previews need literal colors instead of CSS custom properties.
-  const resolved = svg.replace(/\b(fill|stroke|style|font-family|font-weight)="([^"]*)"/g, (attribute, name, value) => {
-    for (let pass = 0; pass < 8 && value.includes('var('); pass++) {
-      value = value.replace(/var\((--[\w-]+)(?:,([^()]*))?\)/g, (expression, key, fallback) => variables[key] ?? fallback ?? expression);
-    }
-    return `${name}="${value}"`;
-  });
-  return options.transparent === 'true' ? resolved : resolved.replace(
-    /^(<svg\b[^>]*>)/,
-    `$1<rect width="${width}" height="${height}" fill="${dark ? '#100f0f' : '#fff'}"/>`
-  );
-}
-
 function numericOption(value, choices, fallback) {
   const number = Number(value);
   return choices.includes(number) ? number : fallback;
+}
+
+function viewBoxRect(svg, width, height) {
+  const match = svg.match(/\bviewBox="([^"]+)"/);
+  if (match) {
+    const parts = match[1].trim().split(/\s+/).map(Number);
+    if (parts.length === 4 && parts.every(Number.isFinite)) {
+      return { x: parts[0], y: parts[1], width: parts[2], height: parts[3] };
+    }
+  }
+  return { x: 0, y: 0, width, height };
+}
+
+function portableSVG(svg, width, height, options) {
+  if (options.transparent === 'true') return svg;
+  const dark = options.theme === 'dark';
+  const box = viewBoxRect(svg, width, height);
+  const fill = dark ? '#13141f' : '#ffffff';
+  return svg.replace(
+    /^(<svg\b[^>]*>)/,
+    `$1<rect x="${box.x}" y="${box.y}" width="${box.width}" height="${box.height}" fill="${fill}"/>`
+  );
+}
+
+function diagramSlug(diagramType) {
+  return String(diagramType || 'diagram')
+    .replace(/-v\d+$/, '')
+    .replace(/[^a-zA-Z0-9_-]+/g, '-')
+    .toLowerCase();
 }
 
 function base64UTF8(text) {
@@ -54,7 +57,7 @@ function base64UTF8(text) {
   return encoded.join('');
 }
 
-module.exports = function action(selection, options = {}) {
+module.exports = async function action(selection, options = {}) {
   try {
     const source = sourceText(selection);
     if (!source) {
@@ -66,14 +69,27 @@ module.exports = function action(selection, options = {}) {
         ja: '描画する Mermaid コードを選択してください。'
       }));
     }
-    const result = render(source, {
-      responsive: false, autoDirection: false, links: false, images: false,
-      fontSize: numericOption(options.fontSize, [12, 16, 20, 24], 16),
-      padding: numericOption(options.padding, [8, 16, 24, 32], 8)
+    const dark = options.theme === 'dark';
+    const fontSize = numericOption(options.fontSize, [12, 16, 20, 24], 16);
+    const padding = numericOption(options.padding, [8, 16, 24, 32], 8);
+    const result = await mermaid.render('mermaid', source, {
+      config: {
+        theme: dark ? 'dark' : 'default',
+        fontSize,
+        themeVariables: { fontSize: `${fontSize}px` },
+        flowchart: { padding, diagramPadding: padding },
+        class: { padding, diagramPadding: padding },
+        state: { padding },
+        er: { diagramPadding: padding },
+        sequence: { diagramMarginX: padding, diagramMarginY: padding },
+        output: { cssVariables: false },
+        linkSchemes: [],
+        limits: { maxTextSize: 50000 }
+      }
     });
     openclip.file({
       data: base64UTF8(portableSVG(result.svg, result.width, result.height, options)),
-      filename: `mermaid-${result.type}.svg`,
+      filename: `mermaid-${diagramSlug(result.diagramType)}.svg`,
       mimeType: 'image/svg+xml',
       ...(openclip.input.isSecondaryClick ? { action: 'copy' } : {})
     });

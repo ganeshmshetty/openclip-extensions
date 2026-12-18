@@ -7,21 +7,21 @@
     "fr": "Rendre Mermaid",
     "ja": "Mermaid を描画"
   },
-  "version": "1.1.0",
-  "releaseNotes": "Updated Pele to 1.13.0 for better layouts, readable labels on custom fills, and more Mermaid options.",
+  "version": "1.2.0",
+  "releaseNotes": "Switched to official Mermaid 13.0.0 with support for all 34 built-in diagram types.",
   "minOpenClipVersion": "1.7.0",
   "description": {
-    "en": "Turn selected Mermaid code into SVG or PNG diagrams, offline with Pele.",
-    "zh-Hans": "使用 Pele 将选中的 Mermaid 代码离线转换为 SVG 或 PNG 图表。",
-    "zh-Hant": "使用 Pele 將選取的 Mermaid 程式碼離線轉換為 SVG 或 PNG 圖表。",
-    "fr": "Transformez le code Mermaid sélectionné en diagrammes SVG ou PNG hors ligne avec Pele.",
-    "ja": "選択した Mermaid コードを Pele でオフラインで SVG または PNG 図に変換します。"
+    "en": "Turn selected Mermaid code into SVG or PNG diagrams, offline with Mermaid 13.",
+    "zh-Hans": "使用 Mermaid 13 将选中的 Mermaid 代码离线转换为 SVG 或 PNG 图表。",
+    "zh-Hant": "使用 Mermaid 13 將選取的 Mermaid 程式碼離線轉換為 SVG 或 PNG 圖表。",
+    "fr": "Transformez le code Mermaid sélectionné en diagrammes SVG ou PNG hors ligne avec Mermaid 13.",
+    "ja": "選択した Mermaid コードを Mermaid 13 でオフラインで SVG または PNG 図に変換します。"
   },
   "keywords": [
     "mermaid",
-    "pele",
     "diagram",
     "flowchart",
+    "sequence",
     "svg",
     "png"
   ],
