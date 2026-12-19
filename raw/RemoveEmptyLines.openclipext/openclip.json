@@ -1,0 +1,35 @@
+{
+  "identifier": "com.lifein.removeemptylines",
+  "name": {
+    "en": "Remove Empty Lines",
+    "zh-Hans": "删除空行",
+    "zh-Hant": "刪除空行",
+    "ja": "空行を削除",
+    "fr": "Supprimer les lignes vides"
+  },
+  "version": "3.4.0",
+  "releaseNotes": "Also re-splits numbered list items (1. 2. 3.) whose line break was swallowed, not just bullet items.",
+  "minOpenClipVersion": "1.1.0",
+  "author": "lifein",
+  "description": {
+    "en": "Delete blank lines from the selection. Every other line is kept exactly as it is.",
+    "zh-Hans": "删除选中文本中的空行，其余行原样保留。",
+    "zh-Hant": "刪除選取文字中的空行，其餘行原樣保留。",
+    "ja": "選択したテキストから空行を削除します。他の行はそのまま残ります。",
+    "fr": "Supprime les lignes vides de la sélection, en conservant les autres lignes telles quelles."
+  },
+  "action": {
+    "title": {
+      "en": "Remove Empty Lines",
+      "zh-Hans": "删除空行",
+      "zh-Hant": "刪除空行",
+      "ja": "空行を削除",
+      "fr": "Supprimer les lignes vides"
+    },
+    "icon": "symbol(text.badge.minus)",
+    "type": "javascript",
+    "script": "main.js",
+    "output": "text",
+    "result": "paste"
+  }
+}
