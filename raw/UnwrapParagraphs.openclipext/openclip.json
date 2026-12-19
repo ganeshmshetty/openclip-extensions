@@ -7,7 +7,8 @@
     "ja": "段落の改行を結合",
     "fr": "Rejoindre les paragraphes"
   },
-  "version": "1.0.0",
+  "version": "1.0.1",
+  "releaseNotes": "Join hyphenated word wraps while preserving printed hyphens and paragraph breaks.",
   "minOpenClipVersion": "1.1.0",
   "author": "OpenClip Team",
   "description": {
