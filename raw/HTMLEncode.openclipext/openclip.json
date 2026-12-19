@@ -7,7 +7,8 @@
     "ja": "HTML エンティティ変換",
     "fr": "Entités HTML"
   },
-  "version": "1.0.0",
+  "version": "1.0.1",
+  "releaseNotes": "Fix decoding hexadecimal HTML entities.",
   "minOpenClipVersion": "1.1.0",
   "author": "OpenClip Team",
   "description": {
