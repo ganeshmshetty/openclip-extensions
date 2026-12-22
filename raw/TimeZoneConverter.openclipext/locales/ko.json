@@ -1,0 +1,9 @@
+{
+  "name": "시간대 변환기",
+  "description": "전 세계 시간대의 시간을 팝업에서 바로 변환합니다.",
+  "action.title": "시간 변환",
+  "option.sourceZone.label": "원본 시간대",
+  "option.targetZone.label": "대상 시간대",
+  "option.timeFormat.label": "시간 형식",
+  "option.includeDate.label": "날짜 변경 포함"
+}

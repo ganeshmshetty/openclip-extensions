@@ -262,12 +262,19 @@ EOF
             return 1
         fi
 
-        local EN_LOCALE="$SRC_DIR/locales/en.json"
-        if [ ! -f "$EN_LOCALE" ]; then
-            echo "✗ $SRC_DIR/locales is missing required base file locales/en.json" >&2
+        local REQUIRED_LOCALES="en de es fr ja ko nl pt-BR zh-Hans zh-Hant"
+        local MISSING_LOCALES=""
+        for req_locale in $REQUIRED_LOCALES; do
+            if [ ! -f "$SRC_DIR/locales/$req_locale.json" ]; then
+                MISSING_LOCALES="$MISSING_LOCALES $req_locale"
+            fi
+        done
+        if [ -n "$MISSING_LOCALES" ]; then
+            echo "✗ $SRC_DIR/locales is missing required shared-roster locale file(s):$MISSING_LOCALES" >&2
             return 1
         fi
 
+        local EN_LOCALE="$SRC_DIR/locales/en.json"
         local LOCALE_ERRORS=""
         for loc_file in "$SRC_DIR/locales"/*.json; do
             [ -f "$loc_file" ] || continue
@@ -277,6 +284,13 @@ EOF
                 LOCALE_ERRORS="$LOCALE_ERRORS invalid BCP 47 locale filename: locales/$loc_name.json;"
                 continue
             fi
+            case " $REQUIRED_LOCALES " in
+                *" $loc_name "*) ;;
+                *)
+                    LOCALE_ERRORS="$LOCALE_ERRORS unsupported locale file locales/$loc_name.json (not in shared language roster);"
+                    continue
+                    ;;
+            esac
             if ! jq -e 'type == "object" and (to_entries | all(.value | type == "string"))' "$loc_file" >/dev/null 2>&1; then
                 LOCALE_ERRORS="$LOCALE_ERRORS locales/$loc_name.json must be a flat JSON object of string values;"
             fi

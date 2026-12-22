@@ -1,0 +1,9 @@
+{
+  "name": "Zeitzonen-Konverter",
+  "description": "Zeiten direkt inline zwischen Zeitzonen weltweit umrechnen.",
+  "action.title": "Zeit umrechnen",
+  "option.sourceZone.label": "Quellzeitzone",
+  "option.targetZone.label": "Zielzeitzone",
+  "option.timeFormat.label": "Zeitformat",
+  "option.includeDate.label": "Datumsverschiebung anzeigen"
+}

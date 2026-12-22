@@ -859,8 +859,10 @@ per the click's preference); else `.success`.
 
 OpenClip extensions support two localization styles, both resolved against the app's active UI language (`Bundle.main.preferredLocalizations` with fallback to `Locale.preferredLanguages`):
 
+The app and the extension catalog share one supported-language roster: `en`, `de`, `es`, `fr`, `ja`, `ko`, `nl`, `pt-BR`, `zh-Hans`, and `zh-Hant`. External locale packages must include one `locales/<bcp47>.json` file for every language in that roster; new languages are added to the app and the extension catalog together. Existing inline-dictionary extensions remain supported and fall back to English for any locale they do not provide.
+
 1. **External `locales/<bcp47>.json` files (recommended for catalog & multi-language extensions)**
-   Place flat key-value JSON files in `locales/` (e.g. `locales/en.json`, `locales/zh-Hans.json`, `locales/zh-Hant.json`, `locales/fr.json`, `locales/ja.json`) and reference keys in `openclip.json` with `%key%` tokens:
+   Place one flat key-value JSON file per supported locale in `locales/` (`en.json`, `de.json`, `es.json`, `fr.json`, `ja.json`, `ko.json`, `nl.json`, `pt-BR.json`, `zh-Hans.json`, `zh-Hant.json`) and reference keys in `openclip.json` with `%key%` tokens:
 
    ```jsonc
    // openclip.json

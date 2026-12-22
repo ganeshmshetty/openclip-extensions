@@ -1,0 +1,9 @@
+{
+  "name": "Tijdzoneconverter",
+  "description": "Zet tijden direct inline om tussen tijdzones wereldwijd.",
+  "action.title": "Tijd omrekenen",
+  "option.sourceZone.label": "Brontijdzone",
+  "option.targetZone.label": "Doeltijdzone",
+  "option.timeFormat.label": "Tijdnotatie",
+  "option.includeDate.label": "Datumverschuiving tonen"
+}
