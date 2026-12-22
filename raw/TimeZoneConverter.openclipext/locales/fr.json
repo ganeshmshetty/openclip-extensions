@@ -1,0 +1,9 @@
+{
+  "name": "Convertisseur de fuseau horaire",
+  "description": "Convertissez les heures entre fuseaux horaires directement en ligne.",
+  "action.title": "Convertir l'heure",
+  "option.sourceZone.label": "Fuseau horaire source",
+  "option.targetZone.label": "Fuseau horaire cible",
+  "option.timeFormat.label": "Format de l'heure",
+  "option.includeDate.label": "Inclure le décalage de date"
+}

@@ -220,22 +220,33 @@ jobs:
             fi
             dl_count=${dl_count:-0}
 
-            name_str=$(jq -r '
-              def resolve_text:
-                if type == "string" then .
+            en_json="{}"
+            if [ -f "$pkg_dir/locales/en.json" ]; then
+              en_json="$(cat "$pkg_dir/locales/en.json")"
+            fi
+
+            name_str=$(jq -r --argjson en "$en_json" '
+              def resolve_text($en):
+                if type == "string" then
+                  if test("^%[^%[:space:]]+%$") then
+                    .[1:-1] as $k | ($en[$k] // "")
+                  else . end
                 elif type == "object" then (.en // (to_entries | map(select(.value | type == "string" and (.value | test("^[[:space:]]*$") | not))) | .[0]?.value) // "")
                 else "" end;
-              (.name | resolve_text) as $n |
+              (.name | resolve_text($en)) as $n |
               if ($n | length) > 0 then $n
-              else ((.action.title // .actions[0].title // empty) | resolve_text) end
+              else ((.action.title // .actions[0].title // empty) | resolve_text($en)) end
             ' "$manifest")
 
-            desc_str=$(jq -r '
-              def resolve_text:
-                if type == "string" then .
+            desc_str=$(jq -r --argjson en "$en_json" '
+              def resolve_text($en):
+                if type == "string" then
+                  if test("^%[^%[:space:]]+%$") then
+                    .[1:-1] as $k | ($en[$k] // "")
+                  else . end
                 elif type == "object" then (.en // (to_entries | map(select(.value | type == "string" and (.value | test("^[[:space:]]*$") | not))) | .[0]?.value) // "")
                 else "" end;
-              (.description // empty) | resolve_text
+              (.description // empty) | resolve_text($en)
             ' "$manifest")
 
             entry=$(jq -nc \

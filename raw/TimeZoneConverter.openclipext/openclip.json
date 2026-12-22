@@ -1,22 +1,10 @@
 {
   "identifier": "com.openclip.timezone-converter",
-  "name": {
-    "en": "Time Zone Converter",
-    "zh-Hans": "时区转换器",
-    "zh-Hant": "時區轉換器",
-    "ja": "タイムゾーン変換",
-    "fr": "Convertisseur de fuseau horaire"
-  },
-  "version": "1.1.2",
-  "minOpenClipVersion": "1.1.0",
+  "name": "%name%",
+  "version": "1.2.0",
+  "minOpenClipVersion": "1.13.0",
   "author": "OpenClip Team",
-  "description": {
-    "en": "Convert times across global time zones directly inline.",
-    "zh-Hans": "直接在弹窗栏中实时转换世界各地时区时间。",
-    "zh-Hant": "直接在彈窗欄中即時轉換世界各地時區時間。",
-    "ja": "世界各国のタイムゾーンの日時をインラインで直接変換します。",
-    "fr": "Convertissez les heures entre fuseaux horaires directement en ligne."
-  },
+  "description": "%description%",
   "keywords": [
     "time",
     "timezone",
@@ -31,13 +19,7 @@
   "options": [
     {
       "identifier": "sourceZone",
-      "label": {
-        "en": "Source Time Zone",
-        "zh-Hans": "源时区",
-        "zh-Hant": "來源時區",
-        "ja": "変換元タイムゾーン",
-        "fr": "Fuseau horaire source"
-      },
+      "label": "%option.sourceZone.label%",
       "type": "multiple",
       "default": "UTC",
       "values": [
@@ -59,13 +41,7 @@
     },
     {
       "identifier": "targetZone",
-      "label": {
-        "en": "Target Time Zone",
-        "zh-Hans": "目标时区",
-        "zh-Hant": "目標時區",
-        "ja": "変換先タイムゾーン",
-        "fr": "Fuseau horaire cible"
-      },
+      "label": "%option.targetZone.label%",
       "type": "multiple",
       "default": "Local",
       "values": [
@@ -88,13 +64,7 @@
     },
     {
       "identifier": "timeFormat",
-      "label": {
-        "en": "Time Format",
-        "zh-Hans": "时间格式",
-        "zh-Hant": "時間格式",
-        "ja": "時間形式",
-        "fr": "Format de l'heure"
-      },
+      "label": "%option.timeFormat.label%",
       "type": "multiple",
       "default": "12h",
       "values": [
@@ -104,25 +74,13 @@
     },
     {
       "identifier": "includeDate",
-      "label": {
-        "en": "Include Date Shift",
-        "zh-Hans": "显示日期变更",
-        "zh-Hant": "顯示日期變更",
-        "ja": "日付シフトを表示",
-        "fr": "Inclure le décalage de date"
-      },
+      "label": "%option.includeDate.label%",
       "type": "boolean",
       "default": "false"
     }
   ],
   "action": {
-    "title": {
-      "en": "Convert Time",
-      "zh-Hans": "时区转换",
-      "zh-Hant": "時區轉換",
-      "ja": "時間変換",
-      "fr": "Convertir l'heure"
-    },
+    "title": "%action.title%",
     "icon": "icon.svg",
     "type": "javascript",
     "script": "main.js",
@@ -131,5 +89,6 @@
       "regex": "\\b\\d{1,2}(?::\\d{2})?[\\s\\u00A0\\u202F\\u2009]*[aApP]\\.?[mM]\\.?(?:[\\s\\u00A0\\u202F\\u2009]*(?:(?:UTC|GMT)?[\\s\\u00A0\\u202F\\u2009]*[+-]\\d{1,2}(?::?\\d{2})?|[A-Za-z]+(?:/[A-Za-z_]+)+|UTC|GMT|ET|CT|MT|PT|EST|EDT|CST|CDT|MST|MDT|PST|PDT|CET|CEST|BST|GST|JST|IST|KST|AEST|AEDT|NZST|SGT|HKT|[A-Za-z]{2,5}))?(?![A-Za-z])|\\b\\d{1,2}:\\d{2}(?::\\d{2})?(?:[\\s\\u00A0\\u202F\\u2009]*(?:[aApP]\\.?[mM]\\.?|(?:(?:UTC|GMT)?[\\s\\u00A0\\u202F\\u2009]*[+-]\\d{1,2}(?::?\\d{2})?|[A-Za-z]+(?:/[A-Za-z_]+)+|UTC|GMT|ET|CT|MT|PT|EST|EDT|CST|CDT|MST|MDT|PST|PDT|CET|CEST|BST|GST|JST|IST|KST|AEST|AEDT|NZST|SGT|HKT|[A-Za-z]{2,5})))?(?![A-Za-z])|\\b\\d{1,2}[\\s\\u00A0\\u202F\\u2009]*(?:UTC|GMT|ET|CT|MT|PT|EST|EDT|CST|CDT|MST|MDT|PST|PDT|CET|CEST|BST|GST|JST|IST|KST|AEST|AEDT|NZST|SGT|HKT)\\b"
     },
     "output": "text"
-  }
+  },
+  "releaseNotes": "Move localized strings to external locale files."
 }

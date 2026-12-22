@@ -242,6 +242,79 @@ EOF
         return 1
     fi
 
+    # Validate external locales/*.json files and %key% references if locales/ exists or tokens are used
+    local TOKENS
+    TOKENS="$(jq -r '[.. | strings | select(test("^%[^%[:space:]]+%$")) | .[1:-1]] | unique[]' "$MANIFEST")"
+    if [ -d "$SRC_DIR/locales" ] || [ -n "$TOKENS" ]; then
+        if [ ! -d "$SRC_DIR/locales" ]; then
+            echo "✗ $MANIFEST uses %key% localization tokens but locales/ directory is missing" >&2
+            return 1
+        fi
+
+        if ! jq -e '
+          def parts: split(".") | map(tonumber? // 0);
+          (.minOpenClipVersion // "") | parts as $v
+          | ($v[0] > 1)
+            or ($v[0] == 1 and $v[1] > 13)
+            or ($v[0] == 1 and $v[1] == 13 and (($v[2] // 0) >= 0))
+        ' "$MANIFEST" >/dev/null 2>&1; then
+            echo "✗ $MANIFEST uses external locales/ but minOpenClipVersion must be 1.13.0 or newer" >&2
+            return 1
+        fi
+
+        local REQUIRED_LOCALES="en de es fr it ja ko nl pt-BR zh-Hans zh-Hant"
+        local MISSING_LOCALES=""
+        for req_locale in $REQUIRED_LOCALES; do
+            if [ ! -f "$SRC_DIR/locales/$req_locale.json" ]; then
+                MISSING_LOCALES="$MISSING_LOCALES $req_locale"
+            fi
+        done
+        if [ -n "$MISSING_LOCALES" ]; then
+            echo "✗ $SRC_DIR/locales is missing required shared-roster locale file(s):$MISSING_LOCALES" >&2
+            return 1
+        fi
+
+        local EN_LOCALE="$SRC_DIR/locales/en.json"
+        local LOCALE_ERRORS=""
+        for loc_file in "$SRC_DIR/locales"/*.json; do
+            [ -f "$loc_file" ] || continue
+            local loc_name
+            loc_name="$(basename "$loc_file" .json)"
+            if ! printf '%s' "$loc_name" | grep -Eq '^[a-z]{2,3}(-[A-Za-z]{4})?(-([A-Z]{2}|[0-9]{3}))?$'; then
+                LOCALE_ERRORS="$LOCALE_ERRORS invalid BCP 47 locale filename: locales/$loc_name.json;"
+                continue
+            fi
+            case " $REQUIRED_LOCALES " in
+                *" $loc_name "*) ;;
+                *)
+                    LOCALE_ERRORS="$LOCALE_ERRORS unsupported locale file locales/$loc_name.json (not in shared language roster);"
+                    continue
+                    ;;
+            esac
+            if ! jq -e 'type == "object" and (to_entries | all(.value | type == "string"))' "$loc_file" >/dev/null 2>&1; then
+                LOCALE_ERRORS="$LOCALE_ERRORS locales/$loc_name.json must be a flat JSON object of string values;"
+            fi
+        done
+
+        if [ -n "$LOCALE_ERRORS" ]; then
+            echo "✗ $MANIFEST locale validation failed:$LOCALE_ERRORS" >&2
+            return 1
+        fi
+
+        local MISSING_KEYS=""
+        while IFS= read -r tok; do
+            [ -n "$tok" ] || continue
+            if ! jq -e --arg k "$tok" 'has($k) and (.[$k] | length > 0)' "$EN_LOCALE" >/dev/null 2>&1; then
+                MISSING_KEYS="$MISSING_KEYS $tok"
+            fi
+        done <<< "$TOKENS"
+
+        if [ -n "$MISSING_KEYS" ]; then
+            echo "✗ $MANIFEST references %key% token(s) missing from locales/en.json:$MISSING_KEYS" >&2
+            return 1
+        fi
+    fi
+
     echo "✓ Valid: $(basename "$SRC_DIR") ($MANIFEST)"
     return 0
 }

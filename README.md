@@ -72,9 +72,11 @@ Extensions live in `raw/<Name>.openclipext/` with an `openclip.json` manifest. A
 - **Compatibility**: If using modern host APIs (like `openclip.pasteboard`), declare `"minOpenClipVersion": "1.3.0"`.
 
 ### 2. Localization
-To provide a great experience worldwide, localize user-facing strings (`name`, `description`, action `title`, option labels) using language dictionary objects:
-- Supported language tags: `en` (required baseline), `zh-Hans`, `zh-Hant`, `fr`, `ja`.
+To provide a great experience worldwide, localize user-facing strings (`name`, `description`, action `title`, option labels) using flat `locales/<bcp47>.json` files and `%key%` tokens in `openclip.json`:
+- The app and extension catalog share one supported-language roster: `en`, `de`, `es`, `fr`, `it`, `ja`, `ko`, `nl`, `pt-BR`, `zh-Hans`, `zh-Hant`. Packages using `locales/` must include one file per locale in that roster; new languages are added to the app and catalog together.
+- Set `"minOpenClipVersion": "1.13.0"` when using external `locales/` files. Inline dictionary values remain supported for extensions that need to load on older app versions and fall back to English for missing locales.
 - Keep descriptions under 120 characters, focusing on what the action does to the selection.
+- See §7b of [AGENTS.md](AGENTS.md) for the full schema and runtime `openclip.t()` APIs.
 
 ### 3. Icon Standards
 - **Preferred**: Standard Apple SF Symbol name (e.g. `"wand.and.stars"`, `"text.alignleft"`, `"character.bubble"`).

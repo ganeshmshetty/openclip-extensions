@@ -44,9 +44,17 @@ function hashHue(str) {
   return h % 360;
 }
 
-// Localized manifest strings are objects ({ en, "zh-Hans", ... }), same as catalog.json.
-function resolveText(value) {
-  if (typeof value === 'string') return value.trim();
+// Manifest strings are either plain text, inline locale objects, or `%key%` tokens
+// resolved from locales/en.json.
+function resolveText(value, enLocale) {
+  if (typeof value === 'string') {
+    const trimmed = value.trim();
+    if (enLocale && /^%[^%\s]+%$/.test(trimmed)) {
+      const resolved = enLocale[trimmed.slice(1, -1)];
+      if (typeof resolved === 'string' && resolved.trim()) return resolved.trim();
+    }
+    return trimmed;
+  }
   if (value && typeof value === 'object' && !Array.isArray(value)) {
     if (typeof value.en === 'string' && value.en.trim()) return value.en.trim();
     for (const v of Object.values(value)) {
@@ -54,6 +62,15 @@ function resolveText(value) {
     }
   }
   return '';
+}
+
+async function readEnLocale(pkgDir) {
+  try {
+    const locale = await readJson(path.join(pkgDir, 'locales', 'en.json'));
+    return locale && typeof locale === 'object' && !Array.isArray(locale) ? locale : undefined;
+  } catch {
+    return undefined;
+  }
 }
 
 function letterTileSvg(id, name) {
@@ -147,10 +164,11 @@ async function main() {
 
     const identifier =
       manifest.identifier || `com.openclip.${pkg.replace(/\.openclipext$/, '').toLowerCase()}`;
+    const enLocale = await readEnLocale(pkgDir);
     const displayName =
-      resolveText(manifest.name) ||
-      resolveText(manifest.action?.title) ||
-      resolveText(manifest.actions?.[0]?.title) ||
+      resolveText(manifest.name, enLocale) ||
+      resolveText(manifest.action?.title, enLocale) ||
+      resolveText(manifest.actions?.[0]?.title, enLocale) ||
       identifier;
     const iconValue = String(manifest.action?.icon ?? manifest.actions?.[0]?.icon ?? 'puzzlepiece')
       .replace(/^symbol\((.*)\)$/i, '$1')

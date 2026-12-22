@@ -1,0 +1,9 @@
+{
+  "name": "Conversor de zonas horarias",
+  "description": "Convierte horas entre zonas horarias de todo el mundo directamente en línea.",
+  "action.title": "Convertir hora",
+  "option.sourceZone.label": "Zona horaria de origen",
+  "option.targetZone.label": "Zona horaria de destino",
+  "option.timeFormat.label": "Formato de hora",
+  "option.includeDate.label": "Incluir cambio de fecha"
+}

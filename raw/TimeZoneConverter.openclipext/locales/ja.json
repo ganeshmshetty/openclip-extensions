@@ -1,0 +1,9 @@
+{
+  "name": "タイムゾーン変換",
+  "description": "世界各国のタイムゾーンの日時をインラインで直接変換します。",
+  "action.title": "時間変換",
+  "option.sourceZone.label": "変換元タイムゾーン",
+  "option.targetZone.label": "変換先タイムゾーン",
+  "option.timeFormat.label": "時間形式",
+  "option.includeDate.label": "日付シフトを表示"
+}

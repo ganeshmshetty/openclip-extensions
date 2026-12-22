@@ -1,0 +1,9 @@
+{
+  "name": "時區轉換器",
+  "description": "直接在彈窗欄中即時轉換世界各地時區時間。",
+  "action.title": "時區轉換",
+  "option.sourceZone.label": "來源時區",
+  "option.targetZone.label": "目標時區",
+  "option.timeFormat.label": "時間格式",
+  "option.includeDate.label": "顯示日期變更"
+}
