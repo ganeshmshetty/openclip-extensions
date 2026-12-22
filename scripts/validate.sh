@@ -262,7 +262,7 @@ EOF
             return 1
         fi
 
-        local REQUIRED_LOCALES="en de es fr ja ko nl pt-BR zh-Hans zh-Hant"
+        local REQUIRED_LOCALES="en de es fr it ja ko nl pt-BR zh-Hans zh-Hant"
         local MISSING_LOCALES=""
         for req_locale in $REQUIRED_LOCALES; do
             if [ ! -f "$SRC_DIR/locales/$req_locale.json" ]; then

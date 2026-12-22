@@ -1,0 +1,9 @@
+{
+  "name": "Convertitore di fusi orari",
+  "description": "Converti gli orari tra i fusi orari del mondo direttamente in linea.",
+  "action.title": "Converti ora",
+  "option.sourceZone.label": "Fuso orario di origine",
+  "option.targetZone.label": "Fuso orario di destinazione",
+  "option.timeFormat.label": "Formato dell'ora",
+  "option.includeDate.label": "Includi cambio di data"
+}
