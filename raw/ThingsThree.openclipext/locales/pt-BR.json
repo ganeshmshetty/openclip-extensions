@@ -1,0 +1,7 @@
+{
+  "description": "Adicione rapidamente uma tarefa ao Things 3 ou clique com o botão direito para abrir a Entrada rápida.",
+  "option.list.label": "Projeto ou área (opcional)",
+  "option.splitNotes.label": "Primeira linha como título (restante como notas)",
+  "option.tags.label": "Tags (opcional)",
+  "option.when.label": "Agendar para"
+}

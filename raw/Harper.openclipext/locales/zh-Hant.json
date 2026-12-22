@@ -1,0 +1,9 @@
+{
+  "action.subaction.check.title": "檢查文字",
+  "action.subaction.dictionary.title": "加入詞典",
+  "action.subaction.fix.title": "修正文字",
+  "action.subaction.forget.title": "從詞典中移除",
+  "action.subaction.report.title": "複製檢查報告",
+  "description": "使用離線文法檢查器 Harper 校對選取的文字。",
+  "option.dialect.label": "英語方言"
+}

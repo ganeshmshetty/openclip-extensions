@@ -1,0 +1,7 @@
+{
+  "action.subaction.decode.title": "URL 解码",
+  "action.subaction.encode.title": "URL 编码",
+  "action.title": "URL 编解码",
+  "description": "对选中文本进行百分比编码或解码。",
+  "name": "URL 编解码"
+}

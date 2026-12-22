@@ -1,0 +1,9 @@
+{
+  "action.title": "LaTeX 수식 렌더링",
+  "description": "선택한 LaTeX 수식을 MathJax로 오프라인에서 SVG 이미지로 변환합니다. 수식만 지원하며 전체 LaTeX 문서는 지원하지 않습니다.",
+  "name": "LaTeX 수식 렌더링",
+  "option.macros.label": "사용자 지정 매크로(;로 구분), 예: \\R = \\mathbb{R}",
+  "option.mode.label": "구분 기호 없는 수식",
+  "option.size.label": "크기",
+  "option.theme.label": "테마"
+}

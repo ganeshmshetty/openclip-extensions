@@ -1,0 +1,10 @@
+{
+  "action.option.bulletListMarker.label": "箇条書きマーカー",
+  "action.option.emDelimiter.label": "強調区切り文字",
+  "action.option.headingStyle.label": "見出しスタイル",
+  "action.option.linkStyle.label": "リンクスタイル",
+  "action.option.strongDelimiter.label": "太字区切り文字",
+  "action.title": "Markdown としてコピー",
+  "description": "選択範囲の HTML を Markdown に変換してコピーします。",
+  "name": "Markdown としてコピー"
+}

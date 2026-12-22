@@ -1,0 +1,7 @@
+{
+  "action.subaction.curl.title": "Curly Quotes",
+  "action.subaction.straighten.title": "Straight Quotes",
+  "action.title": "Smart Quotes",
+  "description": "Convert straight quotes to curly quotes, or curly quotes back to straight.",
+  "name": "Smart Quotes"
+}

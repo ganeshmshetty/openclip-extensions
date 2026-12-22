@@ -1,0 +1,6 @@
+{
+  "action.title": "Recortar líneas",
+  "description": "Elimina los espacios iniciales y/o finales de cada línea.",
+  "name": "Recortar líneas",
+  "option.mode.label": "Recortar"
+}

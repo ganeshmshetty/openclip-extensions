@@ -1,0 +1,4 @@
+{
+  "description": "Create a new note in Antinote or append to the current note.",
+  "option.defaultAction.label": "Left-Click Action"
+}

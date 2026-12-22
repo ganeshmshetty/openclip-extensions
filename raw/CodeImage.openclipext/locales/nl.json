@@ -1,0 +1,14 @@
+{
+  "action.loadingMessage": "Codeafbeelding wordt weergegeven…",
+  "action.title": "Code-afbeelding",
+  "description": "Zet geselecteerde code offline om in gestileerde PNG- of SVG-afbeeldingen met 12 thema's.",
+  "name": "Code-afbeelding",
+  "option.background.label": "Achtergrond tonen",
+  "option.darkMode.label": "Donkere modus",
+  "option.format.label": "Indeling",
+  "option.lineNumbers.label": "Regelnummers tonen",
+  "option.padding.label": "Opvulling (pixels)",
+  "option.scale.label": "PNG-schaalfactor",
+  "option.theme.label": "Thema",
+  "option.title.label": "Venstertitel (optioneel)"
+}

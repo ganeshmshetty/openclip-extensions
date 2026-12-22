@@ -1,0 +1,5 @@
+{
+  "action.title": "Hora Unix",
+  "description": "Converte um timestamp Unix em segundos ou milissegundos em uma data UTC legível.",
+  "name": "Conversor de hora Unix"
+}

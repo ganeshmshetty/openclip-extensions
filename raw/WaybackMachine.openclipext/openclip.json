@@ -1,35 +1,18 @@
 {
   "identifier": "com.openclip.waybackmachine",
-  "name": {
-    "en": "Wayback Machine",
-    "zh-Hans": "网页时光机",
-    "zh-Hant": "網頁時光機",
-    "ja": "ウェイバックマシン",
-    "fr": "Wayback Machine"
-  },
-  "version": "1.1.0",
-  "minOpenClipVersion": "1.0.0",
+  "name": "%name%",
+  "version": "1.1.1",
+  "minOpenClipVersion": "1.13.0",
   "author": "OpenClip Team",
-  "description": {
-    "en": "View historical web archives on the Wayback Machine.",
-    "zh-Hans": "在 Wayback Machine 上查看该网页的历史存档快照。",
-    "zh-Hant": "在 Wayback Machine 上檢視該網頁的歷史存檔快照。",
-    "ja": "Wayback Machine で過去のウェブアーカイブを表示します。",
-    "fr": "Consulter les archives historiques du Web sur la Wayback Machine."
-  },
+  "description": "%description%",
   "action": {
-    "title": {
-      "en": "Wayback Machine",
-      "zh-Hans": "网页时光机",
-      "zh-Hant": "網頁時光機",
-      "ja": "ウェイバックマシン",
-      "fr": "Wayback Machine"
-    },
+    "title": "%action.title%",
     "icon": "icon.svg",
     "type": "url",
     "url": "https://web.archive.org/web/*/{matched}",
     "requirements": {
       "regex": "(?:https?://|www\\.)\\S+"
     }
-  }
+  },
+  "releaseNotes": "Localize strings with shared locale files."
 }

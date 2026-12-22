@@ -1,0 +1,6 @@
+{
+  "action.title": "Google Traductor",
+  "description": "Traducir el texto seleccionado con Google Traductor al idioma que elijas.",
+  "name": "Google Traductor",
+  "option.targetLang.label": "Traducir a"
+}

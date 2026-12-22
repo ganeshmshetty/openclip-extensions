@@ -1,0 +1,8 @@
+{
+  "action.loadingMessage": "단축 중…",
+  "action.title": "링크 단축",
+  "description": "is.gd 또는 v.gd로 선택한 URL을 줄이며, 선택적으로 자동 대체를 사용합니다.",
+  "name": "링크 단축",
+  "option.automaticFallback.label": "다른 서비스 자동으로 시도",
+  "option.domain.label": "선호하는 서비스"
+}

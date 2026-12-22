@@ -1,0 +1,5 @@
+{
+  "action.title": "Deduplicate Lines",
+  "description": "Remove all duplicate lines from the selection.",
+  "name": "Deduplicate Lines"
+}

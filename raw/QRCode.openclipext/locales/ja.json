@@ -1,0 +1,7 @@
+{
+  "action.title": "QRコード",
+  "description": "テキストやURLからQRコードを生成し、プレビュー、保存、コピー、ドラッグに対応します。",
+  "name": "QRコード",
+  "option.errorCorrection.label": "誤り訂正レベル",
+  "option.format.label": "形式"
+}

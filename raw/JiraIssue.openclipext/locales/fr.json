@@ -1,0 +1,11 @@
+{
+  "action.loadingMessage": "Création du ticket Jira…",
+  "action.title": "Créer un ticket Jira",
+  "description": "Créez un ticket Jira à partir du texte sélectionné. La première ligne devient le résumé, le reste la description.",
+  "name": "Ticket Jira",
+  "option.apiToken.label": "Jeton API",
+  "option.email.label": "E-mail",
+  "option.issueType.label": "Type de ticket",
+  "option.projectKey.label": "Clé du projet",
+  "option.siteUrl.label": "URL du site"
+}

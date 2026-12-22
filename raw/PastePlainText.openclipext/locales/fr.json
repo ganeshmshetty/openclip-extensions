@@ -1,0 +1,5 @@
+{
+  "action.title": "Coller texte brut",
+  "description": "Colle le contenu du presse-papiers en texte brut sans mise en forme.",
+  "name": "Coller en texte brut"
+}

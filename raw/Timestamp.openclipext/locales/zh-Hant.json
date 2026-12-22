@@ -1,0 +1,6 @@
+{
+  "action.title": "插入時間戳",
+  "description": "在游標處貼上當前日期與時間。",
+  "name": "插入時間戳",
+  "option.format.label": "日期格式"
+}

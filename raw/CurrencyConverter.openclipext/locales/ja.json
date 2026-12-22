@@ -1,0 +1,6 @@
+{
+  "action.title": "通貨換算",
+  "description": "世界各国の主要通貨レートをインラインで直接換算します。",
+  "name": "通貨換算",
+  "option.targetCurrency.label": "変換先通貨"
+}

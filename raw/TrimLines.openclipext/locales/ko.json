@@ -1,0 +1,6 @@
+{
+  "action.title": "줄 공백 제거",
+  "description": "각 줄의 앞뒤 공백을 제거합니다.",
+  "name": "줄 공백 제거",
+  "option.mode.label": "다듬기"
+}

@@ -1,0 +1,5 @@
+{
+  "action.title": "HTML をレンダリング",
+  "description": "選択した HTML マークアップを解釈し、リッチテキストとして貼り付けます。",
+  "name": "HTML をレンダリング"
+}

@@ -1,0 +1,5 @@
+{
+  "action.title": "Markdown 인용",
+  "description": "선택한 텍스트를 Markdown 인용 블록으로 서식을 지정합니다.",
+  "name": "Markdown 인용 블록"
+}

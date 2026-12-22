@@ -1,0 +1,5 @@
+{
+  "action.title": "Clean Link",
+  "description": "Strip tracking parameters, affiliate tags, and marketing junk from URLs.",
+  "name": "Clean Link"
+}

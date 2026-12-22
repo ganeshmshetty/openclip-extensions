@@ -1,0 +1,6 @@
+{
+  "action.title": "Insertar marca de tiempo",
+  "description": "Pegar la fecha y hora actuales en el cursor.",
+  "name": "Insertar marca de tiempo",
+  "option.format.label": "Formato"
+}

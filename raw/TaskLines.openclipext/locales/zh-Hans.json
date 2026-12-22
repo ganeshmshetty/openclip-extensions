@@ -1,0 +1,5 @@
+{
+  "action.title": "待办清单",
+  "description": "为每一行添加 Markdown 任务待办复选框前缀 `- [ ] `。",
+  "name": "Markdown 待办清单"
+}

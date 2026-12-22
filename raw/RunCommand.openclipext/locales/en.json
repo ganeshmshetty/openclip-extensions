@@ -1,0 +1,9 @@
+{
+  "action.title": "Run in Terminal",
+  "description": "Run the selected text as a command in the active terminal window with optional prepend/append text. Supports Terminal, iTerm2, Warp, Ghostty, kitty, and cmux.",
+  "name": "Run in Terminal",
+  "option.append.label": "Append Command",
+  "option.newtab.label": "Use New Tab",
+  "option.prepend.label": "Prepend Command",
+  "option.term.label": "Terminal Emulator"
+}

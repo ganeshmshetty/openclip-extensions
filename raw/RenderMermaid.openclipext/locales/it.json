@@ -1,0 +1,12 @@
+{
+  "action.loadingMessage": "Rendering di Mermaid…",
+  "action.title": "Esegui rendering Mermaid",
+  "description": "Converti il codice Mermaid selezionato in diagrammi SVG o PNG, offline con Mermaid 13.",
+  "name": "Esegui rendering Mermaid",
+  "option.fontSize.label": "Dimensione carattere",
+  "option.format.label": "Formato",
+  "option.padding.label": "Spaziatura (pixel)",
+  "option.scale.label": "Moltiplicatore di scala PNG",
+  "option.theme.label": "Tema",
+  "option.transparent.label": "Sfondo trasparente"
+}

@@ -1,0 +1,9 @@
+{
+  "action.title": "LaTeX-wiskunde weergeven",
+  "description": "Zet geselecteerde LaTeX-wiskunde offline met MathJax om in een SVG-afbeelding. Alleen formules, geen volledige LaTeX-documenten.",
+  "name": "LaTeX-wiskunde weergeven",
+  "option.macros.label": "Aangepaste macro's (scheiden met ;), bijv. \\R = \\mathbb{R}",
+  "option.mode.label": "Wiskunde zonder scheidingstekens",
+  "option.size.label": "Grootte",
+  "option.theme.label": "Thema"
+}

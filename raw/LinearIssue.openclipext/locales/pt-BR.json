@@ -1,0 +1,8 @@
+{
+  "action.loadingMessage": "Criando issue no Linear…",
+  "action.title": "Criar issue no Linear",
+  "description": "Cria uma issue do Linear a partir do texto selecionado. A primeira linha vira o título e o restante, a descrição.",
+  "name": "Chamado no Linear",
+  "option.apiKey.label": "Chave de API",
+  "option.teamKey.label": "Chave da equipe"
+}

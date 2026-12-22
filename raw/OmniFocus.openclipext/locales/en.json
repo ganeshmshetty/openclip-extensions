@@ -1,0 +1,7 @@
+{
+  "action.subaction.inbox.loadingMessage": "Adding to Inbox…",
+  "action.subaction.inbox.title": "Add to Inbox",
+  "action.subaction.quickentry.loadingMessage": "Opening Quick Entry…",
+  "action.subaction.quickentry.title": "Quick Entry",
+  "description": "Send selected text to OmniFocus 4 as an Inbox task or via Quick Entry."
+}

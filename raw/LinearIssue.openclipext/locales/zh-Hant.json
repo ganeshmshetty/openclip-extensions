@@ -1,0 +1,8 @@
+{
+  "action.loadingMessage": "正在建立 Linear 議題…",
+  "action.title": "建立 Linear 議題",
+  "description": "用選取的文字建立 Linear 議題。第一行作為標題，其餘作為描述。",
+  "name": "Linear 議題",
+  "option.apiKey.label": "API 金鑰",
+  "option.teamKey.label": "團隊標識"
+}

@@ -1,0 +1,5 @@
+{
+  "action.title": "Rimuovi indicatori di citazione",
+  "description": "Rimuovi gli indicatori di citazione in stile email \"> \" dall'inizio di ogni riga, compresi quelli annidati.",
+  "name": "Rimuovi indicatori di citazione"
+}

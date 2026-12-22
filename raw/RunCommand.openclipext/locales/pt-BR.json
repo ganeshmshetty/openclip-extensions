@@ -1,0 +1,9 @@
+{
+  "action.title": "Executar no Terminal",
+  "description": "Executar o texto selecionado como comando na janela de terminal ativa, com texto opcional antes ou depois. Compatível com Terminal, iTerm2, Warp, Ghostty, kitty e cmux.",
+  "name": "Executar no Terminal",
+  "option.append.label": "Adicionar comando ao final",
+  "option.newtab.label": "Usar nova aba",
+  "option.prepend.label": "Prefixar comando",
+  "option.term.label": "Emulador de terminal"
+}

@@ -1,0 +1,6 @@
+{
+  "action.title": "各行の空白をトリム",
+  "description": "すべての行の先頭や末尾の空白を削除します。",
+  "name": "各行の空白をトリム",
+  "option.mode.label": "トリム位置"
+}

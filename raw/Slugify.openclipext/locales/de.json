@@ -1,0 +1,5 @@
+{
+  "action.title": "Slugify",
+  "description": "Ersetzt Leerzeichen durch Bindestriche, entfernt Sonderzeichen und schreibt klein.",
+  "name": "Slugify"
+}

@@ -1,0 +1,8 @@
+{
+  "action.loadingMessage": "Befehl wird ausgeführt…",
+  "action.title": "Schnelle Shell",
+  "description": "Führt Shell-Befehle still im Hintergrund aus, mit adaptivem visuellem Feedback, Status-Toasts sowie Optionen zum Voranstellen und Anhängen.",
+  "name": "Schnelle Shell",
+  "option.append.label": "Befehl anhängen",
+  "option.prepend.label": "Befehl voranstellen"
+}

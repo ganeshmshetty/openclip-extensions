@@ -1,0 +1,5 @@
+{
+  "action.title": "大驼峰命名",
+  "description": "将选中文本转换为大驼峰命名 (PascalCase)。",
+  "name": "大驼峰命名 (PascalCase)"
+}

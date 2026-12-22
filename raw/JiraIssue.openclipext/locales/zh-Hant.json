@@ -1,0 +1,11 @@
+{
+  "action.loadingMessage": "正在建立 Jira 問題…",
+  "action.title": "建立 Jira 問題",
+  "description": "用選取的文字建立 Jira 問題。第一行作為摘要，其餘作為描述。",
+  "name": "Jira 問題",
+  "option.apiToken.label": "API 權杖",
+  "option.email.label": "電子郵件",
+  "option.issueType.label": "問題類型",
+  "option.projectKey.label": "專案鍵",
+  "option.siteUrl.label": "網站網址"
+}

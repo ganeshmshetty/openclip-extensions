@@ -1,0 +1,6 @@
+{
+  "action.title": "Google 翻译",
+  "description": "使用 Google 翻译将选中文本翻译为你选择的目标语言。",
+  "name": "Google 翻译",
+  "option.targetLang.label": "翻译为"
+}

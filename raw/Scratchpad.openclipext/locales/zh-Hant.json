@@ -1,0 +1,5 @@
+{
+  "action.toast.message": "已新增到 Scratchpad",
+  "description": "將選取的文字附加到 Scratchpad。",
+  "name": "儲存到 Scratchpad"
+}

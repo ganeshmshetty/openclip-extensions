@@ -1,0 +1,10 @@
+{
+  "action.title": "TickTick에 추가",
+  "description": "선택 항목을 TickTick에 할 일로 추가합니다.",
+  "name": "TickTick",
+  "option.list.label": "목록(선택 사항)",
+  "option.priority.label": "우선순위",
+  "option.splitNotes.label": "첫 줄을 제목으로(나머지는 메모)",
+  "option.tags.label": "태그(쉼표로 구분)",
+  "option.when.label": "날짜(종일)"
+}

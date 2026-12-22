@@ -1,0 +1,7 @@
+{
+  "action.title": "二维码",
+  "description": "根据文本或网址生成二维码，支持实时预览、保存、复制及拖拽。",
+  "name": "二维码",
+  "option.errorCorrection.label": "容错级别",
+  "option.format.label": "格式"
+}

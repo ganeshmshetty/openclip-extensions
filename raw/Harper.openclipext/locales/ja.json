@@ -1,0 +1,9 @@
+{
+  "action.subaction.check.title": "文章をチェック",
+  "action.subaction.dictionary.title": "辞書に追加",
+  "action.subaction.fix.title": "文章を修正",
+  "action.subaction.forget.title": "辞書から削除",
+  "action.subaction.report.title": "レポートをコピー",
+  "description": "オフライン文法チェッカー Harper で選択テキストを校正します。",
+  "option.dialect.label": "英語の方言"
+}

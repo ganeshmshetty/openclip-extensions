@@ -1,32 +1,15 @@
 {
   "identifier": "com.openclip.wikipedia",
-  "name": {
-    "en": "Wikipedia Search",
-    "zh-Hans": "维基百科搜索",
-    "zh-Hant": "維基百科搜尋",
-    "ja": "Wikipedia 検索",
-    "fr": "Recherche Wikipédia"
-  },
-  "version": "1.1.0",
-  "minOpenClipVersion": "1.0.0",
+  "name": "%name%",
+  "version": "1.1.1",
+  "minOpenClipVersion": "1.13.0",
   "author": "OpenClip Team",
-  "description": {
-    "en": "Look up the selected text on Wikipedia.",
-    "zh-Hans": "在维基百科上查询选中的词条内容。",
-    "zh-Hant": "在維基百科上查詢選取的詞條內容。",
-    "ja": "選択したテキストを Wikipedia で調べます。",
-    "fr": "Rechercher le texte sélectionné sur Wikipédia."
-  },
+  "description": "%description%",
   "action": {
-    "title": {
-      "en": "Wikipedia",
-      "zh-Hans": "维基百科",
-      "zh-Hant": "維基百科",
-      "ja": "Wikipedia",
-      "fr": "Wikipédia"
-    },
+    "title": "%action.title%",
     "icon": "book",
     "url": "https://en.wikipedia.org/wiki/Special:Search?search={text}",
     "type": "url"
-  }
+  },
+  "releaseNotes": "Localize strings with shared locale files."
 }

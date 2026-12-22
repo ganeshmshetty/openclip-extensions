@@ -1,0 +1,4 @@
+{
+  "description": "Apply ROT13 substitution cipher to selected text.",
+  "name": "ROT13 Cipher"
+}

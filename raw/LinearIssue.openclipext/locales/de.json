@@ -1,0 +1,8 @@
+{
+  "action.loadingMessage": "Linear-Vorgang wird erstellt…",
+  "action.title": "Linear-Issue erstellen",
+  "description": "Erstellt ein Linear-Issue aus dem ausgewählten Text. Die erste Zeile wird zum Titel, der Rest zur Beschreibung.",
+  "name": "Linear-Issue",
+  "option.apiKey.label": "API-Schlüssel",
+  "option.teamKey.label": "Team-Schlüssel"
+}

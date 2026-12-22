@@ -1,42 +1,18 @@
 {
   "identifier": "com.openclip.urlencode",
-  "name": {
-    "en": "URL Encode",
-    "zh-Hans": "URL 编解码",
-    "zh-Hant": "URL 編解碼",
-    "ja": "URL 変換",
-    "fr": "Encodage URL"
-  },
-  "version": "1.0.0",
-  "minOpenClipVersion": "1.1.0",
+  "name": "%name%",
+  "version": "1.0.1",
+  "minOpenClipVersion": "1.13.0",
   "author": "OpenClip Team",
-  "description": {
-    "en": "Percent-encode or decode the selected text.",
-    "zh-Hans": "对选中文本进行百分比编码或解码。",
-    "zh-Hant": "對選中文本進行百分比編碼或解碼。",
-    "ja": "選択したテキストをパーセントエンコードまたはデコードします。",
-    "fr": "Encoder ou décoder le texte sélectionné avec des pourcentages."
-  },
+  "description": "%description%",
   "action": {
-    "title": {
-      "en": "URL Encode",
-      "zh-Hans": "URL 编解码",
-      "zh-Hant": "URL 編解碼",
-      "ja": "URL 変換",
-      "fr": "Encodage URL"
-    },
+    "title": "%action.title%",
     "icon": "icon.svg",
     "type": "group",
     "subActions": [
       {
         "id": "encode",
-        "title": {
-          "en": "URL Encode",
-          "zh-Hans": "URL 编码",
-          "zh-Hant": "URL 編碼",
-          "ja": "URL エンコード",
-          "fr": "Encoder URL"
-        },
+        "title": "%action.subaction.encode.title%",
         "icon": "icon.svg",
         "type": "javascript",
         "script": "encode.js",
@@ -44,13 +20,7 @@
       },
       {
         "id": "decode",
-        "title": {
-          "en": "URL Decode",
-          "zh-Hans": "URL 解码",
-          "zh-Hant": "URL 解碼",
-          "ja": "URL デコード",
-          "fr": "Décoder URL"
-        },
+        "title": "%action.subaction.decode.title%",
         "icon": "icon.svg",
         "type": "javascript",
         "script": "decode.js",
@@ -60,5 +30,6 @@
         }
       }
     ]
-  }
+  },
+  "releaseNotes": "Localize strings with shared locale files."
 }

@@ -1,0 +1,14 @@
+{
+  "action.loadingMessage": "Rendering Code Image…",
+  "action.title": "Code Image",
+  "description": "Turn selected code into styled PNG or SVG images with 12 themes, offline.",
+  "name": "Code Image",
+  "option.background.label": "Show background",
+  "option.darkMode.label": "Dark mode",
+  "option.format.label": "Format",
+  "option.lineNumbers.label": "Show line numbers",
+  "option.padding.label": "Padding (pixels)",
+  "option.scale.label": "PNG scale multiplier",
+  "option.theme.label": "Theme",
+  "option.title.label": "Window title (optional)"
+}

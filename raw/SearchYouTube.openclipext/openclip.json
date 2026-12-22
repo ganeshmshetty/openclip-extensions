@@ -1,31 +1,14 @@
 {
   "identifier": "com.openclip.youtube",
-  "name": {
-    "en": "Search YouTube",
-    "zh-Hans": "YouTube 搜索",
-    "zh-Hant": "YouTube 搜尋",
-    "ja": "YouTube 検索",
-    "fr": "Recherche YouTube"
-  },
-  "version": "1.1.0",
-  "minOpenClipVersion": "1.0.0",
+  "name": "%name%",
+  "version": "1.1.1",
+  "minOpenClipVersion": "1.13.0",
   "author": "OpenClip Team",
-  "description": {
-    "en": "Search YouTube for the selected text.",
-    "zh-Hans": "在 YouTube 上搜索选中的文本。",
-    "zh-Hant": "在 YouTube 上搜尋選取的文字。",
-    "ja": "選択したテキストを YouTube で検索します。",
-    "fr": "Rechercher le texte sélectionné sur YouTube."
-  },
+  "description": "%description%",
   "action": {
-    "title": {
-      "en": "Search YouTube",
-      "zh-Hans": "YouTube 搜索",
-      "zh-Hant": "YouTube 搜尋",
-      "ja": "YouTube 検索",
-      "fr": "Rechercher sur YouTube"
-    },
+    "title": "%action.title%",
     "icon": "play.circle",
     "url": "https://www.youtube.com/results?search_query={text}"
-  }
+  },
+  "releaseNotes": "Localize strings with shared locale files."
 }

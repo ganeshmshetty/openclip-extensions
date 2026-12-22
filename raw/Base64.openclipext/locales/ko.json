@@ -1,0 +1,6 @@
+{
+  "action.subaction.decode.title": "Base64 디코드",
+  "action.subaction.encode.title": "Base64 인코딩",
+  "description": "선택한 텍스트를 Base64로 인코딩하거나 디코딩합니다.",
+  "name": "Base64"
+}

@@ -1,0 +1,9 @@
+{
+  "action.title": "Im Terminal ausführen",
+  "description": "Den ausgewählten Text mit optionalem vorangestelltem/nachgestelltem Text als Befehl im aktiven Terminalfenster ausführen. Unterstützt Terminal, iTerm2, Warp, Ghostty, kitty und cmux.",
+  "name": "Im Terminal ausführen",
+  "option.append.label": "Befehl anhängen",
+  "option.newtab.label": "Neuen Tab verwenden",
+  "option.prepend.label": "Befehl voranstellen",
+  "option.term.label": "Terminal-Emulator"
+}

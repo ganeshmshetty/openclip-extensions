@@ -1,0 +1,8 @@
+{
+  "action.loadingMessage": "Verkorten…",
+  "action.title": "Link verkorten",
+  "description": "De geselecteerde URL inkorten met is.gd of v.gd, met optionele automatische terugval.",
+  "name": "Link verkorten",
+  "option.automaticFallback.label": "Andere service automatisch proberen",
+  "option.domain.label": "Voorkeursservice"
+}

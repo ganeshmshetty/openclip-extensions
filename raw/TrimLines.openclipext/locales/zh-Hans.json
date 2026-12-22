@@ -1,0 +1,6 @@
+{
+  "action.title": "修剪行空白",
+  "description": "清除选中文本中每一行开头和/或结尾的多余空白。",
+  "name": "修剪每行空格",
+  "option.mode.label": "修剪位置"
+}

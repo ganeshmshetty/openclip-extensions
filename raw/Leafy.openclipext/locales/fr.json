@@ -1,0 +1,9 @@
+{
+  "action.subaction.anki.title": "Ajouter à Anki",
+  "action.subaction.anki.toast.message": "Enregistré dans Leafy",
+  "action.subaction.define.title": "Rechercher",
+  "action.subaction.save.title": "Enregistrer",
+  "action.subaction.save.toast.message": "Enregistré dans Leafy",
+  "action.subaction.translate.title": "Traduire",
+  "description": "Recherchez, traduisez ou enregistrez le mot sélectionné avec Leafy."
+}

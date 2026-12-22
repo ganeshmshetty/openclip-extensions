@@ -1,0 +1,5 @@
+{
+  "action.title": "Convertir l'heure",
+  "description": "Convertir l'horodatage Unix en date UTC lisible.",
+  "name": "Convertisseur horodatage Unix"
+}

@@ -1,0 +1,5 @@
+{
+  "action.title": "Tri alphabétique",
+  "description": "Trie les lignes par ordre alphabétique (de A à Z).",
+  "name": "Trier par ordre alphabétique"
+}

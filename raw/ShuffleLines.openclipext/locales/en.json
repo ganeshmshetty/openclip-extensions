@@ -1,0 +1,5 @@
+{
+  "action.title": "Shuffle Lines",
+  "description": "Randomize the order of lines in the selected text.",
+  "name": "Shuffle Lines"
+}

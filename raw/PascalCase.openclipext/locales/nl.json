@@ -1,0 +1,5 @@
+{
+  "action.title": "PascalCase",
+  "description": "Zet de geselecteerde tekst om naar PascalCase.",
+  "name": "PascalCase"
+}

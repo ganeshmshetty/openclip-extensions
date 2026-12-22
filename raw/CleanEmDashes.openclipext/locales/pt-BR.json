@@ -1,0 +1,8 @@
+{
+  "action.title": "Limpar travessões",
+  "description": "Limpa travessões excessivos gerados por IA e os converte em pontuação natural.",
+  "name": "Limpar travessões",
+  "option.cleanDoubleHyphens.label": "Limpar hífens duplos (--)",
+  "option.cleanEnDashes.label": "Limpar meias-riscas com espaços ( – )",
+  "option.style.label": "Estilo de substituição"
+}

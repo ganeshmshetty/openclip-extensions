@@ -1,22 +1,10 @@
 {
   "identifier": "com.openclip.linecount",
-  "name": {
-    "en": "Line Count",
-    "zh-Hans": "行数统计",
-    "zh-Hant": "行數統計",
-    "ja": "行数カウント",
-    "fr": "Nombre de lignes"
-  },
-  "version": "1.3.0",
-  "minOpenClipVersion": "1.1.0",
+  "name": "%name%",
+  "version": "1.3.1",
+  "minOpenClipVersion": "1.13.0",
   "author": "OpenClip Team",
-  "description": {
-    "en": "Count the lines in the selected text.",
-    "zh-Hans": "统计选中文本中的行数。",
-    "zh-Hant": "統計選取文字中的行數。",
-    "ja": "選択したテキストの行数をカウントします。",
-    "fr": "Compte les lignes du texte sélectionné."
-  },
+  "description": "%description%",
   "keywords": [
     "line",
     "lines",
@@ -29,17 +17,12 @@
     "lignes"
   ],
   "action": {
-    "title": {
-      "en": "Line Count",
-      "zh-Hans": "行数统计",
-      "zh-Hant": "行數統計",
-      "ja": "行数をカウント",
-      "fr": "Compter les lignes"
-    },
+    "title": "%action.title%",
     "icon": "icon.svg",
     "type": "javascript",
     "script": "main.js",
     "inline": true,
     "output": "text"
-  }
+  },
+  "releaseNotes": "Localize strings with shared locale files."
 }

@@ -1,0 +1,8 @@
+{
+  "action.loadingMessage": "명령 실행 중…",
+  "action.title": "빠른 Shell",
+  "description": "적응형 시각적 피드백, 상태 토스트, 명령 앞/뒤 추가 옵션과 함께 셸 명령을 백그라운드에서 조용히 실행합니다.",
+  "name": "빠른 Shell",
+  "option.append.label": "명령 추가(뒤에)",
+  "option.prepend.label": "명령 앞에 추가"
+}

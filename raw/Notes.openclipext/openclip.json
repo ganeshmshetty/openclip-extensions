@@ -1,33 +1,16 @@
 {
   "identifier": "com.openclip.notes",
-  "name": {
-    "en": "Notes",
-    "zh-Hans": "备忘录",
-    "zh-Hant": "備忘錄",
-    "ja": "メモ",
-    "fr": "Notes"
-  },
-  "version": "1.1.0",
-  "minOpenClipVersion": "1.0.0",
+  "name": "%name%",
+  "version": "1.1.1",
+  "minOpenClipVersion": "1.13.0",
   "author": "OpenClip Team",
-  "description": {
-    "en": "Open the inline Notes popup (New Note) for the selected text.",
-    "zh-Hans": "针对选中文本打开备忘录内联弹窗（新建备忘录）。",
-    "zh-Hant": "針對選取文字開啟備忘錄內嵌彈窗（新增備忘錄）。",
-    "ja": "選択したテキストで「メモ」のインラインポップアップ（新規メモ）を開きます。",
-    "fr": "Ouvrir la fenêtre contextuelle Notes (Nouvelle note) pour le texte sélectionné."
-  },
+  "description": "%description%",
   "action": {
-    "title": {
-      "en": "New Note",
-      "zh-Hans": "新建备忘录",
-      "zh-Hant": "新增備忘錄",
-      "ja": "新規メモ",
-      "fr": "Nouvelle note"
-    },
+    "title": "%action.title%",
     "icon": "note.text",
     "type": "javascript",
     "script": "main.js",
     "output": "none"
-  }
+  },
+  "releaseNotes": "Localize strings with shared locale files."
 }

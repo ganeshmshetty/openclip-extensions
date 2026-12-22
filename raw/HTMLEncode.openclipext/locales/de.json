@@ -1,0 +1,7 @@
+{
+  "action.subaction.decode.title": "HTML dekodieren",
+  "action.subaction.encode.title": "HTML-Kodierung",
+  "action.title": "HTML-Entitäten",
+  "description": "HTML-Sonderzeichenentitäten kodieren oder dekodieren.",
+  "name": "HTML-Entitäten"
+}

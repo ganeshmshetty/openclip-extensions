@@ -1,0 +1,5 @@
+{
+  "action.title": "Extract Phones",
+  "description": "Regex-extract all phone numbers into a clean list.",
+  "name": "Extract Phones"
+}

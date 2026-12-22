@@ -1,0 +1,5 @@
+{
+  "action.title": "Render HTML",
+  "description": "Interpret the selected HTML markup and paste it as rendered rich text.",
+  "name": "Render HTML"
+}

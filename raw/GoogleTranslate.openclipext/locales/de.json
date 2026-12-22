@@ -1,0 +1,6 @@
+{
+  "action.title": "Google Übersetzer",
+  "description": "Den ausgewählten Text mit Google Translate in die gewünschte Sprache übersetzen.",
+  "name": "Google Übersetzer",
+  "option.targetLang.label": "Übersetzen nach"
+}

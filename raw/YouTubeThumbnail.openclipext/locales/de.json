@@ -1,0 +1,6 @@
+{
+  "action.loadingMessage": "Miniaturansicht wird geladen…",
+  "action.title": "Vorschaubild",
+  "description": "Lädt das Vorschaubild in voller Auflösung für einen ausgewählten YouTube-Videolink herunter.",
+  "name": "YouTube-Vorschaubild"
+}

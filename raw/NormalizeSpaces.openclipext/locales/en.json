@@ -1,0 +1,5 @@
+{
+  "action.title": "Normalize Spaces",
+  "description": "Collapse consecutive whitespace into single spaces.",
+  "name": "Normalize Spaces"
+}

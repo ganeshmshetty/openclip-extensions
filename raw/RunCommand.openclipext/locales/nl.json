@@ -1,0 +1,9 @@
+{
+  "action.title": "Uitvoeren in Terminal",
+  "description": "De geselecteerde tekst uitvoeren als opdracht in het actieve terminalvenster, met optionele tekst voor of na. Ondersteunt Terminal, iTerm2, Warp, Ghostty, kitty en cmux.",
+  "name": "Uitvoeren in Terminal",
+  "option.append.label": "Opdracht toevoegen (achteraan)",
+  "option.newtab.label": "Nieuw tabblad gebruiken",
+  "option.prepend.label": "Opdracht vooraf laten gaan",
+  "option.term.label": "Terminalemulator"
+}

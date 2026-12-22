@@ -1,0 +1,5 @@
+{
+  "action.title": "Slugify",
+  "description": "Replace spaces with hyphens, remove special characters, and downcase.",
+  "name": "Slugify"
+}

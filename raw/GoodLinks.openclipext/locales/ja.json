@@ -1,0 +1,5 @@
+{
+  "action.toast.message": "GoodLinks に保存しました",
+  "description": "選択した URL を GoodLinks に保存します。",
+  "name": "GoodLinks に保存"
+}

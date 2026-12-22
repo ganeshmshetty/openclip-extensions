@@ -1,0 +1,7 @@
+{
+  "action.subaction.inbox.loadingMessage": "Wird zum Posteingang hinzugefügt…",
+  "action.subaction.inbox.title": "Zum Posteingang hinzufügen",
+  "action.subaction.quickentry.loadingMessage": "Schnelleingabe wird geöffnet…",
+  "action.subaction.quickentry.title": "Schnelleingabe",
+  "description": "Ausgewählten Text als Posteingangsaufgabe an OmniFocus 4 senden oder über die Schnelleingabe."
+}

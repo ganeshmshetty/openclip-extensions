@@ -1,0 +1,8 @@
+{
+  "action.title": "Em-streepjes opschonen",
+  "description": "Schoont overmatige door AI gegenereerde em-streepjes op en zet ze om in natuurlijke leestekens.",
+  "name": "Em-streepjes opschonen",
+  "option.cleanDoubleHyphens.label": "Dubbele streepjes (--) opschonen",
+  "option.cleanEnDashes.label": "Gespacieerde halve streepjes ( – ) opschonen",
+  "option.style.label": "Vervangingsstijl"
+}

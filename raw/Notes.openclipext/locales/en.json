@@ -1,0 +1,5 @@
+{
+  "action.title": "New Note",
+  "description": "Open the inline Notes popup (New Note) for the selected text.",
+  "name": "Notes"
+}

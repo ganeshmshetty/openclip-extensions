@@ -1,0 +1,7 @@
+{
+  "action.subaction.decode.title": "Décoder URL",
+  "action.subaction.encode.title": "Encoder URL",
+  "action.title": "Encodage URL",
+  "description": "Encoder ou décoder le texte sélectionné avec des pourcentages.",
+  "name": "Encodage URL"
+}

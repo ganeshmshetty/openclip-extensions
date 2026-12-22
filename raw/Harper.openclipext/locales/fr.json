@@ -1,0 +1,9 @@
+{
+  "action.subaction.check.title": "Vérifier le texte",
+  "action.subaction.dictionary.title": "Ajouter au dictionnaire",
+  "action.subaction.fix.title": "Corriger le texte",
+  "action.subaction.forget.title": "Retirer du dictionnaire",
+  "action.subaction.report.title": "Copier le rapport",
+  "description": "Relisez la sélection avec Harper, le correcteur grammatical hors ligne.",
+  "option.dialect.label": "Variante d’anglais"
+}

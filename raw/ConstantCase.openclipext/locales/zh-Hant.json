@@ -1,0 +1,5 @@
+{
+  "action.title": "常數命名",
+  "description": "將選取的文字轉換為 CONSTANT_CASE 常數命名（全大寫底線）。",
+  "name": "常數命名"
+}

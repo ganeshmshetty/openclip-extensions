@@ -1,0 +1,8 @@
+{
+  "action.secondaryToast.message": "Stacked on top",
+  "action.title": "Stack",
+  "action.toast.message": "Stacked",
+  "description": "Stack selected text onto your clipboard. Right-click or Shift-click to stack on top.",
+  "name": "Stack Clipboard",
+  "option.separator.label": "Separator"
+}

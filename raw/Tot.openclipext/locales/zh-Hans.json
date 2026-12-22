@@ -1,0 +1,6 @@
+{
+  "action.title": "追加到 Tot",
+  "description": "将选中文本追加到 Tot 的指定页面 (Dot)。",
+  "name": "追加到 Tot",
+  "option.page.label": "Tot 页面"
+}

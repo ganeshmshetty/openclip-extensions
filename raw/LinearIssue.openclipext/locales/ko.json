@@ -1,0 +1,8 @@
+{
+  "action.loadingMessage": "Linear 이슈 생성 중…",
+  "action.title": "Linear 이슈 만들기",
+  "description": "선택한 텍스트로 Linear 이슈를 만듭니다. 첫 줄은 제목이 되고 나머지는 설명이 됩니다.",
+  "name": "Linear 이슈",
+  "option.apiKey.label": "API 키",
+  "option.teamKey.label": "팀 키"
+}

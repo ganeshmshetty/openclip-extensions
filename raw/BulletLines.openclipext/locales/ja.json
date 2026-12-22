@@ -1,0 +1,5 @@
+{
+  "action.title": "箇条書きリスト",
+  "description": "各行を Markdown の箇条書きリストに変換します。",
+  "name": "箇条書きリスト"
+}

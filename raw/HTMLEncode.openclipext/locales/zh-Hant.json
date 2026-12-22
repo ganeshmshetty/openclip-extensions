@@ -1,0 +1,7 @@
+{
+  "action.subaction.decode.title": "HTML 解碼",
+  "action.subaction.encode.title": "HTML 編碼",
+  "action.title": "HTML 實體",
+  "description": "對選中文本進行 HTML 實體編碼或解碼。",
+  "name": "HTML 實體編解碼"
+}

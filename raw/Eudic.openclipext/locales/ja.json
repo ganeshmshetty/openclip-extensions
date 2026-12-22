@@ -1,0 +1,5 @@
+{
+  "action.title": "Eudic で検索",
+  "description": "選択したテキストを Eudic（欧路辞書）で調べます。",
+  "name": "Eudic"
+}

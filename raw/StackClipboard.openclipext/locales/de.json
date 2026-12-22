@@ -1,0 +1,8 @@
+{
+  "action.secondaryToast.message": "Oben gestapelt",
+  "action.title": "Stapeln",
+  "action.toast.message": "Gestapelt",
+  "description": "Stapelt den ausgewählten Text auf die Zwischenablage. Rechtsklick oder Umschalt-Klick, um obenauf zu stapeln.",
+  "name": "Zwischenablage stapeln",
+  "option.separator.label": "Trennzeichen"
+}

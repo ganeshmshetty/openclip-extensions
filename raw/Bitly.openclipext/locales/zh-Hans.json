@@ -1,0 +1,7 @@
+{
+  "action.loadingMessage": "正在使用 Bitly 缩短…",
+  "action.title": "使用 Bitly 缩短链接",
+  "description": "使用 Bitly 缩短所选网址，并以文本形式返回短链接。",
+  "name": "Bitly 短网址",
+  "option.accessToken.label": "访问令牌"
+}

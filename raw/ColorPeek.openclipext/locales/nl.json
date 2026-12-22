@@ -1,0 +1,5 @@
+{
+  "action.title": "Kleurvoorbeeld",
+  "description": "Toont een hexkleur in de selectie als kleurstaal. De actie verschijnt alleen bij selecties met een hexcode.",
+  "name": "Kleurvoorbeeld"
+}

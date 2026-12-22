@@ -1,0 +1,14 @@
+{
+  "action.loadingMessage": "Code-Bild wird gerendert…",
+  "action.title": "Code-Bild",
+  "description": "Ausgewählten Code offline in gestaltete PNG- oder SVG-Bilder mit 12 Designs umwandeln.",
+  "name": "Code-Bild",
+  "option.background.label": "Hintergrund anzeigen",
+  "option.darkMode.label": "Dunkelmodus",
+  "option.format.label": "Format",
+  "option.lineNumbers.label": "Zeilennummern anzeigen",
+  "option.padding.label": "Abstand (Pixel)",
+  "option.scale.label": "PNG-Skalierungsfaktor",
+  "option.theme.label": "Design",
+  "option.title.label": "Fenstertitel (optional)"
+}

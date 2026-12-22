@@ -1,0 +1,10 @@
+{
+  "action.title": "Zu TickTick hinzufügen",
+  "description": "Fügt die Auswahl als Aufgabe zu TickTick hinzu.",
+  "name": "TickTick",
+  "option.list.label": "Liste (optional)",
+  "option.priority.label": "Priorität",
+  "option.splitNotes.label": "Erste Zeile als Titel (Rest als Notizen)",
+  "option.tags.label": "Tags (kommagetrennt)",
+  "option.when.label": "Datum (ganztägig)"
+}

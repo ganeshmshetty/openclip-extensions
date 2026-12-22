@@ -1,0 +1,7 @@
+{
+  "action.subaction.curl.title": "Guillemets courbes",
+  "action.subaction.straighten.title": "Guillemets droits",
+  "action.title": "Guillemets",
+  "description": "Convertit les guillemets droits en guillemets courbes, ou l'inverse.",
+  "name": "Guillemets typographiques"
+}

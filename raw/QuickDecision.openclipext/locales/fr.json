@@ -1,0 +1,11 @@
+{
+  "action.option.affirmativeLabel.label": "Libellé positif (Oui)",
+  "action.option.apiKey.label": "Clé API",
+  "action.option.endpoint.label": "URL du point de terminaison",
+  "action.option.model.label": "Modèle",
+  "action.option.negativeLabel.label": "Libellé négatif (Non)",
+  "action.option.question.label": "Question",
+  "action.title": "Décision rapide",
+  "description": "Prend des décisions binaires rapides sur le texte sélectionné.",
+  "name": "Décision rapide"
+}

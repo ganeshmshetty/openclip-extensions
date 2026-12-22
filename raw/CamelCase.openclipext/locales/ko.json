@@ -1,0 +1,5 @@
+{
+  "action.title": "camelCase",
+  "description": "선택한 텍스트를 camelCase로 변환합니다.",
+  "name": "camelCase"
+}

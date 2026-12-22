@@ -1,0 +1,5 @@
+{
+  "action.title": "Aufzählungszeilen",
+  "description": "Wandelt einfache Zeilen in eine Markdown-Aufzählungsliste um.",
+  "name": "Aufzählungszeilen"
+}

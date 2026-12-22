@@ -1,0 +1,5 @@
+{
+  "action.title": "snake_case",
+  "description": "Wandelt ausgewählten Text in snake_case um.",
+  "name": "Snake Case"
+}

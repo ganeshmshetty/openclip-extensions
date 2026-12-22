@@ -1,0 +1,5 @@
+{
+  "action.title": "Capitalizar palabras",
+  "description": "Pone en mayúscula la primera letra de cada palabra.",
+  "name": "Capitalizar palabras"
+}

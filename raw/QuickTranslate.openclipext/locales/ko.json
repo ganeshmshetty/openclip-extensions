@@ -1,0 +1,8 @@
+{
+  "action.title": "빠른 번역",
+  "description": "선택한 텍스트를 즉시 번역합니다 — 결과는 팝업에서 미리 보거나 제자리에 붙여넣습니다. 키가 전혀 필요 없음: 원본 언어 자동 감지 기능으로 Google, LibreTranslate, SimplyTranslate, Lingva 엔드포인트를 순차적으로 사용합니다.",
+  "name": "빠른 번역",
+  "option.alreadyTarget.label": "텍스트가 이미 해당 언어인 경우",
+  "option.secondLang.label": "보조 언어(오른쪽 클릭 / ⇧ 클릭)",
+  "option.targetLang.label": "기본 언어(클릭)"
+}

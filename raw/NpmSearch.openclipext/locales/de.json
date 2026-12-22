@@ -1,0 +1,5 @@
+{
+  "action.title": "npm-Suche",
+  "description": "Sucht JavaScript-Pakete in der npm-Registry.",
+  "name": "npm-Suche"
+}

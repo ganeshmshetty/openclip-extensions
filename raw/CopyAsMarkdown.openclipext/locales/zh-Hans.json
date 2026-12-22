@@ -1,0 +1,10 @@
+{
+  "action.option.bulletListMarker.label": "项目符号标记",
+  "action.option.emDelimiter.label": "斜体定界符",
+  "action.option.headingStyle.label": "标题样式",
+  "action.option.linkStyle.label": "链接样式",
+  "action.option.strongDelimiter.label": "粗体定界符",
+  "action.title": "复制为 Markdown",
+  "description": "将选中文本的 HTML 转换为 Markdown 并复制到剪贴板。",
+  "name": "复制为 Markdown"
+}

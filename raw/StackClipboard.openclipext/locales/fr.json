@@ -1,0 +1,8 @@
+{
+  "action.secondaryToast.message": "Empilé au début",
+  "action.title": "Empiler",
+  "action.toast.message": "Empilé",
+  "description": "Empile le texte sélectionné dans le presse-papiers. Clic droit ou Maj-clic pour empiler au début.",
+  "name": "Empiler dans le presse-papiers",
+  "option.separator.label": "Séparateur"
+}

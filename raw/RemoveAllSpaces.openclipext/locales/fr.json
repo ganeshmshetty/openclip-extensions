@@ -1,0 +1,5 @@
+{
+  "action.title": "Supprimer tous les espaces",
+  "description": "Supprime tous les espaces du texte sélectionné.",
+  "name": "Supprimer tous les espaces"
+}

@@ -1,0 +1,5 @@
+{
+  "action.title": "URLを抽出",
+  "description": "正規表現ですべての HTTP/HTTPS リンクを抽出してリスト化します。",
+  "name": "URLを抽出"
+}

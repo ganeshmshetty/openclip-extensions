@@ -1,0 +1,6 @@
+{
+  "action.title": "リーディングリスト",
+  "action.toast.message": "リーディングリストに追加しました",
+  "description": "選択した URL を Safari のリーディングリストに保存します。",
+  "name": "Safari リーディングリストに追加"
+}

@@ -1,0 +1,5 @@
+{
+  "action.title": "Remove All Spaces",
+  "description": "Strip all whitespace from the selected text.",
+  "name": "Remove All Spaces"
+}

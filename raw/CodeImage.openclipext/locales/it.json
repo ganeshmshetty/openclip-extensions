@@ -1,0 +1,14 @@
+{
+  "action.loadingMessage": "Rendering dell'immagine del codice…",
+  "action.title": "Immagine del codice",
+  "description": "Trasforma il codice selezionato in immagini PNG o SVG stilizzate con 12 temi, offline.",
+  "name": "Immagine del codice",
+  "option.background.label": "Mostra sfondo",
+  "option.darkMode.label": "Modalità scura",
+  "option.format.label": "Formato",
+  "option.lineNumbers.label": "Mostra numeri di riga",
+  "option.padding.label": "Spaziatura (pixel)",
+  "option.scale.label": "Moltiplicatore di scala PNG",
+  "option.theme.label": "Tema",
+  "option.title.label": "Titolo della finestra (facoltativo)"
+}

@@ -1,0 +1,11 @@
+{
+  "action.subaction.bump-major.title": "메이저 올리기",
+  "action.subaction.bump-minor.title": "마이너 버전 올리기",
+  "action.subaction.bump-patch.title": "패치 버전 올리기",
+  "action.subaction.bump-prerelease.option.preid.label": "사전 릴리스 식별자(예: alpha, beta, rc)",
+  "action.subaction.bump-prerelease.option.prestart.label": "첫 번째 사전 릴리스 번호",
+  "action.subaction.bump-prerelease.title": "사전 릴리스 버전 올리기",
+  "action.title": "시맨틱 버전",
+  "description": "선택한 시맨틱 버전의 메이저, 마이너, 패치 또는 사전 릴리스 부분을 올립니다.",
+  "name": "시맨틱 버전"
+}

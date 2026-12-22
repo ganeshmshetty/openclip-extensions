@@ -1,0 +1,5 @@
+{
+  "action.title": "Stack Overflow 搜索",
+  "description": "在 Stack Overflow 上搜索选中的代码或错误信息。",
+  "name": "Stack Overflow 搜索"
+}

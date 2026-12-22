@@ -1,0 +1,5 @@
+{
+  "action.title": "Remover linhas duplicadas",
+  "description": "Remove todas as linhas duplicadas da seleção.",
+  "name": "Remover linhas duplicadas"
+}

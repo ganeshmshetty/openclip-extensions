@@ -1,0 +1,5 @@
+{
+  "action.title": "CONSTANT_CASE",
+  "description": "Convertit le texte sélectionné en CONSTANT_CASE (snake case en majuscules).",
+  "name": "CONSTANT_CASE"
+}

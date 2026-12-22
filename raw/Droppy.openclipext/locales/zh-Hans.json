@@ -1,0 +1,6 @@
+{
+  "action.toast.message": "已添加到 Droppy",
+  "description": "一键将选中的链接、文件或文本笔记暂存到 Droppy 中。",
+  "name": "发送到 Droppy",
+  "option.target.label": "目标位置"
+}

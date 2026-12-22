@@ -1,0 +1,5 @@
+{
+  "action.title": "行加引号",
+  "description": "给每一行文本分别加上双引号。",
+  "name": "行加引号"
+}

@@ -1,32 +1,15 @@
 {
   "identifier": "com.openclip.drafts",
-  "name": {
-    "en": "Drafts Note",
-    "zh-Hans": "Drafts 笔记",
-    "zh-Hant": "Drafts 筆記",
-    "ja": "Drafts ノート",
-    "fr": "Note Drafts"
-  },
-  "version": "1.1.0",
-  "minOpenClipVersion": "1.0.0",
+  "name": "%name%",
+  "version": "1.1.1",
+  "minOpenClipVersion": "1.13.0",
   "author": "OpenClip Team",
-  "description": {
-    "en": "Create a new note in Drafts.",
-    "zh-Hans": "在 Drafts 中创建新笔记。",
-    "zh-Hant": "在 Drafts 中建立新筆記。",
-    "ja": "Drafts で新しいノートを作成します。",
-    "fr": "Créer une nouvelle note dans Drafts."
-  },
+  "description": "%description%",
   "action": {
-    "title": {
-      "en": "Drafts Note",
-      "zh-Hans": "Drafts 笔记",
-      "zh-Hant": "Drafts 筆記",
-      "ja": "Drafts ノート",
-      "fr": "Note Drafts"
-    },
+    "title": "%action.title%",
     "icon": "icon.svg",
     "type": "url",
     "url": "drafts://create?text={text}"
-  }
+  },
+  "releaseNotes": "Localize strings with shared locale files."
 }

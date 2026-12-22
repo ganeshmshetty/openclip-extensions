@@ -1,0 +1,6 @@
+{
+  "action.subaction.decode.title": "Base64 解码",
+  "action.subaction.encode.title": "Base64 编码",
+  "description": "将选中文本编码或解码为 Base64。",
+  "name": "Base64 编解码"
+}

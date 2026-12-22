@@ -1,0 +1,7 @@
+{
+  "action.subaction.curl.title": "굽은 따옴표",
+  "action.subaction.straighten.title": "곧은따옴표",
+  "action.title": "스마트 따옴표",
+  "description": "곧은 따옴표를 굽은 따옴표로, 또는 그 반대로 변환합니다.",
+  "name": "스마트 따옴표"
+}

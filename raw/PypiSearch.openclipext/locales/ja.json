@@ -1,0 +1,5 @@
+{
+  "action.title": "PyPI 検索",
+  "description": "PyPI で Python パッケージを検索します。",
+  "name": "PyPI 検索"
+}

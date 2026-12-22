@@ -1,0 +1,6 @@
+{
+  "action.title": "タイムスタンプ",
+  "description": "カーソル位置に現在の日時を貼り付けます。",
+  "name": "タイムスタンプ挿入",
+  "option.format.label": "日付形式"
+}

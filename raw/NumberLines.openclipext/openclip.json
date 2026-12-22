@@ -1,33 +1,16 @@
 {
   "identifier": "com.openclip.numberlines",
-  "name": {
-    "en": "Number Lines",
-    "zh-Hans": "行号标记",
-    "zh-Hant": "行號標記",
-    "ja": "行番号を追加",
-    "fr": "Numéroter les lignes"
-  },
-  "version": "1.1.0",
-  "minOpenClipVersion": "1.0.0",
+  "name": "%name%",
+  "version": "1.1.1",
+  "minOpenClipVersion": "1.13.0",
   "author": "OpenClip Team",
-  "description": {
-    "en": "Prefix each line with sequential numbers.",
-    "zh-Hans": "为每一行添加递增行号前缀。",
-    "zh-Hant": "為每一行加入遞增行號前綴。",
-    "ja": "各行の先頭に連番を付加します。",
-    "fr": "Préfixe chaque ligne avec des numéros séquentiels."
-  },
+  "description": "%description%",
   "action": {
-    "title": {
-      "en": "Number Lines",
-      "zh-Hans": "添加行号",
-      "zh-Hant": "加入行號",
-      "ja": "行番号を追加",
-      "fr": "Numéroter les lignes"
-    },
+    "title": "%action.title%",
     "icon": "icon.svg",
     "type": "javascript",
     "script": "main.js",
     "output": "text"
-  }
+  },
+  "releaseNotes": "Localize strings with shared locale files."
 }

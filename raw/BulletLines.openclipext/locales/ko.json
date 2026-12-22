@@ -1,0 +1,5 @@
+{
+  "action.title": "글머리 기호 줄",
+  "description": "일반 텍스트 줄을 Markdown 글머리 기호 목록으로 변환합니다.",
+  "name": "글머리 기호 줄"
+}

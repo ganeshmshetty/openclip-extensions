@@ -1,0 +1,5 @@
+{
+  "action.toast.message": "Enregistré dans GoodLinks",
+  "description": "Enregistrer l'URL sélectionnée dans GoodLinks.",
+  "name": "Enregistrer dans GoodLinks"
+}

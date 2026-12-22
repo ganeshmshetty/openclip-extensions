@@ -1,0 +1,6 @@
+{
+  "action.title": "Tijdstempel invoegen",
+  "description": "De huidige datum en tijd op de cursorpositie plakken.",
+  "name": "Tijdstempel invoegen",
+  "option.format.label": "Indeling"
+}

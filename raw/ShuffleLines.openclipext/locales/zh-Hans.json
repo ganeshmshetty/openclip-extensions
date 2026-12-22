@@ -1,0 +1,5 @@
+{
+  "action.title": "打乱行序",
+  "description": "随机打乱选中文本中的行顺序。",
+  "name": "打乱行序"
+}

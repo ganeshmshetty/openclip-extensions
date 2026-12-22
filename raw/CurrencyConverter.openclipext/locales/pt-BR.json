@@ -1,0 +1,6 @@
+{
+  "action.title": "Converter moeda",
+  "description": "Converte moedas mundiais diretamente em linha com base nas taxas de câmbio atuais.",
+  "name": "Conversor de moedas",
+  "option.targetCurrency.label": "Moeda de destino"
+}

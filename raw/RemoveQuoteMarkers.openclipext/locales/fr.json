@@ -1,0 +1,5 @@
+{
+  "action.title": "Retirer les « > »",
+  "description": "Supprime les marques de citation « > » des e-mails, même imbriquées, au début de chaque ligne.",
+  "name": "Retirer les marques de citation"
+}

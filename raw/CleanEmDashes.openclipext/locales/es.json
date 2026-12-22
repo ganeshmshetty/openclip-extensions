@@ -1,0 +1,8 @@
+{
+  "action.title": "Limpiar guiones largos",
+  "description": "Limpia los guiones largos excesivos generados por IA y los convierte en puntuación natural.",
+  "name": "Limpiar guiones largos",
+  "option.cleanDoubleHyphens.label": "Limpiar guiones dobles (--)",
+  "option.cleanEnDashes.label": "Limpiar semirrayas con espacios ( – )",
+  "option.style.label": "Estilo de reemplazo"
+}

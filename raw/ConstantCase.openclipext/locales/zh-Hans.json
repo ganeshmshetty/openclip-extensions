@@ -1,0 +1,5 @@
+{
+  "action.title": "常量命名",
+  "description": "将选中的文本转换为 CONSTANT_CASE 常量命名（全大写下划线）。",
+  "name": "常量命名"
+}

@@ -1,33 +1,16 @@
 {
   "identifier": "com.openclip.dotcase",
-  "name": {
-    "en": "Dot Case",
-    "zh-Hans": "点号命名",
-    "zh-Hant": "點號命名",
-    "ja": "ドットケース",
-    "fr": "Dot Case"
-  },
-  "version": "1.1.0",
-  "minOpenClipVersion": "1.0.0",
+  "name": "%name%",
+  "version": "1.1.1",
+  "minOpenClipVersion": "1.13.0",
   "author": "OpenClip Team",
-  "description": {
-    "en": "Convert selected text to dot.case.",
-    "zh-Hans": "将选中的文本转换为 dot.case 点号命名。",
-    "zh-Hant": "將選取的文字轉換為 dot.case 點號命名。",
-    "ja": "選択したテキストを dot.case に変換します。",
-    "fr": "Convertit le texte sélectionné en dot.case."
-  },
+  "description": "%description%",
   "action": {
-    "title": {
-      "en": "Dot Case",
-      "zh-Hans": "点号命名",
-      "zh-Hant": "點號命名",
-      "ja": "ドットケース",
-      "fr": "Dot Case"
-    },
+    "title": "%action.title%",
     "icon": "icon.svg",
     "type": "javascript",
     "script": "main.js",
     "output": "text"
-  }
+  },
+  "releaseNotes": "Localize strings with shared locale files."
 }

@@ -1,0 +1,7 @@
+{
+  "action.title": "QR 코드",
+  "description": "텍스트나 URL로 QR 코드를 생성하며 실시간 미리보기, 저장, 복사, 드래그를 지원합니다.",
+  "name": "QR 코드",
+  "option.errorCorrection.label": "오류 정정",
+  "option.format.label": "형식"
+}

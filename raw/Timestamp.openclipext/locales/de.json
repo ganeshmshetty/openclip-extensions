@@ -1,0 +1,6 @@
+{
+  "action.title": "Zeitstempel einfügen",
+  "description": "Aktuelles Datum und Uhrzeit an der Cursorposition einfügen.",
+  "name": "Zeitstempel einfügen",
+  "option.format.label": "Format"
+}

@@ -1,0 +1,12 @@
+{
+  "action.loadingMessage": "Rendu Mermaid…",
+  "action.title": "Rendre Mermaid",
+  "description": "Transformez le code Mermaid sélectionné en diagrammes SVG ou PNG hors ligne avec Mermaid 13.",
+  "name": "Rendre Mermaid",
+  "option.fontSize.label": "Taille du texte",
+  "option.format.label": "Format",
+  "option.padding.label": "Marge (pixels)",
+  "option.scale.label": "Multiplicateur de résolution PNG",
+  "option.theme.label": "Thème",
+  "option.transparent.label": "Arrière-plan transparent"
+}

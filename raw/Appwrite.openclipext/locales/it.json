@@ -1,0 +1,9 @@
+{
+  "action.subaction.execute-function.option.apiKey.label": "Chiave API (facoltativo)",
+  "action.subaction.execute-function.option.endpoint.label": "Endpoint",
+  "action.subaction.execute-function.option.functionId.label": "ID funzione",
+  "action.subaction.execute-function.option.method.label": "Metodo HTTP",
+  "action.subaction.execute-function.option.path.label": "Percorso",
+  "action.subaction.execute-function.option.projectId.label": "ID progetto",
+  "description": "Usa la selezione con il tuo progetto Appwrite: esegui una funzione su di essa e usa la risposta."
+}

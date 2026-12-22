@@ -1,0 +1,11 @@
+{
+  "action.loadingMessage": "Jira課題を作成中…",
+  "action.title": "Jira課題を作成",
+  "description": "選択したテキストからJira課題を作成します。1行目が要約、残りが説明になります。",
+  "name": "Jira 課題",
+  "option.apiToken.label": "APIトークン",
+  "option.email.label": "メールアドレス",
+  "option.issueType.label": "課題タイプ",
+  "option.projectKey.label": "プロジェクトキー",
+  "option.siteUrl.label": "サイトURL"
+}

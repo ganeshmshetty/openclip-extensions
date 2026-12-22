@@ -1,0 +1,8 @@
+{
+  "action.secondaryToast.message": "已堆叠至开头",
+  "action.title": "堆叠",
+  "action.toast.message": "已堆叠",
+  "description": "将选中文本堆叠到剪贴板末尾。右键或按住 Shift 单击可堆叠到开头。",
+  "name": "堆叠剪贴板",
+  "option.separator.label": "分隔符"
+}

@@ -1,0 +1,9 @@
+{
+  "action.subaction.execute-function.option.apiKey.label": "API 密钥（可选）",
+  "action.subaction.execute-function.option.endpoint.label": "端点",
+  "action.subaction.execute-function.option.functionId.label": "函数 ID",
+  "action.subaction.execute-function.option.method.label": "HTTP 方法",
+  "action.subaction.execute-function.option.path.label": "路径",
+  "action.subaction.execute-function.option.projectId.label": "项目 ID",
+  "description": "将选中的文本用于你的 Appwrite 项目：以此执行函数并使用其返回结果。"
+}

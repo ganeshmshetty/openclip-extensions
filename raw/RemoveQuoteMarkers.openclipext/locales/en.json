@@ -1,0 +1,5 @@
+{
+  "action.title": "Remove Quote Markers",
+  "description": "Strip email-style \"> \" quote markers, including nested ones, from the start of each line.",
+  "name": "Remove Quote Markers"
+}

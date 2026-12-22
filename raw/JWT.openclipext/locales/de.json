@@ -1,0 +1,4 @@
+{
+  "action.title": "JWT dekodieren",
+  "description": "JSON Web Tokens offline dekodieren. Zeigt das Ablaufdatum auf einen Blick."
+}

@@ -1,0 +1,5 @@
+{
+  "action.toast.message": "Scratchpad に追加しました",
+  "description": "選択したテキストを Scratchpad に追記します。",
+  "name": "Scratchpad に保存"
+}

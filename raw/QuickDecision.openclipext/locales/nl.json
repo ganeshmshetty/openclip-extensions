@@ -1,0 +1,11 @@
+{
+  "action.option.affirmativeLabel.label": "Positief label (Ja)",
+  "action.option.apiKey.label": "API-sleutel",
+  "action.option.endpoint.label": "Endpoint-URL",
+  "action.option.model.label": "Model",
+  "action.option.negativeLabel.label": "Negatief label (Nee)",
+  "action.option.question.label": "Vraag",
+  "action.title": "Snelle beslissing",
+  "description": "Neem snel binaire beslissingen over de geselecteerde tekst.",
+  "name": "Snelle beslissing"
+}

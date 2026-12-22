@@ -1,33 +1,16 @@
 {
   "identifier": "com.openclip.snakecase",
-  "name": {
-    "en": "Snake Case",
-    "zh-Hans": "蛇形命名",
-    "zh-Hant": "蛇形命名",
-    "ja": "スネークケース",
-    "fr": "Snake case"
-  },
-  "version": "1.1.0",
-  "minOpenClipVersion": "1.0.0",
+  "name": "%name%",
+  "version": "1.1.1",
+  "minOpenClipVersion": "1.13.0",
   "author": "OpenClip Team",
-  "description": {
-    "en": "Convert selected text to snake_case.",
-    "zh-Hans": "将选中文本转换为 snake_case 下划线形式。",
-    "zh-Hant": "將選取文字轉換為 snake_case 底線形式。",
-    "ja": "選択したテキストを snake_case に変換します。",
-    "fr": "Convertit le texte sélectionné en snake_case."
-  },
+  "description": "%description%",
   "action": {
-    "title": {
-      "en": "snake_case",
-      "zh-Hans": "蛇形命名",
-      "zh-Hant": "蛇形命名",
-      "ja": "スネークケース",
-      "fr": "snake_case"
-    },
+    "title": "%action.title%",
     "icon": "icon.svg",
     "type": "javascript",
     "script": "main.js",
     "output": "text"
-  }
+  },
+  "releaseNotes": "Localize strings with shared locale files."
 }

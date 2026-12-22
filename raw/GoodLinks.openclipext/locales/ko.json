@@ -1,0 +1,5 @@
+{
+  "action.toast.message": "GoodLinks에 저장됨",
+  "description": "선택한 URL을 GoodLinks에 저장합니다.",
+  "name": "GoodLinks에 저장"
+}

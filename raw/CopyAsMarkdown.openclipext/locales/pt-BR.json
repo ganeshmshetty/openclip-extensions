@@ -1,0 +1,10 @@
+{
+  "action.option.bulletListMarker.label": "Marcador de lista com marcadores",
+  "action.option.emDelimiter.label": "Delimitador de ênfase",
+  "action.option.headingStyle.label": "Estilo de cabeçalho",
+  "action.option.linkStyle.label": "Estilo de link",
+  "action.option.strongDelimiter.label": "Delimitador forte",
+  "action.title": "Copiar como Markdown",
+  "description": "Converte o HTML da seleção em Markdown e copia.",
+  "name": "Copiar como Markdown"
+}

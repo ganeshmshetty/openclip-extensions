@@ -1,0 +1,8 @@
+{
+  "action.loadingMessage": "Creating Linear issue…",
+  "action.title": "Create Linear Issue",
+  "description": "Create a Linear issue from the selected text. The first line becomes the title and the rest the description.",
+  "name": "Linear Issue",
+  "option.apiKey.label": "API Key",
+  "option.teamKey.label": "Team Key"
+}

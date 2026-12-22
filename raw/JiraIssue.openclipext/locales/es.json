@@ -1,0 +1,11 @@
+{
+  "action.loadingMessage": "Creando problema de Jira…",
+  "action.title": "Crear incidencia de Jira",
+  "description": "Crea un ticket de Jira a partir del texto seleccionado. La primera línea será el resumen y el resto la descripción.",
+  "name": "Incidencia de Jira",
+  "option.apiToken.label": "Token de API",
+  "option.email.label": "Correo electrónico",
+  "option.issueType.label": "Tipo de incidencia",
+  "option.projectKey.label": "Clave del proyecto",
+  "option.siteUrl.label": "URL del sitio"
+}

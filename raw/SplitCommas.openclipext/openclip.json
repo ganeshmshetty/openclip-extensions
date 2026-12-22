@@ -1,33 +1,16 @@
 {
   "identifier": "com.openclip.splitcommas",
-  "name": {
-    "en": "Split by Commas",
-    "zh-Hans": "按逗号拆分行",
-    "zh-Hant": "按逗號拆分行",
-    "ja": "カンマで分割",
-    "fr": "Diviser par virgules"
-  },
-  "version": "1.1.0",
-  "minOpenClipVersion": "1.0.0",
+  "name": "%name%",
+  "version": "1.1.1",
+  "minOpenClipVersion": "1.13.0",
   "author": "OpenClip Team",
-  "description": {
-    "en": "Split a comma-separated list into separate lines.",
-    "zh-Hans": "将逗号分隔的文本拆分成多行独立项目。",
-    "zh-Hant": "將逗號分隔的文字拆分成多行獨立項目。",
-    "ja": "カンマ区切りのリストを複数行に分割します。",
-    "fr": "Divise une liste séparée par des virgules en lignes distinctes."
-  },
+  "description": "%description%",
   "action": {
-    "title": {
-      "en": "Split by Commas",
-      "zh-Hans": "按逗号拆分",
-      "zh-Hant": "按逗號拆分",
-      "ja": "カンマで分割",
-      "fr": "Diviser par virgules"
-    },
+    "title": "%action.title%",
     "icon": "icon.svg",
     "type": "javascript",
     "script": "main.js",
     "output": "text"
-  }
+  },
+  "releaseNotes": "Localize strings with shared locale files."
 }

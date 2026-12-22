@@ -1,0 +1,5 @@
+{
+  "action.title": "Telefoonnummers extraheren",
+  "description": "Extraheert alle telefoonnummers met regex naar een overzichtelijke lijst.",
+  "name": "Telefoonnummers extraheren"
+}

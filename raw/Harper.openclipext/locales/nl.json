@@ -1,0 +1,9 @@
+{
+  "action.subaction.check.title": "Schrijfwijze controleren",
+  "action.subaction.dictionary.title": "Toevoegen aan woordenboek",
+  "action.subaction.fix.title": "Tekst corrigeren",
+  "action.subaction.forget.title": "Uit woordenboek verwijderen",
+  "action.subaction.report.title": "Rapport kopiëren",
+  "description": "De selectie proeflezen met Harper, de offline grammaticacontrole.",
+  "option.dialect.label": "Engels dialect"
+}

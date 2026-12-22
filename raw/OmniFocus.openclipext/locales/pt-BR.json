@@ -1,0 +1,7 @@
+{
+  "action.subaction.inbox.loadingMessage": "Adicionando à caixa de entrada…",
+  "action.subaction.inbox.title": "Adicionar à caixa de entrada",
+  "action.subaction.quickentry.loadingMessage": "Abrindo Entrada rápida…",
+  "action.subaction.quickentry.title": "Entrada rápida",
+  "description": "Envia o texto selecionado ao OmniFocus 4 como tarefa da Caixa de Entrada ou pela Entrada rápida."
+}

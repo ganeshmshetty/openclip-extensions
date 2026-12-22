@@ -1,33 +1,16 @@
 {
   "identifier": "com.openclip.markdownblockquote",
-  "name": {
-    "en": "Markdown Blockquote",
-    "zh-Hans": "Markdown 引用块",
-    "zh-Hant": "Markdown 引用區塊",
-    "ja": "Markdown 引用ブロック",
-    "fr": "Bloc de citation Markdown"
-  },
-  "version": "1.1.0",
-  "minOpenClipVersion": "1.0.0",
+  "name": "%name%",
+  "version": "1.1.1",
+  "minOpenClipVersion": "1.13.0",
   "author": "OpenClip Team",
-  "description": {
-    "en": "Format selected text as a Markdown blockquote.",
-    "zh-Hans": "将选中文本格式化为 Markdown 引用块。",
-    "zh-Hant": "將選取文字格式化為 Markdown 引用區塊。",
-    "ja": "選択したテキストを Markdown の引用ブロックとしてフォーマットします。",
-    "fr": "Formate le texte sélectionné en bloc de citation Markdown."
-  },
+  "description": "%description%",
   "action": {
-    "title": {
-      "en": "Markdown Quote",
-      "zh-Hans": "Markdown 引用",
-      "zh-Hant": "Markdown 引用",
-      "ja": "Markdown 引用",
-      "fr": "Citation Markdown"
-    },
+    "title": "%action.title%",
     "icon": "icon.svg",
     "type": "javascript",
     "script": "main.js",
     "output": "text"
-  }
+  },
+  "releaseNotes": "Localize strings with shared locale files."
 }

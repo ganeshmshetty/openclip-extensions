@@ -1,0 +1,7 @@
+{
+  "action.subaction.inbox.loadingMessage": "받은편지함에 추가하는 중…",
+  "action.subaction.inbox.title": "받은편지함에 추가",
+  "action.subaction.quickentry.loadingMessage": "빠른 입력 여는 중…",
+  "action.subaction.quickentry.title": "빠른 입력",
+  "description": "선택한 텍스트를 수신함 작업으로 OmniFocus 4에 보내거나 빠른 입력을 통해 보냅니다."
+}

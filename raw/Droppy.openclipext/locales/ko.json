@@ -1,0 +1,6 @@
+{
+  "action.toast.message": "Droppy에 추가됨",
+  "description": "선택한 링크, 파일, 텍스트 메모를 클릭 한 번으로 Droppy에 즉시 준비합니다.",
+  "name": "Droppy로 보내기",
+  "option.target.label": "대상 위치"
+}

@@ -1,0 +1,6 @@
+{
+  "action.title": "附加至 Tot",
+  "description": "將選取文字附加到 Tot 的指定頁面 (Dot)。",
+  "name": "附加至 Tot",
+  "option.page.label": "Tot 頁面"
+}

@@ -1,33 +1,16 @@
 {
   "identifier": "com.openclip.pascalcase",
-  "name": {
-    "en": "PascalCase",
-    "zh-Hans": "大驼峰命名 (PascalCase)",
-    "zh-Hant": "大駝峰命名 (PascalCase)",
-    "ja": "パスカルケース (PascalCase)",
-    "fr": "PascalCase"
-  },
-  "version": "1.1.0",
-  "minOpenClipVersion": "1.0.0",
+  "name": "%name%",
+  "version": "1.1.1",
+  "minOpenClipVersion": "1.13.0",
   "author": "OpenClip Team",
-  "description": {
-    "en": "Convert selected text to PascalCase.",
-    "zh-Hans": "将选中文本转换为大驼峰命名 (PascalCase)。",
-    "zh-Hant": "將選取文字轉換為大駝峰命名 (PascalCase)。",
-    "ja": "選択したテキストをパスカルケース (PascalCase) に変換します。",
-    "fr": "Convertir le texte sélectionné en PascalCase."
-  },
+  "description": "%description%",
   "action": {
-    "title": {
-      "en": "PascalCase",
-      "zh-Hans": "大驼峰命名",
-      "zh-Hant": "大駝峰命名",
-      "ja": "パスカルケース",
-      "fr": "PascalCase"
-    },
+    "title": "%action.title%",
     "icon": "icon.svg",
     "type": "javascript",
     "script": "main.js",
     "output": "text"
-  }
+  },
+  "releaseNotes": "Localize strings with shared locale files."
 }

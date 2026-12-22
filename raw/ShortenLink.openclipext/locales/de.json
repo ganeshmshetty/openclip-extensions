@@ -1,0 +1,8 @@
+{
+  "action.loadingMessage": "Wird gekürzt…",
+  "action.title": "Link kürzen",
+  "description": "Die ausgewählte URL mit is.gd oder v.gd kürzen, optional mit automatischem Fallback.",
+  "name": "Link kürzen",
+  "option.automaticFallback.label": "Anderen Dienst automatisch versuchen",
+  "option.domain.label": "Bevorzugter Dienst"
+}

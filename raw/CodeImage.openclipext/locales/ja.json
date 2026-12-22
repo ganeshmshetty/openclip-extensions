@@ -1,0 +1,14 @@
+{
+  "action.loadingMessage": "コード画像を生成中…",
+  "action.title": "コード画像",
+  "description": "選択したコードを 12 種類のテーマでオフラインの PNG / SVG 画像に変換します。",
+  "name": "コード画像",
+  "option.background.label": "背景を表示",
+  "option.darkMode.label": "ダークモード",
+  "option.format.label": "形式",
+  "option.lineNumbers.label": "行番号を表示",
+  "option.padding.label": "余白（ピクセル）",
+  "option.scale.label": "PNG 解像度の倍率",
+  "option.theme.label": "テーマ",
+  "option.title.label": "ウィンドウタイトル（任意）"
+}

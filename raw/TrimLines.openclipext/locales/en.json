@@ -1,0 +1,6 @@
+{
+  "action.title": "Trim Lines",
+  "description": "Strip leading and/or trailing whitespace from every line.",
+  "name": "Trim Lines",
+  "option.mode.label": "Trim"
+}

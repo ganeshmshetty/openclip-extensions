@@ -1,0 +1,5 @@
+{
+  "action.title": "Obsidian Capture",
+  "description": "Capture selected text to an Obsidian vault note.",
+  "name": "Obsidian Capture"
+}

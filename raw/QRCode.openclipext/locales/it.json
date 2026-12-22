@@ -1,0 +1,7 @@
+{
+  "action.title": "Codice QR",
+  "description": "Genera un codice QR da testo o URL con anteprima in tempo reale, salvataggio, copia e trascinamento.",
+  "name": "Codice QR",
+  "option.errorCorrection.label": "Correzione errori",
+  "option.format.label": "Formato"
+}

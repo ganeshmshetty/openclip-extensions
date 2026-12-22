@@ -1,0 +1,5 @@
+{
+  "action.title": "大写",
+  "description": "将选中文本全部转换为大写字母。",
+  "name": "大写"
+}

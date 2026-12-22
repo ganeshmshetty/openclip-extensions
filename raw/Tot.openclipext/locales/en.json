@@ -1,0 +1,6 @@
+{
+  "action.title": "Tot",
+  "description": "Append the selected text to a chosen dot in Tot.",
+  "name": "Append to Tot",
+  "option.page.label": "Tot Dot"
+}

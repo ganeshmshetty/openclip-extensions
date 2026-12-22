@@ -1,0 +1,5 @@
+{
+  "action.title": "メッセージ",
+  "description": "選択したテキストを Apple メッセージで直接共有します。",
+  "name": "メッセージ"
+}

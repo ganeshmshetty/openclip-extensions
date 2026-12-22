@@ -1,0 +1,9 @@
+{
+  "action.subaction.check.title": "Schreibweise prüfen",
+  "action.subaction.dictionary.title": "Zum Wörterbuch hinzufügen",
+  "action.subaction.fix.title": "Text korrigieren",
+  "action.subaction.forget.title": "Aus Wörterbuch entfernen",
+  "action.subaction.report.title": "Bericht kopieren",
+  "description": "Die Auswahl mit Harper, dem Offline-Grammatikprüfer, Korrektur lesen.",
+  "option.dialect.label": "Englischer Dialekt"
+}

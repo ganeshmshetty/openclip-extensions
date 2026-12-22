@@ -1,0 +1,11 @@
+{
+  "action.option.affirmativeLabel.label": "肯定ラベル（はい）",
+  "action.option.apiKey.label": "API キー",
+  "action.option.endpoint.label": "エンドポイント URL",
+  "action.option.model.label": "モデル",
+  "action.option.negativeLabel.label": "否定ラベル（いいえ）",
+  "action.option.question.label": "質問",
+  "action.title": "クイック決定",
+  "description": "選択したテキストに対して素早く二者択一の判定を行います。",
+  "name": "クイック決定"
+}

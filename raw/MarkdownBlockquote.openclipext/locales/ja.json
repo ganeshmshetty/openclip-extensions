@@ -1,0 +1,5 @@
+{
+  "action.title": "Markdown 引用",
+  "description": "選択したテキストを Markdown の引用ブロックとしてフォーマットします。",
+  "name": "Markdown 引用ブロック"
+}

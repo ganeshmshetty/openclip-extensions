@@ -1,0 +1,6 @@
+{
+  "action.title": "Zeilenumbrüche entfernen",
+  "description": "Zeilenumbrüche durch Leerzeichen ersetzen.",
+  "name": "Zeilenumbrüche entfernen",
+  "option.separator.label": "Trennzeichen"
+}

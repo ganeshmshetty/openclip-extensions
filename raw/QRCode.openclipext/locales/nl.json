@@ -1,0 +1,7 @@
+{
+  "action.title": "QR-code",
+  "description": "Genereert een QR-code van tekst of URL met live voorbeeld, opslaan, kopiëren en slepen.",
+  "name": "QR-code",
+  "option.errorCorrection.label": "Foutcorrectie",
+  "option.format.label": "Indeling"
+}

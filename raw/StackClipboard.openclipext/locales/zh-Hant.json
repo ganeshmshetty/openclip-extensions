@@ -1,0 +1,8 @@
+{
+  "action.secondaryToast.message": "已堆疊至開頭",
+  "action.title": "堆疊",
+  "action.toast.message": "已堆疊",
+  "description": "將選取文字堆疊至剪貼簿末端。點擊右鍵或按住 Shift 點擊可堆疊至開頭。",
+  "name": "堆疊剪貼簿",
+  "option.separator.label": "分隔符號"
+}

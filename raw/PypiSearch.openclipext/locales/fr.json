@@ -1,0 +1,5 @@
+{
+  "action.title": "Recherche PyPI",
+  "description": "Rechercher des paquets Python sur PyPI.",
+  "name": "Recherche PyPI"
+}

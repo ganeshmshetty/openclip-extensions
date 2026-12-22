@@ -1,0 +1,9 @@
+{
+  "action.subaction.check.title": "Check Writing",
+  "action.subaction.dictionary.title": "Add to Dictionary",
+  "action.subaction.fix.title": "Fix Writing",
+  "action.subaction.forget.title": "Remove from Dictionary",
+  "action.subaction.report.title": "Copy Report",
+  "description": "Proofread the selection with Harper, the offline grammar checker.",
+  "option.dialect.label": "English dialect"
+}

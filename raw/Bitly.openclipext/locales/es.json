@@ -1,0 +1,7 @@
+{
+  "action.loadingMessage": "Acortando con Bitly…",
+  "action.title": "Acortar con Bitly",
+  "description": "Acorta una URL seleccionada con Bitly y devuelve la URL acortada como texto.",
+  "name": "Acortador de URL Bitly",
+  "option.accessToken.label": "Token de acceso"
+}

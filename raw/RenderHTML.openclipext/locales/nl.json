@@ -1,0 +1,5 @@
+{
+  "action.title": "HTML weergeven",
+  "description": "Interpreteert de geselecteerde HTML-opmaak en plakt deze als opgemaakte rich text.",
+  "name": "HTML weergeven"
+}

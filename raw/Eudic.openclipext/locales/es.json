@@ -1,0 +1,5 @@
+{
+  "action.title": "Buscar en Eudic",
+  "description": "Busca el texto seleccionado en Eudic, el diccionario chino-inglés.",
+  "name": "Eudic"
+}

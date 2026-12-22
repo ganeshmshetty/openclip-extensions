@@ -1,0 +1,6 @@
+{
+  "action.title": "貨幣換算",
+  "description": "直接在彈窗欄中即時轉換全球主流貨幣匯率。",
+  "name": "貨幣轉換器",
+  "option.targetCurrency.label": "目標貨幣"
+}

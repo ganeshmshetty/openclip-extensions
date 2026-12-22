@@ -1,0 +1,8 @@
+{
+  "action.title": "Pulisci trattini lunghi",
+  "description": "Pulisce gli eccessivi trattini lunghi generati dall'IA e li converte in punteggiatura naturale.",
+  "name": "Pulisci trattini lunghi",
+  "option.cleanDoubleHyphens.label": "Pulisci i doppi trattini (--)",
+  "option.cleanEnDashes.label": "Pulisci trattini medi con spazi ( – )",
+  "option.style.label": "Stile di sostituzione"
+}

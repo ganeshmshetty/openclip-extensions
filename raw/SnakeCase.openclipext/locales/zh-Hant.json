@@ -1,0 +1,5 @@
+{
+  "action.title": "蛇形命名",
+  "description": "將選取文字轉換為 snake_case 底線形式。",
+  "name": "蛇形命名"
+}

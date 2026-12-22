@@ -1,0 +1,8 @@
+{
+  "action.loadingMessage": "Creando incidencia de Linear…",
+  "action.title": "Crear incidencia en Linear",
+  "description": "Crea un problema de Linear a partir del texto seleccionado. La primera línea es el título y el resto la descripción.",
+  "name": "Incidencia de Linear",
+  "option.apiKey.label": "Clave de API",
+  "option.teamKey.label": "Clave del equipo"
+}

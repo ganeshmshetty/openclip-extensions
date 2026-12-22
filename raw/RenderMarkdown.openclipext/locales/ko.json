@@ -1,0 +1,5 @@
+{
+  "action.title": "Markdown 렌더링",
+  "description": "선택한 Markdown 소스를 해석하여 서식 있는 텍스트로 붙여넣습니다.",
+  "name": "Markdown 렌더링"
+}

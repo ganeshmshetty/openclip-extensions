@@ -1,0 +1,5 @@
+{
+  "action.title": "camelCase",
+  "description": "Convertit le texte sélectionné en camelCase.",
+  "name": "camelCase"
+}

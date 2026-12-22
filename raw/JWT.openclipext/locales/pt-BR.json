@@ -1,0 +1,4 @@
+{
+  "action.title": "Decodificar JWT",
+  "description": "Decodifica JSON Web Tokens offline. Mostra a expiração de relance."
+}

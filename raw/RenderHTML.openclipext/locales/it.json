@@ -1,0 +1,5 @@
+{
+  "action.title": "Renderizza HTML",
+  "description": "Interpreta il markup HTML selezionato e lo incolla come testo formattato.",
+  "name": "Renderizza HTML"
+}

@@ -1,33 +1,16 @@
 {
   "identifier": "com.opeclip.slugify",
-  "name": {
-    "en": "Slugify",
-    "zh-Hans": "转为别名 Slug",
-    "zh-Hant": "轉為別名 Slug",
-    "ja": "スラッグ化",
-    "fr": "Créer un slug"
-  },
-  "version": "1.1.0",
-  "minOpenClipVersion": "1.0.0",
+  "name": "%name%",
+  "version": "1.1.1",
+  "minOpenClipVersion": "1.13.0",
   "author": "OpenClip Team",
-  "description": {
-    "en": "Replace spaces with hyphens, remove special characters, and downcase.",
-    "zh-Hans": "用连字符替换空格，移除特殊字符并转换为小写。",
-    "zh-Hant": "用連字符替換空格，移除特殊字元並轉換為小寫。",
-    "ja": "スペースをハイフンに置き換え、記号を削除して小文字化します。",
-    "fr": "Remplace les espaces par des tirets, supprime les caractères spéciaux et passe en minuscules."
-  },
+  "description": "%description%",
   "action": {
-    "title": {
-      "en": "Slugify",
-      "zh-Hans": "转为 Slug",
-      "zh-Hant": "轉為 Slug",
-      "ja": "スラッグ化",
-      "fr": "Créer un slug"
-    },
+    "title": "%action.title%",
     "icon": "snail.svg",
     "type": "javascript",
     "script": "dist/main.js",
     "output": "text"
-  }
+  },
+  "releaseNotes": "Localize strings with shared locale files."
 }

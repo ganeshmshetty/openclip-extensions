@@ -1,0 +1,8 @@
+{
+  "action.secondaryToast.message": "Apilado arriba",
+  "action.title": "Apilar",
+  "action.toast.message": "Apilado",
+  "description": "Apila el texto seleccionado en el portapapeles. Haz clic derecho o Mayús-clic para apilarlo encima.",
+  "name": "Apilar portapapeles",
+  "option.separator.label": "Separador"
+}

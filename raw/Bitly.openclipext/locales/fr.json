@@ -1,0 +1,7 @@
+{
+  "action.loadingMessage": "Raccourcissement avec Bitly…",
+  "action.title": "Raccourcir avec Bitly",
+  "description": "Raccourcissez l'URL sélectionnée avec Bitly et renvoyez le lien raccourci sous forme de texte.",
+  "name": "Raccourcisseur d'URL Bitly",
+  "option.accessToken.label": "Jeton d'accès"
+}

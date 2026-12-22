@@ -1,0 +1,7 @@
+{
+  "action.loadingMessage": "Bitly로 단축 중…",
+  "action.title": "Bitly로 단축",
+  "description": "선택한 URL을 Bitly로 단축하고 단축된 URL을 텍스트로 반환합니다.",
+  "name": "Bitly URL 단축기",
+  "option.accessToken.label": "액세스 토큰"
+}

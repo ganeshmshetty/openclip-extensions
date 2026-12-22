@@ -1,0 +1,5 @@
+{
+  "action.title": "Renderizar Markdown",
+  "description": "Interpretar el código Markdown seleccionado y pegarlo como texto enriquecido renderizado.",
+  "name": "Renderizar Markdown"
+}

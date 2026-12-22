@@ -1,0 +1,9 @@
+{
+  "action.title": "Rendre les maths LaTeX",
+  "description": "Transforme les maths LaTeX sélectionnées en image SVG hors ligne avec MathJax. Maths uniquement.",
+  "name": "Rendre les maths LaTeX",
+  "option.macros.label": "Macros personnalisées (séparées par ;), ex. \\R = \\mathbb{R}",
+  "option.mode.label": "Maths sans délimiteurs",
+  "option.size.label": "Taille",
+  "option.theme.label": "Thème"
+}

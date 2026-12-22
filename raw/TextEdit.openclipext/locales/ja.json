@@ -1,0 +1,5 @@
+{
+  "action.title": "テキストエディット",
+  "description": "選択したテキストを含む新しい TextEdit ドキュメントを作成します。",
+  "name": "TextEdit で新規作成"
+}

@@ -1,0 +1,9 @@
+{
+  "action.subaction.execute-function.option.apiKey.label": "API-sleutel (optioneel)",
+  "action.subaction.execute-function.option.endpoint.label": "Eindpunt",
+  "action.subaction.execute-function.option.functionId.label": "Functie-ID",
+  "action.subaction.execute-function.option.method.label": "HTTP-methode",
+  "action.subaction.execute-function.option.path.label": "Pad",
+  "action.subaction.execute-function.option.projectId.label": "Project-ID",
+  "description": "De selectie met je Appwrite-project gebruiken: voer een functie erop uit en gebruik het antwoord."
+}

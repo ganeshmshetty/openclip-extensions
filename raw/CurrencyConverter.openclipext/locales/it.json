@@ -1,0 +1,6 @@
+{
+  "action.title": "Converti valuta",
+  "description": "Converte valute mondiali direttamente in linea in base ai tassi di cambio attuali.",
+  "name": "Convertitore di valuta",
+  "option.targetCurrency.label": "Valuta di destinazione"
+}

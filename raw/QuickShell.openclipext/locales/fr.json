@@ -1,0 +1,8 @@
+{
+  "action.loadingMessage": "Exécution de la commande…",
+  "action.title": "Quick Shell",
+  "description": "Exécutez des commandes shell silencieusement en arrière-plan avec retour visuel adaptatif et options préfixe/suffixe.",
+  "name": "Quick Shell",
+  "option.append.label": "Suffixer la commande",
+  "option.prepend.label": "Préfixer la commande"
+}

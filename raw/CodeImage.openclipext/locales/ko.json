@@ -1,0 +1,14 @@
+{
+  "action.loadingMessage": "코드 이미지 렌더링 중…",
+  "action.title": "코드 이미지",
+  "description": "선택한 코드를 12개 테마의 스타일이 적용된 PNG 또는 SVG 이미지로 오프라인에서 변환합니다.",
+  "name": "코드 이미지",
+  "option.background.label": "배경 표시",
+  "option.darkMode.label": "다크 모드",
+  "option.format.label": "형식",
+  "option.lineNumbers.label": "줄 번호 표시",
+  "option.padding.label": "여백(픽셀)",
+  "option.scale.label": "PNG 배율",
+  "option.theme.label": "테마",
+  "option.title.label": "창 제목(선택 사항)"
+}

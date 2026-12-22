@@ -1,0 +1,5 @@
+{
+  "action.title": "대소문자 번갈아 쓰기",
+  "description": "선택한 텍스트를 aLtErNaTiNg CaSe로 변환합니다.",
+  "name": "대소문자 번갈아 쓰기"
+}

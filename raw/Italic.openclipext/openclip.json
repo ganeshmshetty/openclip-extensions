@@ -1,33 +1,18 @@
 {
   "identifier": "com.openclip.italic",
-  "name": {
-    "en": "Italic",
-    "zh-Hans": "斜体",
-    "zh-Hant": "斜體",
-    "ja": "斜体",
-    "fr": "Italique"
-  },
-  "version": "1.2.0",
-  "minOpenClipVersion": "1.0.0",
+  "name": "%name%",
+  "version": "1.2.1",
+  "minOpenClipVersion": "1.13.0",
   "author": "OpenClip Team",
-  "description": {
-    "en": "Toggle italic formatting in rich text editors.",
-    "zh-Hans": "在富文本编辑器中切换斜体格式。",
-    "zh-Hant": "在富文字編輯器中切換斜體格式。",
-    "ja": "リッチテキストエディタで斜体（イタリック）を切り替えます。",
-    "fr": "Bascule la mise en forme italique dans les éditeurs de texte enrichi."
-  },
+  "description": "%description%",
   "action": {
-    "title": {
-      "en": "Italic",
-      "zh-Hans": "斜体",
-      "zh-Hant": "斜體",
-      "ja": "斜体",
-      "fr": "Italique"
-    },
+    "title": "%action.title%",
     "icon": "italic",
     "type": "keypress",
     "keyPress": "command+i",
-    "requirements": { "input": "editableSelection" }
-  }
+    "requirements": {
+      "input": "editableSelection"
+    }
+  },
+  "releaseNotes": "Localize strings with shared locale files."
 }

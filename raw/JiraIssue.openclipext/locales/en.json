@@ -1,0 +1,11 @@
+{
+  "action.loadingMessage": "Creating Jira issue…",
+  "action.title": "Create Jira Issue",
+  "description": "Create a Jira issue from the selected text. The first line becomes the summary and the rest the description.",
+  "name": "Jira Issue",
+  "option.apiToken.label": "API Token",
+  "option.email.label": "Email",
+  "option.issueType.label": "Issue Type",
+  "option.projectKey.label": "Project Key",
+  "option.siteUrl.label": "Site URL"
+}

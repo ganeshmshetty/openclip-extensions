@@ -1,0 +1,5 @@
+{
+  "action.title": "Google 画像",
+  "description": "選択したテキストで Google 画像検索を開きます。",
+  "name": "Google 画像検索"
+}

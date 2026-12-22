@@ -1,0 +1,8 @@
+{
+  "action.loadingMessage": "Acortando…",
+  "action.title": "Acortar enlace",
+  "description": "Acortar la URL seleccionada con is.gd o v.gd, con respaldo automático opcional.",
+  "name": "Acortar enlace",
+  "option.automaticFallback.label": "Probar el otro servicio automáticamente",
+  "option.domain.label": "Servicio preferido"
+}

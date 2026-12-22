@@ -1,0 +1,5 @@
+{
+  "action.title": "Color Peek",
+  "description": "Previews a hex color in the selection as a swatch. Only selections containing a hex code show the action.",
+  "name": "Color Peek"
+}

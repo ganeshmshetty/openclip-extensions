@@ -1,0 +1,5 @@
+{
+  "action.title": "Hashtags extrahieren",
+  "description": "Alle #Hashtags per Regex in eine saubere Liste extrahieren.",
+  "name": "Hashtags extrahieren"
+}

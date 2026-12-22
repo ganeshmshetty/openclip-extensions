@@ -1,0 +1,10 @@
+{
+  "action.option.bulletListMarker.label": "Marqueur de liste à puces",
+  "action.option.emDelimiter.label": "Délimiteur d'emphase",
+  "action.option.headingStyle.label": "Style d'en-tête",
+  "action.option.linkStyle.label": "Style de lien",
+  "action.option.strongDelimiter.label": "Délimiteur de texte gras",
+  "action.title": "Copier en Markdown",
+  "description": "Convertit le code HTML sélectionné en Markdown et le copie.",
+  "name": "Copier en Markdown"
+}

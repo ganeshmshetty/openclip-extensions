@@ -1,0 +1,10 @@
+{
+  "action.title": "新增至滴答清單",
+  "description": "將選取的文字作為任務新增至滴答清單。",
+  "name": "滴答清單",
+  "option.list.label": "清單（選填）",
+  "option.priority.label": "優先級",
+  "option.splitNotes.label": "首行作為標題（其餘作為備忘）",
+  "option.tags.label": "標籤（以逗號分隔）",
+  "option.when.label": "日期（全天）"
+}

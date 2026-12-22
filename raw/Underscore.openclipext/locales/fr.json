@@ -1,0 +1,5 @@
+{
+  "action.title": "Remplacer par underscore",
+  "description": "Remplace les espaces par des tirets bas, et inversement.",
+  "name": "Soulignement de mots"
+}

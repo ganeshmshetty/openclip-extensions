@@ -1,0 +1,10 @@
+{
+  "action.title": "Aan TickTick toevoegen",
+  "description": "Voegt de selectie als taak toe aan TickTick.",
+  "name": "TickTick",
+  "option.list.label": "Lijst (optioneel)",
+  "option.priority.label": "Prioriteit",
+  "option.splitNotes.label": "Eerste regel als titel (rest als notities)",
+  "option.tags.label": "Labels (komma's gescheiden)",
+  "option.when.label": "Datum (hele dag)"
+}

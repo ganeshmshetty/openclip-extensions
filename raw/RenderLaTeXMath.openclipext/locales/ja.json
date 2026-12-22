@@ -1,0 +1,9 @@
+{
+  "action.title": "LaTeX 数式を描画",
+  "description": "選択した LaTeX 数式を MathJax でオフラインで SVG 画像にします。数式のみ対応で、文書全体は非対応です。",
+  "name": "LaTeX 数式を描画",
+  "option.macros.label": "カスタムマクロ（; で区切る）例: \\R = \\mathbb{R}",
+  "option.mode.label": "区切り記号なしの数式",
+  "option.size.label": "サイズ",
+  "option.theme.label": "テーマ"
+}

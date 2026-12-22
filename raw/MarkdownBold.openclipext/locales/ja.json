@@ -1,0 +1,5 @@
+{
+  "action.title": "Markdown 太字",
+  "description": "選択したテキストを Markdown の太字としてフォーマットします。",
+  "name": "Markdown 太字"
+}

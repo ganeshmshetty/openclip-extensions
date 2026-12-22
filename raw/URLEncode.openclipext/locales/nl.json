@@ -1,0 +1,7 @@
+{
+  "action.subaction.decode.title": "URL decoderen",
+  "action.subaction.encode.title": "URL-coderen",
+  "action.title": "URL-coderen",
+  "description": "Codeert de geselecteerde tekst procentueel of decodeert deze.",
+  "name": "URL-coderen"
+}

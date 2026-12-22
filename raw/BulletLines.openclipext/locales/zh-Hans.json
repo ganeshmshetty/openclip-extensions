@@ -1,0 +1,5 @@
+{
+  "action.title": "项目符号列表",
+  "description": "将普通文本行转换为 Markdown 项目符号列表。",
+  "name": "项目符号列表"
+}

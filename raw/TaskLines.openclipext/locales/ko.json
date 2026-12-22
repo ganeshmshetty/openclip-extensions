@@ -1,0 +1,5 @@
+{
+  "action.title": "작업 줄",
+  "description": "각 줄 앞에 Markdown 작업 체크박스를 추가합니다.",
+  "name": "작업 줄"
+}

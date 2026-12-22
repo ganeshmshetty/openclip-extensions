@@ -1,0 +1,5 @@
+{
+  "action.title": "Compter les mots",
+  "description": "Compte les mots dans le texte sélectionné.",
+  "name": "Nombre de mots"
+}

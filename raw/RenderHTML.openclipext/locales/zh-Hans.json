@@ -1,0 +1,5 @@
+{
+  "action.title": "渲染 HTML",
+  "description": "解析所选 HTML 标记并将其作为富文本渲染粘贴。",
+  "name": "渲染 HTML"
+}

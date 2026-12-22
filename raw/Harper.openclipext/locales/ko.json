@@ -1,0 +1,9 @@
+{
+  "action.subaction.check.title": "글쓰기 검사",
+  "action.subaction.dictionary.title": "사전에 추가",
+  "action.subaction.fix.title": "문장 교정",
+  "action.subaction.forget.title": "사전에서 제거",
+  "action.subaction.report.title": "보고서 복사",
+  "description": "오프라인 문법 검사기 Harper로 선택한 텍스트를 교정합니다.",
+  "option.dialect.label": "영어 방언"
+}

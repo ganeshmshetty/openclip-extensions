@@ -1,0 +1,5 @@
+{
+  "action.title": "Casse de phrase",
+  "description": "Met en majuscule la première lettre de chaque phrase.",
+  "name": "Casse de phrase"
+}

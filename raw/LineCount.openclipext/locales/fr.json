@@ -1,0 +1,5 @@
+{
+  "action.title": "Compter les lignes",
+  "description": "Compte les lignes du texte sélectionné.",
+  "name": "Nombre de lignes"
+}

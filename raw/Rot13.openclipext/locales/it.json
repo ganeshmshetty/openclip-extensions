@@ -1,0 +1,4 @@
+{
+  "description": "Applica il cifrario a sostituzione ROT13 al testo selezionato.",
+  "name": "Cifrario ROT13"
+}

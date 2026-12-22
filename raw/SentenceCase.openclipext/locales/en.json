@@ -1,0 +1,5 @@
+{
+  "action.title": "Sentence case",
+  "description": "Capitalize the first letter of each sentence.",
+  "name": "Sentence Case"
+}

@@ -1,0 +1,9 @@
+{
+  "action.title": "終端機執行",
+  "description": "在作用中終端機視窗中將選取文字作為命令執行，支援可選的前置/後置文字。支援 Terminal、iTerm2、Warp、Ghostty、kitty 和 cmux。",
+  "name": "在終端機中執行",
+  "option.append.label": "後置命令",
+  "option.newtab.label": "使用新標籤頁",
+  "option.prepend.label": "前置命令",
+  "option.term.label": "終端機模擬器"
+}

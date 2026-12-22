@@ -1,0 +1,5 @@
+{
+  "action.title": "Logseq キャプチャ",
+  "description": "選択したテキストを Logseq のクイックキャプチャに送信します。",
+  "name": "Logseq キャプチャ"
+}

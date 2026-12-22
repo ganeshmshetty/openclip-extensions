@@ -1,0 +1,8 @@
+{
+  "action.loadingMessage": "正在缩短…",
+  "action.title": "缩短链接",
+  "description": "使用 is.gd 或 v.gd 缩短选中的网址，并可自动尝试备用服务。",
+  "name": "缩短网址",
+  "option.automaticFallback.label": "自动尝试另一个服务",
+  "option.domain.label": "首选服务"
+}

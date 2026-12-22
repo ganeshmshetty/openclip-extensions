@@ -1,0 +1,6 @@
+{
+  "action.title": "Inserisci timestamp",
+  "description": "Incolla data e ora correnti nella posizione del cursore.",
+  "name": "Inserisci timestamp",
+  "option.format.label": "Formato"
+}

@@ -1,0 +1,5 @@
+{
+  "action.title": "Anteprima colore",
+  "description": "Mostra un'anteprima di un colore esadecimale nella selezione come campione. L'azione compare solo nelle selezioni che contengono un codice esadecimale.",
+  "name": "Anteprima colore"
+}

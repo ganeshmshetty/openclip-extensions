@@ -1,0 +1,5 @@
+{
+  "action.title": "Slugify",
+  "description": "Sostituisce gli spazi con trattini, rimuove i caratteri speciali e converte in minuscolo.",
+  "name": "Slugify"
+}

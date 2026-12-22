@@ -1,0 +1,6 @@
+{
+  "action.title": "읽기 목록",
+  "action.toast.message": "읽기 목록에 추가됨",
+  "description": "선택한 URL을 Safari 읽기 목록에 저장합니다.",
+  "name": "Safari 읽기 목록에 추가"
+}

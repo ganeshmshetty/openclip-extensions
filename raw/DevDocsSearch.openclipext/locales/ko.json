@@ -1,0 +1,5 @@
+{
+  "action.title": "DevDocs 검색",
+  "description": "DevDocs에서 즉시 통합 API 문서를 검색합니다.",
+  "name": "DevDocs 검색"
+}

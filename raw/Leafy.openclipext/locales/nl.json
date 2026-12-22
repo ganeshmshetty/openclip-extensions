@@ -1,0 +1,9 @@
+{
+  "action.subaction.anki.title": "Aan Anki toevoegen",
+  "action.subaction.anki.toast.message": "Opgeslagen in Leafy",
+  "action.subaction.define.title": "Opzoeken",
+  "action.subaction.save.title": "Bewaar",
+  "action.subaction.save.toast.message": "Opgeslagen in Leafy",
+  "action.subaction.translate.title": "Vertalen",
+  "description": "Zoek, vertaal of bewaar het geselecteerde woord met Leafy."
+}

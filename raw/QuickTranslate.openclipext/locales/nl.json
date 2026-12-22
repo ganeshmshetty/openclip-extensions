@@ -1,0 +1,8 @@
+{
+  "action.title": "Snel vertalen",
+  "description": "Vertaalt de geselecteerde tekst direct — het resultaat wordt in de pop-up getoond of op de plek zelf geplakt. Volledig zonder sleutel: schakelt tussen Google-, LibreTranslate-, SimplyTranslate- en Lingva-eindpunten met automatische brondetectie.",
+  "name": "Snel vertalen",
+  "option.alreadyTarget.label": "Als de tekst al in die taal is",
+  "option.secondLang.label": "Tweede taal (rechtsklik / ⇧-klik)",
+  "option.targetLang.label": "Hoofdtaal (klik)"
+}

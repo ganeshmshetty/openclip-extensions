@@ -1,0 +1,5 @@
+{
+  "action.title": "Blocco di codice",
+  "description": "Formatta il testo selezionato come blocco di codice Markdown.",
+  "name": "Blocco di codice"
+}

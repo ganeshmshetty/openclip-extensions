@@ -1,0 +1,8 @@
+{
+  "action.title": "Clean Em Dashes",
+  "description": "Clean up excessive AI-generated em-dashes and convert them into natural punctuation.",
+  "name": "Clean Em Dashes",
+  "option.cleanDoubleHyphens.label": "Clean double hyphens (--)",
+  "option.cleanEnDashes.label": "Clean spaced en-dashes ( – )",
+  "option.style.label": "Replacement style"
+}

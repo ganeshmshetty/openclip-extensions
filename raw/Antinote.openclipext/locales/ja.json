@@ -1,0 +1,4 @@
+{
+  "description": "Antinote で新規ノートを作成、または現在のノートに追記します。",
+  "option.defaultAction.label": "左クリックの動作"
+}

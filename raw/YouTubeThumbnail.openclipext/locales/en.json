@@ -1,0 +1,6 @@
+{
+  "action.loadingMessage": "Downloading thumbnail…",
+  "action.title": "Thumbnail",
+  "description": "Download the full-resolution thumbnail image of a selected YouTube video link.",
+  "name": "YouTube Thumbnail"
+}

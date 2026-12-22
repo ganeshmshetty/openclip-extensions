@@ -1,0 +1,4 @@
+{
+  "action.title": "Décoder le JWT",
+  "description": "Décodez des JSON Web Tokens hors ligne. L’expiration en un coup d’œil."
+}

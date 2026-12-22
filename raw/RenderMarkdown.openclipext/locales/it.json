@@ -1,0 +1,5 @@
+{
+  "action.title": "Rendering Markdown",
+  "description": "Interpreta il sorgente Markdown selezionato e incollalo come testo formattato.",
+  "name": "Rendering Markdown"
+}

@@ -1,0 +1,7 @@
+{
+  "description": "Quickly add a to-do to Things 3, or right-click to open Quick Entry.",
+  "option.list.label": "Project or Area (optional)",
+  "option.splitNotes.label": "First line as title (rest as notes)",
+  "option.tags.label": "Tags (optional)",
+  "option.when.label": "Schedule for"
+}

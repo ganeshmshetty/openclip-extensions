@@ -1,0 +1,8 @@
+{
+  "action.title": "Traduzione rapida",
+  "description": "Traduce il testo selezionato all'istante — il risultato viene mostrato nel popup o incollato sul posto. Senza chiavi: passa tra gli endpoint Google, LibreTranslate, SimplyTranslate e Lingva con rilevamento automatico della lingua di origine.",
+  "name": "Traduzione rapida",
+  "option.alreadyTarget.label": "Se il testo è già in quella lingua",
+  "option.secondLang.label": "Lingua secondaria (clic destro / clic con ⇧)",
+  "option.targetLang.label": "Lingua principale (clic)"
+}

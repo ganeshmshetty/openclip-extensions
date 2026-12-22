@@ -1,0 +1,5 @@
+{
+  "action.title": "點號命名",
+  "description": "將選取的文字轉換為 dot.case 點號命名。",
+  "name": "點號命名"
+}

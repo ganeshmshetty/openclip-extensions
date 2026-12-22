@@ -1,0 +1,5 @@
+{
+  "action.title": "PascalCase",
+  "description": "선택한 텍스트를 PascalCase로 변환합니다.",
+  "name": "PascalCase"
+}

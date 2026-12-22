@@ -1,0 +1,11 @@
+{
+  "action.loadingMessage": "Creazione problema Jira…",
+  "action.title": "Crea issue Jira",
+  "description": "Crea un ticket Jira dal testo selezionato. La prima riga diventa il riepilogo e il resto la descrizione.",
+  "name": "Issue Jira",
+  "option.apiToken.label": "Token API",
+  "option.email.label": "Email",
+  "option.issueType.label": "Tipo di problema",
+  "option.projectKey.label": "Chiave progetto",
+  "option.siteUrl.label": "URL del sito"
+}

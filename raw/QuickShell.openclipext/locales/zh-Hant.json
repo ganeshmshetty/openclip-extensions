@@ -1,0 +1,8 @@
+{
+  "action.loadingMessage": "正在執行命令…",
+  "action.title": "快速 Shell",
+  "description": "在背景靜默執行 Shell 命令，具有自適應視覺反饋、狀態提示以及前置/追加命令選項。",
+  "name": "快速 Shell",
+  "option.append.label": "後置命令",
+  "option.prepend.label": "前置命令"
+}

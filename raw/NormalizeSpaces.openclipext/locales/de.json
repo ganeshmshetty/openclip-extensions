@@ -1,0 +1,5 @@
+{
+  "action.title": "Leerzeichen normalisieren",
+  "description": "Aufeinanderfolgende Leerzeichen zu einzelnen Leerzeichen zusammenfassen.",
+  "name": "Leerzeichen normalisieren"
+}

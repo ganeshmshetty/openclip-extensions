@@ -1,0 +1,5 @@
+{
+  "action.title": "Créer un slug",
+  "description": "Remplace les espaces par des tirets, supprime les caractères spéciaux et passe en minuscules.",
+  "name": "Créer un slug"
+}

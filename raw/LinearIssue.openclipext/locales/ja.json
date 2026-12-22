@@ -1,0 +1,8 @@
+{
+  "action.loadingMessage": "Linearイシューを作成中…",
+  "action.title": "Linearイシューを作成",
+  "description": "選択したテキストからLinearイシューを作成します。1行目がタイトル、残りが説明になります。",
+  "name": "Linear イシュー",
+  "option.apiKey.label": "APIキー",
+  "option.teamKey.label": "チームキー"
+}

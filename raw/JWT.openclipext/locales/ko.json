@@ -1,0 +1,4 @@
+{
+  "action.title": "JWT 디코딩",
+  "description": "JSON Web Token을 오프라인으로 디코딩합니다. 만료 시간을 한눈에 확인할 수 있습니다."
+}

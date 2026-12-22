@@ -1,32 +1,15 @@
 {
   "identifier": "com.openclip.githubsearch",
-  "name": {
-    "en": "GitHub Search",
-    "zh-Hans": "GitHub 搜索",
-    "zh-Hant": "GitHub 搜尋",
-    "ja": "GitHub 検索",
-    "fr": "Recherche GitHub"
-  },
-  "version": "1.1.0",
-  "minOpenClipVersion": "1.0.0",
+  "name": "%name%",
+  "version": "1.1.1",
+  "minOpenClipVersion": "1.13.0",
   "author": "OpenClip Team",
-  "description": {
-    "en": "Search GitHub code and repositories.",
-    "zh-Hans": "在 GitHub 上搜索代码和仓库。",
-    "zh-Hant": "在 GitHub 上搜尋程式碼與儲存庫。",
-    "ja": "GitHub でコードやリポジトリを検索します。",
-    "fr": "Rechercher du code et des dépôts sur GitHub."
-  },
+  "description": "%description%",
   "action": {
-    "title": {
-      "en": "GitHub Search",
-      "zh-Hans": "GitHub 搜索",
-      "zh-Hant": "GitHub 搜尋",
-      "ja": "GitHub 検索",
-      "fr": "Recherche GitHub"
-    },
+    "title": "%action.title%",
     "icon": "icon.svg",
     "type": "url",
     "url": "https://github.com/search?q={text}"
-  }
+  },
+  "releaseNotes": "Localize strings with shared locale files."
 }

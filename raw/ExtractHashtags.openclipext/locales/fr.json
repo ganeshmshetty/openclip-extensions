@@ -1,0 +1,5 @@
+{
+  "action.title": "Extraire les hashtags",
+  "description": "Extrait tous les #hashtags sous forme de liste propre.",
+  "name": "Extraire les hashtags"
+}

@@ -1,0 +1,5 @@
+{
+  "action.title": "Render Markdown",
+  "description": "Interpret the selected Markdown source and paste it as rendered rich text.",
+  "name": "Render Markdown"
+}

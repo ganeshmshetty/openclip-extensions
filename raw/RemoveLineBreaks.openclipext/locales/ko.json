@@ -1,0 +1,6 @@
+{
+  "action.title": "줄 바꿈 제거",
+  "description": "줄 바꿈을 공백으로 바꿉니다.",
+  "name": "줄 바꿈 제거",
+  "option.separator.label": "구분 기호"
+}

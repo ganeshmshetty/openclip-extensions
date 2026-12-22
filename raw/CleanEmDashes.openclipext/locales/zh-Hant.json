@@ -1,0 +1,8 @@
+{
+  "action.title": "清理破折號",
+  "description": "清理 AI 生成文字中過多的破折號並轉換為自然的標點符號。",
+  "name": "清理破折號",
+  "option.cleanDoubleHyphens.label": "清理雙連字符 (--)",
+  "option.cleanEnDashes.label": "清理帶空格的短破折號 ( – )",
+  "option.style.label": "替換樣式"
+}

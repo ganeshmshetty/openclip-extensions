@@ -1,0 +1,5 @@
+{
+  "action.title": "日時変換",
+  "description": "秒またはミリ秒単位の Unix タイムスタンプを読みやすい UTC 日時に変換します。",
+  "name": "Unix タイムスタンプ変換"
+}

@@ -1,0 +1,6 @@
+{
+  "action.title": "Regels bijsnijden",
+  "description": "Verwijdert voorafgaande en/of volgspaties uit elke regel.",
+  "name": "Regels bijsnijden",
+  "option.mode.label": "Bijsnijden"
+}

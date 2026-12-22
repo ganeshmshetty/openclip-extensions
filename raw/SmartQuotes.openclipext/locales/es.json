@@ -1,0 +1,7 @@
+{
+  "action.subaction.curl.title": "Comillas tipográficas",
+  "action.subaction.straighten.title": "Comillas rectas",
+  "action.title": "Comillas tipográficas",
+  "description": "Convierte comillas rectas en comillas tipográficas, o viceversa.",
+  "name": "Comillas tipográficas"
+}

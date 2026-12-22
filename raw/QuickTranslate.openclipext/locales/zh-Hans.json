@@ -1,0 +1,8 @@
+{
+  "action.title": "快捷翻译",
+  "description": "即时翻译选中文本 — 在弹窗中预览结果或直接就地粘贴。完全免密钥：自动检测源语言，在 Google、LibreTranslate、SimplyTranslate 和 Lingva 节点间自动故障切换。",
+  "name": "快捷翻译",
+  "option.alreadyTarget.label": "若文本已是该语言",
+  "option.secondLang.label": "次要语言（右键 / ⇧+单击）",
+  "option.targetLang.label": "主要语言（单击）"
+}

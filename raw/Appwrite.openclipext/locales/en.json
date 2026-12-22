@@ -1,0 +1,9 @@
+{
+  "action.subaction.execute-function.option.apiKey.label": "API key (optional)",
+  "action.subaction.execute-function.option.endpoint.label": "Endpoint",
+  "action.subaction.execute-function.option.functionId.label": "Function ID",
+  "action.subaction.execute-function.option.method.label": "HTTP method",
+  "action.subaction.execute-function.option.path.label": "Path",
+  "action.subaction.execute-function.option.projectId.label": "Project ID",
+  "description": "Use the selection with your Appwrite project: execute a Function on it and use the reply."
+}

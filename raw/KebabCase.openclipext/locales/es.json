@@ -1,0 +1,4 @@
+{
+  "description": "Convierte el texto seleccionado a kebab-case.",
+  "name": "kebab-case"
+}

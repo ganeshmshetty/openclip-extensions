@@ -1,0 +1,5 @@
+{
+  "action.title": "Character Count",
+  "description": "Count the characters in the selected text.",
+  "name": "Character Count"
+}

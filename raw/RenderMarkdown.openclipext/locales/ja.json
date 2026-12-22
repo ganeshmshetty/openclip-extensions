@@ -1,0 +1,5 @@
+{
+  "action.title": "Markdown をレンダリング",
+  "description": "選択した Markdown ソースを解釈し、リッチテキストとして貼り付けます。",
+  "name": "Markdown をレンダリング"
+}

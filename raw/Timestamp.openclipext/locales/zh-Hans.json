@@ -1,0 +1,6 @@
+{
+  "action.title": "插入时间戳",
+  "description": "在光标处粘贴当前日期与时间。",
+  "name": "插入时间戳",
+  "option.format.label": "日期格式"
+}

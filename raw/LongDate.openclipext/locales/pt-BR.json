@@ -1,0 +1,5 @@
+{
+  "action.title": "Data por extenso",
+  "description": "Cola a data de hoje por extenso, como \"domingo, 25 de outubro de 2026\", no seu idioma.",
+  "name": "Data por extenso"
+}

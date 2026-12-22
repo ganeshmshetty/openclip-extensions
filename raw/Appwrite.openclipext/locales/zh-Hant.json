@@ -1,0 +1,9 @@
+{
+  "action.subaction.execute-function.option.apiKey.label": "API 金鑰（選填）",
+  "action.subaction.execute-function.option.endpoint.label": "端點",
+  "action.subaction.execute-function.option.functionId.label": "函式 ID",
+  "action.subaction.execute-function.option.method.label": "HTTP 方法",
+  "action.subaction.execute-function.option.path.label": "路徑",
+  "action.subaction.execute-function.option.projectId.label": "專案 ID",
+  "description": "將選取的文字用於你的 Appwrite 專案：以此執行函式並使用其回傳結果。"
+}

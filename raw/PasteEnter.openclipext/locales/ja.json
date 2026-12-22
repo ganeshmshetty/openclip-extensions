@@ -1,0 +1,5 @@
+{
+  "action.title": "ペーストして Enter",
+  "description": "クリップボードのテキストを貼り付けて Return を押します。",
+  "name": "ペーストして Enter"
+}

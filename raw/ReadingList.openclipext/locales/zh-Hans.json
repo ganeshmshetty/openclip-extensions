@@ -1,0 +1,6 @@
+{
+  "action.title": "阅读列表",
+  "action.toast.message": "已加入阅读列表",
+  "description": "将选中的链接保存到 Safari 阅读列表。",
+  "name": "加入 Safari 阅读列表"
+}

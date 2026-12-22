@@ -1,0 +1,8 @@
+{
+  "action.loadingMessage": "正在创建 Linear 议题…",
+  "action.title": "创建 Linear 议题",
+  "description": "用所选文本创建 Linear 议题。第一行作为标题，其余作为描述。",
+  "name": "Linear 议题",
+  "option.apiKey.label": "API 密钥",
+  "option.teamKey.label": "团队标识"
+}

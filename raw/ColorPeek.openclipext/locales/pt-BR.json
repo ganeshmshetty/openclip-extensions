@@ -1,0 +1,5 @@
+{
+  "action.title": "Prévia da cor",
+  "description": "Mostra uma prévia de uma cor hexadecimal da seleção como amostra. A ação só aparece em seleções que contêm um código hexadecimal.",
+  "name": "Prévia da cor"
+}

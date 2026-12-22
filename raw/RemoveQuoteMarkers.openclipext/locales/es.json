@@ -1,0 +1,5 @@
+{
+  "action.title": "Eliminar marcas de cita",
+  "description": "Elimina las marcas de cita estilo correo \"> \" del inicio de cada línea, incluidas las anidadas.",
+  "name": "Eliminar marcas de cita"
+}

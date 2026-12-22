@@ -1,0 +1,11 @@
+{
+  "action.subaction.bump-major.title": "Major erhöhen",
+  "action.subaction.bump-minor.title": "Minor erhöhen",
+  "action.subaction.bump-patch.title": "Patch erhöhen",
+  "action.subaction.bump-prerelease.option.preid.label": "Vorabversions-Kennung (z. B. alpha, beta, rc)",
+  "action.subaction.bump-prerelease.option.prestart.label": "Erste Pre-Release-Nummer",
+  "action.subaction.bump-prerelease.title": "Vorabversion erhöhen",
+  "action.title": "Semantische Version",
+  "description": "Erhöht den Major-, Minor-, Patch- oder Pre-Release-Teil einer ausgewählten semantischen Version.",
+  "name": "Semantische Version"
+}

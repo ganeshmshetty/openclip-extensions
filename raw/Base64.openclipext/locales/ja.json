@@ -1,0 +1,6 @@
+{
+  "action.subaction.decode.title": "Base64 デコード",
+  "action.subaction.encode.title": "Base64 エンコード",
+  "description": "選択したテキストを Base64 にエンコードまたはデコードします。",
+  "name": "Base64 変換"
+}

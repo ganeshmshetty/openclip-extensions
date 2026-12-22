@@ -1,0 +1,5 @@
+{
+  "action.title": "Title Case",
+  "description": "Capitalize words according to English title conventions.",
+  "name": "Title Case"
+}

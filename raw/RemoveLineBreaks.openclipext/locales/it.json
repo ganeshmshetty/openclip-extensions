@@ -1,0 +1,6 @@
+{
+  "action.title": "Rimuovi interruzioni di riga",
+  "description": "Sostituisce le interruzioni di riga con spazi.",
+  "name": "Rimuovi interruzioni di riga",
+  "option.separator.label": "Separatore"
+}

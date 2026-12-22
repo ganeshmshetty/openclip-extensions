@@ -1,0 +1,5 @@
+{
+  "action.title": "E-Mails extrahieren",
+  "description": "Alle E-Mail-Adressen per Regex in eine saubere Liste extrahieren.",
+  "name": "E-Mails extrahieren"
+}

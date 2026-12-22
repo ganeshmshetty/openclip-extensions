@@ -1,0 +1,5 @@
+{
+  "action.title": "インラインコード",
+  "description": "選択したテキストを Markdown のインラインコードに設定します。",
+  "name": "インラインコード"
+}

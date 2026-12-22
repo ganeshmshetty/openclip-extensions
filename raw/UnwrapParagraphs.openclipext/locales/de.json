@@ -1,0 +1,5 @@
+{
+  "action.title": "Absätze zusammenführen",
+  "description": "Hart umgebrochene Zeilen zu einer Zeile pro Absatz verbinden, Absatzumbrüche und Listeneinträge beibehalten.",
+  "name": "Absätze zusammenführen"
+}

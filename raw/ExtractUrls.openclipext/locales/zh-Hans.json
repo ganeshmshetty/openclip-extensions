@@ -1,0 +1,5 @@
+{
+  "action.title": "提取 URL 链接",
+  "description": "使用正则表达式提取所有 HTTP/HTTPS 链接并整理成列表。",
+  "name": "提取 URL 链接"
+}

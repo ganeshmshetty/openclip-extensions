@@ -1,0 +1,7 @@
+{
+  "action.subaction.decode.title": "HTML デコード",
+  "action.subaction.encode.title": "HTML エンコード",
+  "action.title": "HTML エンティティ",
+  "description": "HTML 特殊文字エンティティをエンコードまたはデコードします。",
+  "name": "HTML エンティティ変換"
+}

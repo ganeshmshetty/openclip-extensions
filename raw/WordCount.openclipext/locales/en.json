@@ -1,0 +1,5 @@
+{
+  "action.title": "Word Count",
+  "description": "Count the words in the selected text.",
+  "name": "Word Count"
+}

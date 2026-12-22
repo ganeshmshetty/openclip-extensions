@@ -1,0 +1,5 @@
+{
+  "action.title": "Paste Plain Text",
+  "description": "Paste clipboard content as plain text, stripping formatting.",
+  "name": "Paste as Plain Text"
+}

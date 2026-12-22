@@ -1,0 +1,6 @@
+{
+  "action.loadingMessage": "サムネイルをダウンロード中…",
+  "action.title": "サムネイル",
+  "description": "選択した YouTube 動画リンクの最高解像度のサムネイル画像をダウンロードします。",
+  "name": "YouTube サムネイル"
+}

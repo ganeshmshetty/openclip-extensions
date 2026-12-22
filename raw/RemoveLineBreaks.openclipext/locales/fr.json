@@ -1,0 +1,6 @@
+{
+  "action.title": "Supprimer les sauts de ligne",
+  "description": "Remplace les sauts de ligne par des espaces.",
+  "name": "Supprimer les sauts de ligne",
+  "option.separator.label": "Séparateur"
+}

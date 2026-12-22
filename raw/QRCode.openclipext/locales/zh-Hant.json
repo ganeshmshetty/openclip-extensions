@@ -1,0 +1,7 @@
+{
+  "action.title": "二維碼",
+  "description": "根據文本或網址生成二維碼，支援即時預覽、儲存、複製及拖曳。",
+  "name": "二維碼",
+  "option.errorCorrection.label": "容錯級別",
+  "option.format.label": "格式"
+}

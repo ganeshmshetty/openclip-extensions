@@ -1,0 +1,7 @@
+{
+  "action.subaction.inbox.loadingMessage": "正在添加到收件箱…",
+  "action.subaction.inbox.title": "添加到收件箱",
+  "action.subaction.quickentry.loadingMessage": "正在打开快速添加…",
+  "action.subaction.quickentry.title": "快速添加",
+  "description": "将选中文字作为收件箱任务发送到 OmniFocus 4，或通过快速添加录入。"
+}

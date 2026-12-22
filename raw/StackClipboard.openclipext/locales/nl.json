@@ -1,0 +1,8 @@
+{
+  "action.secondaryToast.message": "Bovenop gestapeld",
+  "action.title": "Stapelen",
+  "action.toast.message": "Gestapeld",
+  "description": "Stapelt de geselecteerde tekst op het klembord. Rechtsklik of Shift-klik om bovenop te stapelen.",
+  "name": "Klembord stapelen",
+  "option.separator.label": "Scheidingsteken"
+}

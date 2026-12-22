@@ -1,0 +1,8 @@
+{
+  "action.loadingMessage": "Raccourcissement…",
+  "action.title": "Raccourcir",
+  "description": "Raccourcir l'URL sélectionnée avec is.gd ou v.gd, avec basculement automatique facultatif.",
+  "name": "Raccourcir le lien",
+  "option.automaticFallback.label": "Essayer automatiquement l'autre service",
+  "option.domain.label": "Service préféré"
+}

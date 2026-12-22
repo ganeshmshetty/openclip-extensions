@@ -1,0 +1,11 @@
+{
+  "action.subaction.bump-major.title": "递增主版本号",
+  "action.subaction.bump-minor.title": "递增次版本号",
+  "action.subaction.bump-patch.title": "递增修订号",
+  "action.subaction.bump-prerelease.option.preid.label": "先行版本标识符（如 alpha、beta、rc）",
+  "action.subaction.bump-prerelease.option.prestart.label": "先行版本起始编号",
+  "action.subaction.bump-prerelease.title": "递增先行版本号",
+  "action.title": "语义化版本",
+  "description": "递增所选语义化版本的主版本号、次版本号、修订号或先行版本号。",
+  "name": "语义化版本"
+}

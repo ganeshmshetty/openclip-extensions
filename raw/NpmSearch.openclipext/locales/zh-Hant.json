@@ -1,0 +1,5 @@
+{
+  "action.title": "npm 搜尋",
+  "description": "在 npm 倉庫中搜尋 JavaScript 套件。",
+  "name": "npm 搜尋"
+}

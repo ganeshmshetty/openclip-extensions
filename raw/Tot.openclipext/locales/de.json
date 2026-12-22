@@ -1,0 +1,6 @@
+{
+  "action.title": "Zu Tot hinzufügen",
+  "description": "Den ausgewählten Text an einen ausgewählten Dot in Tot anhängen.",
+  "name": "An Tot anhängen",
+  "option.page.label": "Tot-Punkt"
+}

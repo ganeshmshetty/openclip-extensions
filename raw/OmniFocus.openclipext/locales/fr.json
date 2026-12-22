@@ -1,0 +1,7 @@
+{
+  "action.subaction.inbox.loadingMessage": "Ajout à la boîte de réception…",
+  "action.subaction.inbox.title": "Ajouter à la boîte de réception",
+  "action.subaction.quickentry.loadingMessage": "Ouverture de la saisie rapide…",
+  "action.subaction.quickentry.title": "Saisie rapide",
+  "description": "Envoyer le texte sélectionné à OmniFocus 4 en tant que tâche de la boîte de réception ou via la saisie rapide."
+}

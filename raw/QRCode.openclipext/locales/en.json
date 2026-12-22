@@ -1,0 +1,7 @@
+{
+  "action.title": "QR Code",
+  "description": "Generate a QR code from text or URL with live preview, save, copy, and drag support.",
+  "name": "QR Code",
+  "option.errorCorrection.label": "Error Correction",
+  "option.format.label": "Format"
+}
