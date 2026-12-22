@@ -857,102 +857,92 @@ per the click's preference); else `.success`.
 
 ## 7b. Multi-language & Localization (i18n)
 
-OpenClip extensions are **100% backward compatible**: single-language extensions using plain strings continue to work with zero modifications. To support users worldwide across English, Simplified Chinese, Traditional Chinese, French, Japanese, etc., any user-facing text can provide localized variations.
+OpenClip extensions support two localization styles, both resolved against the app's active UI language (`Bundle.main.preferredLocalizations` with fallback to `Locale.preferredLanguages`):
 
-### Localized Manifest Fields
-The following fields in `openclip.json` accept either a plain `string` or a dictionary mapping language/script tags (e.g. `"en"`, `"zh-Hans"`, `"zh-Hant"`, `"fr"`, `"ja"`) to localized text:
-- **`name`** (Extension package name in Preferences & Extension Manager)
-- **`description`** (Extension package summary)
-- **`title`** (Action display title in the popup & search palette)
-- **`loadingMessage`** (Loading spinner toast message)
-- **`toast.message`** & **`secondaryToast.message`** (Completion toast message)
-- **`options[].label`** (Setting option display label)
+1. **External `locales/<bcp47>.json` files (recommended for catalog & multi-language extensions)**
+   Place flat key-value JSON files in `locales/` (e.g. `locales/en.json`, `locales/zh-Hans.json`, `locales/zh-Hant.json`, `locales/fr.json`, `locales/ja.json`) and reference keys in `openclip.json` with `%key%` tokens:
 
-Example:
+   ```jsonc
+   // openclip.json
+   {
+     "identifier": "com.example.counter",
+     "name": "%name%",
+     "description": "%description%",
+     "minOpenClipVersion": "1.13.0",
+     "actions": [
+       {
+         "id": "count",
+         "title": "%action.title%",
+         "type": "javascript",
+         "script": "main.js"
+       }
+     ]
+   }
+   ```
+
+   ```jsonc
+   // locales/en.json
+   {
+     "name": "Word Counter",
+     "description": "Counts words and characters",
+     "action.title": "Count Words",
+     "msg.count": "{count} words"
+   }
+   ```
+
+   In JavaScript, call `openclip.t(key, vars?)` to read from the same `locales/<bcp47>.json` files with `{var}` interpolation:
+   ```javascript
+   openclip.toast(openclip.t("msg.count", { count: String(words) }));
+   ```
+
+   *Tip:* Leave brand names that never change across languages (e.g. `"Things 3"`) as plain strings in `openclip.json` rather than duplicating them into every locale file.
+
+2. **Inline Localized Dictionary (lightweight option for tiny single-file extensions)**
+   Any localizable manifest field (`name`, `description`, `title`, `loadingMessage`, `toast.message`, `secondaryToast.message`, `secondary.message`, `options[].label`, `options[].choices[].label`) also accepts a plain `string` or an inline dictionary:
+   ```jsonc
+   "title": {
+     "en": "Count Words",
+     "zh-Hans": "统计字数",
+     "fr": "Compter les mots",
+     "ja": "単語数をカウント"
+   }
+   ```
+   *(Inline dictionaries require `"minOpenClipVersion": "1.1.0"`; external `locales/*.json` + `%key%` + `openclip.t()` + `options[].choices` require `"minOpenClipVersion": "1.13.0"`.)*
+
+### Localized Option Choices (`choices`)
+For `type: "multiple"` options, declare `choices` instead of plain `values` when picker labels need localization:
 ```jsonc
 {
-  "identifier": "com.example.counter",
-  "name": {
-    "en": "Word Counter",
-    "zh-Hans": "字数统计",
-    "zh-Hant": "字數統計",
-    "fr": "Compteur de mots",
-    "ja": "文字数カウント"
-  },
-  "description": {
-    "en": "Counts words and characters",
-    "zh-Hans": "统计选中文字的字数与字符数"
-  },
-  "actions": [
-    {
-      "id": "count",
-      "title": {
-        "en": "Count Words",
-        "zh-Hans": "统计字数",
-        "fr": "Compter les mots",
-        "ja": "単語数をカウント"
-      },
-      "type": "javascript",
-      "scriptCode": "const text = openclip.input.text;\nconst words = text.trim().split(/\\s+/).length;\nopenclip.toast(openclip.i18n({\n  en: `${words} words`,\n  'zh-Hans': `${words} 个词`,\n  fr: `${words} mots`,\n  ja: `${words} 語`\n}));"
-    }
+  "identifier": "when",
+  "label": "%option.when.label%",
+  "type": "multiple",
+  "default": "today",
+  "choices": [
+    { "value": "inbox", "label": "%option.when.inbox%" },
+    { "value": "today", "label": "%option.when.today%" }
   ]
 }
 ```
-
-### Manifest Localization Styles
-
-Authors can choose between two syntax styles:
-
-#### Style 1: Inline Localized Dictionary (Clean & Compact)
-Directly supply a dictionary mapping language tags to strings:
-```jsonc
-"title": {
-  "en": "Count Words",
-  "zh-Hans": "统计字数",
-  "fr": "Compter les mots",
-  "ja": "単語数をカウント"
-}
-```
-*(Note: Because v1.0.0 strictly expected a string for `"title"`, declare `"minOpenClipVersion": "1.1.0"` when using this style so older apps display a friendly update banner rather than an unhandled decode error).*
-
-#### Style 2: Companion `*Locales` (100% Backward Compatible with v1.0.0)
-If you want your extension to run seamlessly on older OpenClip v1.0.0 (falling back to English) while providing localized strings on v1.1.0+:
-- `"name": "Word Counter"` + `"nameLocales": { "zh-Hans": "字数统计", "fr": "Compteur de mots" }`
-- `"title": "Count Words"` + `"titleLocales": { "zh-Hans": "统计字数", "fr": "Compter les mots" }`
-- `"loadingMessage": "Counting..."` + `"loadingMessageLocales": { "zh-Hans": "正在统计..." }`
-- `"label": "Target Language"` + `"labelLocales": { "zh-Hans": "目标语言" }`
-- `"toast": { "message": "Done", "messageLocales": { "zh-Hans": "完成" } }`
-
-*How it works:*
-- On **v1.0.0**: The app reads `"title": "Count Words"`, ignores `"titleLocales"` (unknown JSON keys are skipped), and functions perfectly in English!
-- On **v1.1.0+**: The app merges `"title"` with `"titleLocales"` and displays the appropriate localized string.
+Legacy `"values": ["inbox", "today"]` remains supported for backward compatibility.
 
 ### Resolution Order & Fallback
-When OpenClip resolves a localized dictionary:
-1. **Script-specific match**: Matches script and language tag (e.g. `"zh-Hans"` vs `"zh-Hant"`). Region codes like `"zh-CN"` / `"zh-TW"` automatically alias to the appropriate script.
-2. **Exact locale tag**: Matches exact identifier (e.g. `"fr_FR"` or `"en_US"`).
+When OpenClip resolves a localized value:
+1. **Script-specific match**: Matches script and language tag (e.g. `"zh-Hans"` vs `"zh-Hant"`). Region codes like `"zh-CN"` / `"zh-SG"` alias to `"zh-Hans"`, and `"zh-TW"` / `"zh-HK"` / `"zh-MO"` alias to `"zh-Hant"`.
+2. **Exact locale tag**: Matches exact identifier (e.g. `"fr-FR"` or `"en-US"`).
 3. **Normalized case/delimiter match**: Case- and dash/underscore-insensitive match.
 4. **Primary language tag**: Matches `"fr"`, `"ja"`, `"en"`, etc.
 5. **English fallback**: Uses `"en"`, `"en-US"`, or `"en_US"`.
-6. **Default fallback**: Uses `"default"` or the first declared entry.
+6. **Default fallback**: Uses `"default"` or the alphabetically first declared key.
 
-### Runtime Localization & Older App Compatibility
+### Runtime Localization APIs
 - **JavaScript**:
-  - `openclip.locale`: Active system/app locale string (e.g. `"zh_CN"`, `"en_US"`).
-  - `openclip.language`: Active language identifier or script tag (e.g. `"zh-Hans"`, `"en"`).
-  - `openclip.i18n(dictionary)`: Resolves the dictionary against the active language.
-  - *Compatibility with older OpenClip versions:* On OpenClip v1.0.0, `openclip.i18n` is `undefined`. To run on all versions without crashing:
-    ```javascript
-    const text = openclip.i18n ? openclip.i18n({ en: "Done", zh: "完成" }) : "Done";
-    openclip.toast(text);
-    ```
+  - `openclip.t(key, vars?)`: Looks up `key` in `<package>/locales/<bcp47>.json` and interpolates `{var}` placeholders.
+  - `openclip.i18n(dictionary)`: Resolves an inline language-tag dictionary using the same host matcher (backward compatible).
+  - `openclip.locale`: Active app UI locale identifier string (e.g. `"zh_Hans"`, `"en_US"`, `"fr_FR"`).
+  - `openclip.language`: Active language/script tag (e.g. `"zh-Hans"`, `"en"`, `"fr"`).
 - **Shell & AppleScript**:
-  - `$OPENCLIP_LOCALE`: Environment variable with current locale (e.g. `zh_CN`).
-  - `$OPENCLIP_LANGUAGE`: Environment variable with language/script (e.g. `zh-Hans`).
-  - *Compatibility with older OpenClip versions:* On OpenClip v1.0.0, these environment variables are unset/empty. Use standard shell fallbacks:
-    ```bash
-    LANG="${OPENCLIP_LANGUAGE:-en}"
-    ```
+  - `$OPENCLIP_LOCALE`: Active app UI locale identifier.
+  - `$OPENCLIP_LANGUAGE`: Active app UI language/script tag (e.g. `zh-Hans`, `en`).
 
 ### Pasteboard API & Minimum Version ("1.3.0")
 The `openclip.pasteboard` JavaScript object was introduced in OpenClip **v1.3.0**. 

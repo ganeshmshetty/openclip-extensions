@@ -1,0 +1,9 @@
+{
+  "name": "Time Zone Converter",
+  "description": "Convert times across global time zones directly inline.",
+  "action.title": "Convert Time",
+  "option.sourceZone.label": "Source Time Zone",
+  "option.targetZone.label": "Target Time Zone",
+  "option.timeFormat.label": "Time Format",
+  "option.includeDate.label": "Include Date Shift"
+}
