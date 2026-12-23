@@ -1,32 +1,14 @@
 {
   "identifier": "com.openclip.removelinebreaks",
-  "name": {
-    "en": "Remove Line Breaks",
-    "zh-Hans": "删除换行符",
-    "zh-Hant": "刪除換行符號",
-    "ja": "改行を削除",
-    "fr": "Supprimer les sauts de ligne"
-  },
-  "version": "1.2.0",
-  "minOpenClipVersion": "1.0.0",
+  "name": "%name%",
+  "version": "1.2.1",
+  "minOpenClipVersion": "1.13.0",
   "author": "OpenClip Team",
-  "description": {
-    "en": "Replace line breaks with spaces.",
-    "zh-Hans": "将换行符替换为空格。",
-    "zh-Hant": "將換行符號替換為空格。",
-    "ja": "改行をスペースに置き換えます。",
-    "fr": "Remplace les sauts de ligne par des espaces."
-  },
+  "description": "%description%",
   "options": [
     {
       "identifier": "separator",
-      "label": {
-        "en": "Separator",
-        "zh-Hans": "分隔符",
-        "zh-Hant": "分隔符號",
-        "ja": "区切り文字",
-        "fr": "Séparateur"
-      },
+      "label": "%option.separator.label%",
       "type": "multiple",
       "default": "Space",
       "values": [
@@ -39,16 +21,11 @@
     }
   ],
   "action": {
-    "title": {
-      "en": "Remove Line Breaks",
-      "zh-Hans": "删除换行符",
-      "zh-Hant": "刪除換行符號",
-      "ja": "改行を削除",
-      "fr": "Supprimer les sauts de ligne"
-    },
+    "title": "%action.title%",
     "icon": "icon.svg",
     "type": "javascript",
     "script": "main.js",
     "output": "text"
-  }
+  },
+  "releaseNotes": "Localize strings with shared locale files."
 }

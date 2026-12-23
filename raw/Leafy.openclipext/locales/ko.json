@@ -1,0 +1,9 @@
+{
+  "action.subaction.anki.title": "Anki에 추가",
+  "action.subaction.anki.toast.message": "Leafy에 저장됨",
+  "action.subaction.define.title": "찾아보기",
+  "action.subaction.save.title": "저장",
+  "action.subaction.save.toast.message": "Leafy에 저장됨",
+  "action.subaction.translate.title": "번역",
+  "description": "Leafy로 선택한 단어를 찾아보거나 번역하거나 저장합니다."
+}

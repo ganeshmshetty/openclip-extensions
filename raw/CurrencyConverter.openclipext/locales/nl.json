@@ -1,0 +1,6 @@
+{
+  "action.title": "Valuta omrekenen",
+  "description": "Rekent wereldvaluta's direct inline om op basis van actuele wisselkoersen.",
+  "name": "Valutaconverter",
+  "option.targetCurrency.label": "Doelvaluta"
+}

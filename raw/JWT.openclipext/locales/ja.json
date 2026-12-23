@@ -1,0 +1,4 @@
+{
+  "action.title": "JWT をデコード",
+  "description": "JSON Web Token をオフラインでデコード。有効期限が一目でわかります。"
+}

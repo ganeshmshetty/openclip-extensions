@@ -1,0 +1,9 @@
+{
+  "action.title": "터미널에서 실행",
+  "description": "선택한 텍스트를 활성 터미널 창에서 명령으로 실행하며, 앞뒤에 텍스트를 선택적으로 추가할 수 있습니다. Terminal, iTerm2, Warp, Ghostty, kitty, cmux를 지원합니다.",
+  "name": "터미널에서 실행",
+  "option.append.label": "명령 추가(뒤에)",
+  "option.newtab.label": "새 탭 사용",
+  "option.prepend.label": "명령 앞에 추가",
+  "option.term.label": "터미널 에뮬레이터"
+}

@@ -1,0 +1,7 @@
+{
+  "action.subaction.inbox.loadingMessage": "Aggiunta alla posta in arrivo…",
+  "action.subaction.inbox.title": "Aggiungi alla posta in arrivo",
+  "action.subaction.quickentry.loadingMessage": "Apertura di Inserimento rapido…",
+  "action.subaction.quickentry.title": "Inserimento rapido",
+  "description": "Invia il testo selezionato a OmniFocus 4 come attività In arrivo o tramite Inserimento rapido."
+}

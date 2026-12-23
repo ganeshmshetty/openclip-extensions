@@ -1,0 +1,4 @@
+{
+  "description": "Aplica el cifrado de sustitución ROT13 al texto seleccionado.",
+  "name": "Cifrado ROT13"
+}

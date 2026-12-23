@@ -1,0 +1,7 @@
+{
+  "action.loadingMessage": "Sending to Zapier…",
+  "action.option.secretHeader.label": "Secret Token (Optional)",
+  "action.option.webhookUrl.label": "Webhook URL (Catch Raw Hook)",
+  "action.title": "Send to Zapier",
+  "description": "Send selected text directly to automated Zapier workflows and webhooks."
+}

@@ -1,32 +1,15 @@
 {
   "identifier": "com.openclip.mdndocs",
-  "name": {
-    "en": "MDN Docs",
-    "zh-Hans": "MDN 文档",
-    "zh-Hant": "MDN 文件",
-    "ja": "MDN ドキュメント",
-    "fr": "Documentation MDN"
-  },
-  "version": "1.1.0",
-  "minOpenClipVersion": "1.0.0",
+  "name": "%name%",
+  "version": "1.1.1",
+  "minOpenClipVersion": "1.13.0",
   "author": "OpenClip Team",
-  "description": {
-    "en": "Search Web API, JavaScript, and CSS documentation on MDN.",
-    "zh-Hans": "在 MDN 上搜索 Web API、JavaScript 和 CSS 文档。",
-    "zh-Hant": "在 MDN 上搜尋 Web API、JavaScript 和 CSS 文件。",
-    "ja": "MDN で Web API、JavaScript、CSS のドキュメントを検索します。",
-    "fr": "Rechercher la documentation Web API, JavaScript et CSS sur MDN."
-  },
+  "description": "%description%",
   "action": {
-    "title": {
-      "en": "MDN Docs",
-      "zh-Hans": "MDN 文档",
-      "zh-Hant": "MDN 文件",
-      "ja": "MDN ドキュメント",
-      "fr": "Documentation MDN"
-    },
+    "title": "%action.title%",
     "icon": "icon.svg",
     "type": "url",
     "url": "https://developer.mozilla.org/en-US/search?q={text}"
-  }
+  },
+  "releaseNotes": "Localize strings with shared locale files."
 }

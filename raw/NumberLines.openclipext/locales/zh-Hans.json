@@ -1,0 +1,5 @@
+{
+  "action.title": "添加行号",
+  "description": "为每一行添加递增行号前缀。",
+  "name": "行号标记"
+}

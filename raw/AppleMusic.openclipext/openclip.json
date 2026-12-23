@@ -1,32 +1,15 @@
 {
   "identifier": "com.openclip.applemusic",
-  "name": {
-    "en": "Apple Music",
-    "zh-Hans": "Apple Music",
-    "zh-Hant": "Apple Music",
-    "ja": "Apple Music",
-    "fr": "Apple Music"
-  },
-  "version": "1.2.0",
-  "minOpenClipVersion": "1.0.0",
+  "name": "Apple Music",
+  "version": "1.2.1",
+  "minOpenClipVersion": "1.13.0",
   "author": "OpenClip Team",
-  "description": {
-    "en": "Search Apple Music for the selected text.",
-    "zh-Hans": "在 Apple Music 中搜索选中文本。",
-    "zh-Hant": "在 Apple Music 中搜尋選取文字。",
-    "ja": "選択したテキストを Apple Music で検索します。",
-    "fr": "Recherche le texte sélectionné dans Apple Music."
-  },
+  "description": "%description%",
   "action": {
-    "title": {
-      "en": "Apple Music",
-      "zh-Hans": "Apple Music",
-      "zh-Hant": "Apple Music",
-      "ja": "Apple Music",
-      "fr": "Apple Music"
-    },
+    "title": "Apple Music",
     "icon": "music.note",
     "type": "url",
     "url": "music://music.apple.com/search?term={text}"
-  }
+  },
+  "releaseNotes": "Localize strings with shared locale files."
 }

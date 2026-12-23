@@ -1,0 +1,6 @@
+{
+  "action.title": "Insérer l'heure",
+  "description": "Coller la date et l'heure actuelles au niveau du curseur.",
+  "name": "Insérer un horodatage",
+  "option.format.label": "Format"
+}

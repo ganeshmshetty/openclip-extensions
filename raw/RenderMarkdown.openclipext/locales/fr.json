@@ -1,0 +1,5 @@
+{
+  "action.title": "Rendre le Markdown",
+  "description": "Interprète la source Markdown sélectionnée et la colle sous forme de texte enrichi.",
+  "name": "Rendre le Markdown"
+}

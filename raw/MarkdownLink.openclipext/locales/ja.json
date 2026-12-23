@@ -1,0 +1,5 @@
+{
+  "action.title": "Markdown リンク",
+  "description": "選択したテキストを Markdown リンクテンプレートとしてフォーマットします。",
+  "name": "Markdown リンク"
+}

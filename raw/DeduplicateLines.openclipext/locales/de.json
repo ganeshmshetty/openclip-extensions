@@ -1,0 +1,5 @@
+{
+  "action.title": "Zeilen deduplizieren",
+  "description": "Alle doppelten Zeilen aus der Auswahl entfernen.",
+  "name": "Zeilen deduplizieren"
+}

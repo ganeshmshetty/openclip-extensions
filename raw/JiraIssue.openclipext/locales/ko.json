@@ -1,0 +1,11 @@
+{
+  "action.loadingMessage": "Jira 이슈 생성 중…",
+  "action.title": "Jira 이슈 생성",
+  "description": "선택한 텍스트로 Jira 이슈를 만듭니다. 첫 줄은 요약, 나머지는 설명이 됩니다.",
+  "name": "Jira 이슈",
+  "option.apiToken.label": "API 토큰",
+  "option.email.label": "이메일",
+  "option.issueType.label": "이슈 유형",
+  "option.projectKey.label": "프로젝트 키",
+  "option.siteUrl.label": "사이트 URL"
+}

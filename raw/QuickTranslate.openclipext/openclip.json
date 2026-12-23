@@ -1,31 +1,13 @@
 {
   "identifier": "com.openclip.quick-translate",
-  "name": {
-    "en": "Quick Translate",
-    "zh-Hans": "快捷翻译",
-    "zh-Hant": "快速翻譯",
-    "ja": "クイック翻訳",
-    "fr": "Traduction rapide"
-  },
-  "version": "1.4.0",
+  "name": "%name%",
+  "version": "1.4.1",
   "author": "OpenClip Team",
-  "description": {
-    "en": "Translate the selected text instantly — result previewed in the popup or pasted in place. Fully keyless: cascades across Google, LibreTranslate, SimplyTranslate, and Lingva endpoints with source-language auto-detection.",
-    "zh-Hans": "即时翻译选中文本 — 在弹窗中预览结果或直接就地粘贴。完全免密钥：自动检测源语言，在 Google、LibreTranslate、SimplyTranslate 和 Lingva 节点间自动故障切换。",
-    "zh-Hant": "即時翻譯選取文字 — 在彈窗中預覽結果或直接就地貼上。完全免金鑰：自動偵測來源語言，在 Google、LibreTranslate、SimplyTranslate 和 Lingva 節點間自動容錯移轉。",
-    "ja": "選択したテキストを瞬時に翻訳 — ポップアップで結果をプレビューまたはその場で貼り付け。APIキー不要：言語自動検出に対応し、Google、LibreTranslate、SimplyTranslate、Lingva を順にフォールバック。",
-    "fr": "Traduisez instantanément le texte sélectionné — résultat prévisualisé dans la popup ou collé sur place. Sans clé API : cascade entre Google, LibreTranslate, SimplyTranslate et Lingva avec détection automatique de la langue source."
-  },
+  "description": "%description%",
   "options": [
     {
       "identifier": "targetLang",
-      "label": {
-        "en": "Primary Language (Click)",
-        "zh-Hans": "主要语言（单击）",
-        "zh-Hant": "主要語言（單擊）",
-        "ja": "メイン言語（クリック）",
-        "fr": "Langue principale (clic)"
-      },
+      "label": "%option.targetLang.label%",
       "type": "multiple",
       "default": "English",
       "values": [
@@ -80,13 +62,7 @@
     },
     {
       "identifier": "secondLang",
-      "label": {
-        "en": "Secondary Language (Right-click / ⇧-click)",
-        "zh-Hans": "次要语言（右键 / ⇧+单击）",
-        "zh-Hant": "次要語言（右鍵 / ⇧+單擊）",
-        "ja": "サブ言語（右クリック / ⇧+クリック）",
-        "fr": "Langue secondaire (clic droit / ⇧-clic)"
-      },
+      "label": "%option.secondLang.label%",
       "type": "multiple",
       "default": "None",
       "values": [
@@ -142,13 +118,7 @@
     },
     {
       "identifier": "alreadyTarget",
-      "label": {
-        "en": "If text is already in that language",
-        "zh-Hans": "若文本已是该语言",
-        "zh-Hant": "若文本已是該語言",
-        "ja": "テキストがすでにその言語の場合",
-        "fr": "Si le texte est déjà dans cette langue"
-      },
+      "label": "%option.alreadyTarget.label%",
       "type": "multiple",
       "default": "Keep as is",
       "values": [
@@ -158,13 +128,7 @@
     }
   ],
   "action": {
-    "title": {
-      "en": "Quick Translate",
-      "zh-Hans": "快捷翻译",
-      "zh-Hant": "快速翻譯",
-      "ja": "クイック翻訳",
-      "fr": "Traduction rapide"
-    },
+    "title": "%action.title%",
     "icon": "character.bubble",
     "type": "javascript",
     "script": "main.js",
@@ -172,5 +136,7 @@
     "loading": true,
     "loadingMessage": "Translating…",
     "output": "text"
-  }
+  },
+  "minOpenClipVersion": "1.13.0",
+  "releaseNotes": "Localize strings with shared locale files."
 }

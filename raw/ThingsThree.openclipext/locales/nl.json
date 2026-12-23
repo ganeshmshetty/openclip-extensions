@@ -1,0 +1,7 @@
+{
+  "description": "Voeg snel een taak toe aan Things 3 of klik met de rechtermuisknop om Snelle invoer te openen.",
+  "option.list.label": "Project of gebied (optioneel)",
+  "option.splitNotes.label": "Eerste regel als titel (rest als notities)",
+  "option.tags.label": "Labels (optioneel)",
+  "option.when.label": "Inplannen voor"
+}

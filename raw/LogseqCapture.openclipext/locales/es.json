@@ -1,0 +1,5 @@
+{
+  "action.title": "Captura de Logseq",
+  "description": "Enviar el texto seleccionado a la captura rápida de Logseq.",
+  "name": "Captura de Logseq"
+}

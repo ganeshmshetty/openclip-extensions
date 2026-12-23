@@ -1,0 +1,6 @@
+{
+  "action.title": "Google 翻訳",
+  "description": "選択したテキストを、指定した言語で Google 翻訳に送ります。",
+  "name": "Google 翻訳",
+  "option.targetLang.label": "翻訳先"
+}

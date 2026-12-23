@@ -1,0 +1,5 @@
+{
+  "action.title": "Zeilenanzahl",
+  "description": "Zählt die Zeilen im ausgewählten Text.",
+  "name": "Zeilenanzahl"
+}

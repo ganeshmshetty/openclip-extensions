@@ -1,0 +1,11 @@
+{
+  "action.loadingMessage": "Jira-issue wordt gemaakt…",
+  "action.title": "Jira-taak maken",
+  "description": "Maak een Jira-ticket van de geselecteerde tekst. De eerste regel wordt de samenvatting en de rest de beschrijving.",
+  "name": "Jira-taak",
+  "option.apiToken.label": "API-token",
+  "option.email.label": "E-mail",
+  "option.issueType.label": "Issuetype",
+  "option.projectKey.label": "Projectsleutel",
+  "option.siteUrl.label": "Site-URL"
+}

@@ -1,0 +1,6 @@
+{
+  "action.title": "Élaguer les lignes",
+  "description": "Supprime les espaces au début et/ou à la fin de chaque ligne.",
+  "name": "Élaguer les lignes",
+  "option.mode.label": "Élaguer"
+}

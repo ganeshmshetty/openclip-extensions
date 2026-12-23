@@ -1,0 +1,8 @@
+{
+  "action.loadingMessage": "コマンドを実行中…",
+  "action.title": "クイックShell",
+  "description": "バックグラウンドでシェルコマンドをサイレント実行し、結果をトースト通知で表示します。",
+  "name": "クイックShell",
+  "option.append.label": "コマンドの後に追加",
+  "option.prepend.label": "コマンドの前に追加"
+}

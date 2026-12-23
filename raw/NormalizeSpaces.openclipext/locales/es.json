@@ -1,0 +1,5 @@
+{
+  "action.title": "Normalizar espacios",
+  "description": "Reduce los espacios consecutivos a un solo espacio.",
+  "name": "Normalizar espacios"
+}

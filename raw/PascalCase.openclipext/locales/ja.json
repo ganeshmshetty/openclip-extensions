@@ -1,0 +1,5 @@
+{
+  "action.title": "パスカルケース",
+  "description": "選択したテキストをパスカルケース (PascalCase) に変換します。",
+  "name": "パスカルケース (PascalCase)"
+}

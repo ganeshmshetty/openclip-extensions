@@ -1,0 +1,8 @@
+{
+  "action.loadingMessage": "Opdracht wordt uitgevoerd…",
+  "action.title": "Snelle shell",
+  "description": "Voert shell-opdrachten stil op de achtergrond uit met adaptieve visuele feedback, statustoasts en opties voor ervoor/erna.",
+  "name": "Snelle shell",
+  "option.append.label": "Opdracht toevoegen (achteraan)",
+  "option.prepend.label": "Opdracht vooraf laten gaan"
+}

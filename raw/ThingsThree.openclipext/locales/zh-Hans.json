@@ -1,0 +1,7 @@
+{
+  "description": "快速添加待办事项至 Things 3，或右键打开快捷输入面板。",
+  "option.list.label": "项目或区域（可选）",
+  "option.splitNotes.label": "首行作为标题（其余作为备注）",
+  "option.tags.label": "标签（可选）",
+  "option.when.label": "计划时间"
+}

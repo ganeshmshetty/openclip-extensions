@@ -1,0 +1,10 @@
+{
+  "action.option.bulletListMarker.label": "Aufzählungspunkt-Markierung",
+  "action.option.emDelimiter.label": "Kursiv-Trennzeichen",
+  "action.option.headingStyle.label": "Überschriftenstil",
+  "action.option.linkStyle.label": "Linkstil",
+  "action.option.strongDelimiter.label": "Starkes Trennzeichen",
+  "action.title": "Als Markdown kopieren",
+  "description": "HTML der Auswahl in Markdown umwandeln und kopieren.",
+  "name": "Als Markdown kopieren"
+}

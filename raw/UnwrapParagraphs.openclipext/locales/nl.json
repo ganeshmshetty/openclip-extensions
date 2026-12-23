@@ -1,0 +1,5 @@
+{
+  "action.title": "Alinea's samenvoegen",
+  "description": "Voeg hard afgebroken regels samen tot één regel per alinea, met behoud van alinea-einden en lijstitems.",
+  "name": "Alinea's samenvoegen"
+}

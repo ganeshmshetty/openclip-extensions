@@ -1,0 +1,5 @@
+{
+  "action.title": "单引号",
+  "description": "用单引号包裹选中的文本。",
+  "name": "单引号"
+}

@@ -1,0 +1,6 @@
+{
+  "action.subaction.decode.title": "Decodificar Base64",
+  "action.subaction.encode.title": "Codificar en Base64",
+  "description": "Codifica o decodifica el texto seleccionado en Base64.",
+  "name": "Base64"
+}

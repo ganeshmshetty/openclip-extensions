@@ -1,0 +1,5 @@
+{
+  "action.title": "Cita de Markdown",
+  "description": "Formatea el texto seleccionado como cita en bloque de Markdown.",
+  "name": "Cita en bloque de Markdown"
+}

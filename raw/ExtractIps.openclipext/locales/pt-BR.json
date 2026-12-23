@@ -1,0 +1,5 @@
+{
+  "action.title": "Extrair IPs",
+  "description": "Extrair com regex todos os endereços IPv4 em uma lista limpa.",
+  "name": "Extrair IPs"
+}

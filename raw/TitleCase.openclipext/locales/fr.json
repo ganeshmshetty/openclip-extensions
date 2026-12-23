@@ -1,0 +1,5 @@
+{
+  "action.title": "Casse de titre",
+  "description": "Met en majuscule les mots selon les conventions des titres anglais.",
+  "name": "Casse de titre"
+}

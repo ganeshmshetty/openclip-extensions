@@ -1,33 +1,16 @@
 {
   "identifier": "com.openclip.lowercase",
-  "name": {
-    "en": "Lowercase",
-    "zh-Hans": "小写",
-    "zh-Hant": "小寫",
-    "ja": "小文字",
-    "fr": "Minuscules"
-  },
-  "version": "1.1.0",
-  "minOpenClipVersion": "1.0.0",
+  "name": "%name%",
+  "version": "1.1.1",
+  "minOpenClipVersion": "1.13.0",
   "author": "OpenClip Team",
-  "description": {
-    "en": "Convert selected text to lowercase.",
-    "zh-Hans": "将选中文本转换为小写。",
-    "zh-Hant": "將選取文字轉換為小寫。",
-    "ja": "選択したテキストを小文字に変換します。",
-    "fr": "Convertit le texte sélectionné en minuscules."
-  },
+  "description": "%description%",
   "action": {
-    "title": {
-      "en": "lowercase",
-      "zh-Hans": "小写",
-      "zh-Hant": "小寫",
-      "ja": "小文字",
-      "fr": "minuscules"
-    },
+    "title": "%action.title%",
     "icon": "icon.svg",
     "type": "javascript",
     "script": "main.js",
     "output": "text"
-  }
+  },
+  "releaseNotes": "Localize strings with shared locale files."
 }

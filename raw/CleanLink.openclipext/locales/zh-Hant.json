@@ -1,0 +1,5 @@
+{
+  "action.title": "清理連結",
+  "description": "從 URL 中移除追蹤參數、行銷標籤和推廣垃圾。",
+  "name": "清理連結"
+}

@@ -1,0 +1,7 @@
+{
+  "action.loadingMessage": "正在使用 Bitly 縮短…",
+  "action.title": "使用 Bitly 縮短連結",
+  "description": "使用 Bitly 縮短選取的網址，並以文字形式傳回短連結。",
+  "name": "Bitly 短網址",
+  "option.accessToken.label": "存取權杖"
+}

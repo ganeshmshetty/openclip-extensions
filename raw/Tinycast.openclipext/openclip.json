@@ -1,27 +1,15 @@
 {
   "identifier": "com.tinycast.openclip",
-  "name": {
-    "en": "Tinycast",
-    "zh-Hans": "Tinycast",
-    "zh-Hant": "Tinycast"
-  },
-  "version": "1.0.1",
-  "minOpenClipVersion": "1.0.0",
+  "name": "Tinycast",
+  "version": "1.0.2",
+  "minOpenClipVersion": "1.13.0",
   "author": "OpenClip Community",
-  "releaseNotes": "Open Tinycast search via deeplink instead of clipboard paste.",
-  "description": {
-    "en": "Send selected text to Tinycast search palette.",
-    "zh-Hans": "将选中文字发送至 Tinycast 搜索栏。",
-    "zh-Hant": "將選取文字传至 Tinycast 搜尋列。"
-  },
+  "releaseNotes": "Localize strings with shared locale files.",
+  "description": "%description%",
   "actions": [
     {
       "id": "sendToTinycast",
-      "title": {
-        "en": "Tinycast",
-        "zh-Hans": "Tinycast",
-        "zh-Hant": "Tinycast"
-      },
+      "title": "Tinycast",
       "icon": "icon.svg",
       "type": "applescript",
       "script": "send_to_tinycast.applescript",

@@ -1,0 +1,7 @@
+{
+  "action.subaction.curl.title": "轉為彎引號",
+  "action.subaction.straighten.title": "轉為直引號",
+  "action.title": "智慧引號",
+  "description": "將直引號轉換為彎引號，或將彎引號還原為直引號。",
+  "name": "智慧引號"
+}

@@ -1,0 +1,7 @@
+{
+  "action.subaction.curl.title": "Aspas curvas",
+  "action.subaction.straighten.title": "Aspas retas",
+  "action.title": "Aspas tipográficas",
+  "description": "Converte aspas retas em aspas curvas, ou vice-versa.",
+  "name": "Aspas tipográficas"
+}

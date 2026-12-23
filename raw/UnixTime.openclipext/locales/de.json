@@ -1,0 +1,5 @@
+{
+  "action.title": "Unix-Zeit",
+  "description": "Unix-Zeitstempel in Sekunden oder Millisekunden in ein lesbares UTC-Datum umwandeln.",
+  "name": "Unix-Zeitkonverter"
+}

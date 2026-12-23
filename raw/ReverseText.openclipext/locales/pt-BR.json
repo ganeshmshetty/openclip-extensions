@@ -1,0 +1,5 @@
+{
+  "action.title": "Inverter texto",
+  "description": "Inverte a string inteira caractere por caractere.",
+  "name": "Inverter texto"
+}

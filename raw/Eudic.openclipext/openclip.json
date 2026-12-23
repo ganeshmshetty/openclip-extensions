@@ -1,22 +1,10 @@
 {
   "identifier": "com.openclip.eudic",
-  "name": {
-    "en": "Eudic",
-    "zh-Hans": "欧路词典",
-    "zh-Hant": "歐路詞典",
-    "ja": "Eudic",
-    "fr": "Eudic"
-  },
-  "version": "1.0.1",
-  "minOpenClipVersion": "1.1.0",
+  "name": "%name%",
+  "version": "1.0.2",
+  "minOpenClipVersion": "1.13.0",
   "author": "Kearney3",
-  "description": {
-    "en": "Look up the selected text in Eudic, the Chinese-English dictionary.",
-    "zh-Hans": "在欧路词典中查询选中的文字。",
-    "zh-Hant": "在歐路詞典中查詢選取的文字。",
-    "ja": "選択したテキストを Eudic（欧路辞書）で調べます。",
-    "fr": "Recherche le texte sélectionné dans Eudic, le dictionnaire chinois-anglais."
-  },
+  "description": "%description%",
   "keywords": [
     "eudic",
     "dictionary",
@@ -28,13 +16,7 @@
     "歐路詞典"
   ],
   "action": {
-    "title": {
-      "en": "Search In Eudic",
-      "zh-Hans": "在欧路词典中查询",
-      "zh-Hant": "在歐路詞典中查詢",
-      "ja": "Eudic で検索",
-      "fr": "Rechercher dans Eudic"
-    },
+    "title": "%action.title%",
     "icon": "icon.svg",
     "type": "javascript",
     "output": "none",
@@ -49,5 +31,6 @@
     "requirements": {
       "regex": "^[ \\t]*(?=[^\\r\\n]*\\p{L})[^\\r\\n]{1,80}$"
     }
-  }
+  },
+  "releaseNotes": "Localize strings with shared locale files."
 }

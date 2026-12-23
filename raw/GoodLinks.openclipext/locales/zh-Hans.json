@@ -1,0 +1,5 @@
+{
+  "action.toast.message": "已保存到 GoodLinks",
+  "description": "将选中的链接保存到 GoodLinks。",
+  "name": "保存到 GoodLinks"
+}

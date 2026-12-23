@@ -1,0 +1,5 @@
+{
+  "action.title": "Markdown rendern",
+  "description": "Ausgewählten Markdown-Quelltext interpretieren und als formatierten Rich-Text einfügen.",
+  "name": "Markdown rendern"
+}

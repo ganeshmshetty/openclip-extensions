@@ -1,0 +1,5 @@
+{
+  "action.title": "Stack Overflow",
+  "description": "선택한 코드나 오류 메시지를 Stack Overflow에서 검색합니다.",
+  "name": "Stack Overflow 검색"
+}

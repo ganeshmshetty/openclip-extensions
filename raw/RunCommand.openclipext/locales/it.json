@@ -1,0 +1,9 @@
+{
+  "action.title": "Esegui in Terminale",
+  "description": "Esegui il testo selezionato come comando nella finestra del terminale attiva con testo opzionale da anteporre o aggiungere. Supporta Terminal, iTerm2, Warp, Ghostty, kitty e cmux.",
+  "name": "Esegui in Terminale",
+  "option.append.label": "Aggiungi comando in coda",
+  "option.newtab.label": "Usa nuova scheda",
+  "option.prepend.label": "Anteponi comando",
+  "option.term.label": "Emulatore di terminale"
+}

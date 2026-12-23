@@ -1,0 +1,6 @@
+{
+  "action.title": "Añadir a Tot",
+  "description": "Añade el texto seleccionado a un punto de Tot.",
+  "name": "Añadir a Tot",
+  "option.page.label": "Punto Tot"
+}

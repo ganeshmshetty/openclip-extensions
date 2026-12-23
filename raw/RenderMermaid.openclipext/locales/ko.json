@@ -1,0 +1,12 @@
+{
+  "action.loadingMessage": "Mermaid 렌더링 중…",
+  "action.title": "Mermaid 렌더링",
+  "description": "선택한 Mermaid 코드를 Mermaid 13으로 오프라인에서 SVG 또는 PNG 다이어그램으로 변환합니다.",
+  "name": "Mermaid 렌더링",
+  "option.fontSize.label": "글꼴 크기",
+  "option.format.label": "형식",
+  "option.padding.label": "여백(픽셀)",
+  "option.scale.label": "PNG 배율",
+  "option.theme.label": "테마",
+  "option.transparent.label": "투명 배경"
+}

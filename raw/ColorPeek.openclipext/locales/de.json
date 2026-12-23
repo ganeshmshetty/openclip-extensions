@@ -1,0 +1,5 @@
+{
+  "action.title": "Farbvorschau",
+  "description": "Zeigt eine Hex-Farbe in der Auswahl als Farbmuster in der Vorschau an. Die Aktion erscheint nur bei Auswahlen mit Hex-Code.",
+  "name": "Farbvorschau"
+}

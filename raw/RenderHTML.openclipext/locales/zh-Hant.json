@@ -1,0 +1,5 @@
+{
+  "action.title": "渲染 HTML",
+  "description": "解析所選 HTML 標記並將其作為格式化文字渲染貼上。",
+  "name": "渲染 HTML"
+}

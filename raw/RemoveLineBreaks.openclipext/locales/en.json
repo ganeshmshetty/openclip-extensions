@@ -1,0 +1,6 @@
+{
+  "action.title": "Remove Line Breaks",
+  "description": "Replace line breaks with spaces.",
+  "name": "Remove Line Breaks",
+  "option.separator.label": "Separator"
+}

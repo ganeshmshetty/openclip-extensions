@@ -1,0 +1,5 @@
+{
+  "action.title": "Extraire les URL",
+  "description": "Extrait tous les liens HTTP/HTTPS sous forme de liste propre.",
+  "name": "Extraire les URL"
+}

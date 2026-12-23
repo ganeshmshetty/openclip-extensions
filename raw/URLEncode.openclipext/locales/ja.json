@@ -1,0 +1,7 @@
+{
+  "action.subaction.decode.title": "URL デコード",
+  "action.subaction.encode.title": "URL エンコード",
+  "action.title": "URL 変換",
+  "description": "選択したテキストをパーセントエンコードまたはデコードします。",
+  "name": "URL 変換"
+}

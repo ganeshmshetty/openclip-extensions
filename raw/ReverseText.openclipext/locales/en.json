@@ -1,0 +1,5 @@
+{
+  "action.title": "Reverse Text",
+  "description": "Reverse the entire string character-by-character.",
+  "name": "Reverse Text"
+}

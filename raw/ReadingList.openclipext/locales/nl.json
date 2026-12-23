@@ -1,0 +1,6 @@
+{
+  "action.title": "Leeslijst",
+  "action.toast.message": "Toegevoegd aan leeslijst",
+  "description": "De geselecteerde URL opslaan in de leeslijst van Safari.",
+  "name": "Toevoegen aan Safari-leeslijst"
+}

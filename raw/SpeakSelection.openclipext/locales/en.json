@@ -1,0 +1,5 @@
+{
+  "action.title": "Speak Selection",
+  "description": "Text-to-speech using system voice.",
+  "name": "Speak Selection"
+}

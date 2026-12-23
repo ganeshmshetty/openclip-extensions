@@ -1,0 +1,7 @@
+{
+  "action.loadingMessage": "Zapier로 보내는 중…",
+  "action.option.secretHeader.label": "보안 토큰(선택 사항)",
+  "action.option.webhookUrl.label": "Webhook URL (Catch Raw Hook)",
+  "action.title": "Zapier로 보내기",
+  "description": "선택한 텍스트를 자동화된 Zapier 워크플로 및 웹훅으로 바로 보냅니다."
+}

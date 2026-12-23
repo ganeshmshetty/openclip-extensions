@@ -1,0 +1,6 @@
+{
+  "action.title": "删除换行符",
+  "description": "将换行符替换为空格。",
+  "name": "删除换行符",
+  "option.separator.label": "分隔符"
+}

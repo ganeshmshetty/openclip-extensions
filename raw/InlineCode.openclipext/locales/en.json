@@ -1,0 +1,5 @@
+{
+  "action.title": "Inline Code",
+  "description": "Format selected text as inline Markdown code.",
+  "name": "Inline Code"
+}

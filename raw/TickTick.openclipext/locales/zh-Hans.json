@@ -1,0 +1,10 @@
+{
+  "action.title": "添加到滴答清单",
+  "description": "将选中的文本作为任务添加到滴答清单。",
+  "name": "滴答清单",
+  "option.list.label": "清单（可选）",
+  "option.priority.label": "优先级",
+  "option.splitNotes.label": "首行作为标题（其余作为备注）",
+  "option.tags.label": "标签（用逗号分隔）",
+  "option.when.label": "日期（全天）"
+}

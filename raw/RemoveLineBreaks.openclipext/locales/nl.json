@@ -1,0 +1,6 @@
+{
+  "action.title": "Regeleinden verwijderen",
+  "description": "Vervangt regeleinden door spaties.",
+  "name": "Regeleinden verwijderen",
+  "option.separator.label": "Scheidingsteken"
+}

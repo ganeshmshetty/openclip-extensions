@@ -1,0 +1,7 @@
+{
+  "description": "Schnell eine Aufgabe zu Things 3 hinzufügen oder mit Rechtsklick die Schnelleingabe öffnen.",
+  "option.list.label": "Projekt oder Bereich (optional)",
+  "option.splitNotes.label": "Erste Zeile als Titel (Rest als Notizen)",
+  "option.tags.label": "Tags (optional)",
+  "option.when.label": "Planen für"
+}

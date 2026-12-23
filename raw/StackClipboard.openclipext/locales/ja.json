@@ -1,0 +1,8 @@
+{
+  "action.secondaryToast.message": "先頭にスタックしました",
+  "action.title": "スタック",
+  "action.toast.message": "スタックしました",
+  "description": "選択したテキストをクリップボードにスタックします。右クリックまたは Shift+クリックで先頭にスタックします。",
+  "name": "クリップボードにスタック",
+  "option.separator.label": "区切り文字"
+}

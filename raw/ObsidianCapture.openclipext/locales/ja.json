@@ -1,0 +1,5 @@
+{
+  "action.title": "Obsidian キャプチャ",
+  "description": "選択したテキストを Obsidian Vault のノートにキャプチャします。",
+  "name": "Obsidian キャプチャ"
+}

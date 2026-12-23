@@ -1,0 +1,5 @@
+{
+  "action.title": "三级标题",
+  "description": "将选中文本格式化为 Markdown 三级标题。",
+  "name": "三级标题"
+}

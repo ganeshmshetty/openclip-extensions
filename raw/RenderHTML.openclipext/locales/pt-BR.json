@@ -1,0 +1,5 @@
+{
+  "action.title": "Renderizar HTML",
+  "description": "Interpreta a marcação HTML selecionada e a cola como texto rico renderizado.",
+  "name": "Renderizar HTML"
+}

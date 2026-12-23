@@ -1,0 +1,5 @@
+{
+  "action.title": "Liste à puces",
+  "description": "Convertit les lignes sélectionnées en liste à puces Markdown.",
+  "name": "Liste à puces"
+}

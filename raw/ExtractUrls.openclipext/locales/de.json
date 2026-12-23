@@ -1,0 +1,5 @@
+{
+  "action.title": "URLs extrahieren",
+  "description": "Extrahiert alle HTTP/HTTPS-Links per Regex in eine übersichtliche Liste.",
+  "name": "URLs extrahieren"
+}

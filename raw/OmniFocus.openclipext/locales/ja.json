@@ -1,0 +1,7 @@
+{
+  "action.subaction.inbox.loadingMessage": "受信トレイに追加中…",
+  "action.subaction.inbox.title": "受信トレイに追加",
+  "action.subaction.quickentry.loadingMessage": "クイック入力を開いています…",
+  "action.subaction.quickentry.title": "クイック入力",
+  "description": "選択したテキストを OmniFocus 4 に受信トレイのタスクとして送信するか、クイック入力で作成します。"
+}

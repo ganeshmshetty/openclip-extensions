@@ -1,34 +1,17 @@
 {
   "identifier": "com.openclip.wordcount",
-  "name": {
-    "en": "Word Count",
-    "zh-Hans": "字数统计",
-    "zh-Hant": "字數統計",
-    "ja": "単語数カウント",
-    "fr": "Nombre de mots"
-  },
-  "version": "1.2.0",
-  "minOpenClipVersion": "1.0.0",
+  "name": "%name%",
+  "version": "1.2.1",
+  "minOpenClipVersion": "1.13.0",
   "author": "OpenClip Team",
-  "description": {
-    "en": "Count the words in the selected text.",
-    "zh-Hans": "统计选中文本中的单词数。",
-    "zh-Hant": "統計選取文字中的單字數。",
-    "ja": "選択したテキストの単語数をカウントします。",
-    "fr": "Compte les mots dans le texte sélectionné."
-  },
+  "description": "%description%",
   "action": {
-    "title": {
-      "en": "Word Count",
-      "zh-Hans": "字数统计",
-      "zh-Hant": "字數統計",
-      "ja": "単語数カウント",
-      "fr": "Compter les mots"
-    },
+    "title": "%action.title%",
     "icon": "text.alignleft",
     "type": "javascript",
     "script": "main.js",
     "inline": true,
     "output": "text"
-  }
+  },
+  "releaseNotes": "Localize strings with shared locale files."
 }

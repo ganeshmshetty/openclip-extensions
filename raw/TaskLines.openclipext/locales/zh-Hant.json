@@ -1,0 +1,5 @@
+{
+  "action.title": "待辦清單",
+  "description": "為每一行加入 Markdown 任務待辦核取方塊前綴 `- [ ] `。",
+  "name": "Markdown 待辦清單"
+}

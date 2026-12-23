@@ -1,0 +1,5 @@
+{
+  "action.title": "翻转文本",
+  "description": "逐字符颠倒整个文本字符串。",
+  "name": "翻转文本"
+}

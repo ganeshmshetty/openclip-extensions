@@ -1,0 +1,11 @@
+{
+  "action.subaction.bump-major.title": "メジャーを上げる",
+  "action.subaction.bump-minor.title": "マイナーを上げる",
+  "action.subaction.bump-patch.title": "パッチを上げる",
+  "action.subaction.bump-prerelease.option.preid.label": "プレリリース識別子（例：alpha、beta、rc）",
+  "action.subaction.bump-prerelease.option.prestart.label": "プレリリースの開始番号",
+  "action.subaction.bump-prerelease.title": "プレリリースを上げる",
+  "action.title": "セマンティックバージョン",
+  "description": "選択したセマンティックバージョンのメジャー・マイナー・パッチ・プレリリースを上げます。",
+  "name": "セマンティックバージョン"
+}

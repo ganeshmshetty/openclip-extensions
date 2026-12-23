@@ -1,0 +1,6 @@
+{
+  "action.title": "Convertir la devise",
+  "description": "Convertissez les principales devises mondiales directement en ligne.",
+  "name": "Convertisseur de devises",
+  "option.targetCurrency.label": "Devise cible"
+}

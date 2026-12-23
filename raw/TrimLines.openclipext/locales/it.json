@@ -1,0 +1,6 @@
+{
+  "action.title": "Rifila righe",
+  "description": "Rimuove gli spazi iniziali e/o finali da ogni riga.",
+  "name": "Rifila righe",
+  "option.mode.label": "Rifila"
+}

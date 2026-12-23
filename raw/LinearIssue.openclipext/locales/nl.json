@@ -1,0 +1,8 @@
+{
+  "action.loadingMessage": "Linear-taak wordt gemaakt…",
+  "action.title": "Linear-issue maken",
+  "description": "Maakt een Linear-issue van de geselecteerde tekst. De eerste regel wordt de titel en de rest de beschrijving.",
+  "name": "Linear-issue",
+  "option.apiKey.label": "API-sleutel",
+  "option.teamKey.label": "Teamsleutel"
+}

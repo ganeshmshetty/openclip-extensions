@@ -1,0 +1,5 @@
+{
+  "action.title": "定数ケース",
+  "description": "選択したテキストを CONSTANT_CASE（全大文字のスネークケース）に変換します。",
+  "name": "定数ケース"
+}

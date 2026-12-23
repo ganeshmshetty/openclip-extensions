@@ -1,0 +1,6 @@
+{
+  "action.title": "Insert Timestamp",
+  "description": "Paste the current date and time at the cursor.",
+  "name": "Insert Timestamp",
+  "option.format.label": "Format"
+}

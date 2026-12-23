@@ -1,0 +1,4 @@
+{
+  "action.title": "Decodifica JWT",
+  "description": "Decodifica JSON Web Token offline. Mostra la scadenza a colpo d'occhio."
+}

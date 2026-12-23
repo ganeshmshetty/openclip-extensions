@@ -1,0 +1,6 @@
+{
+  "action.title": "閱讀清單",
+  "action.toast.message": "已加入閱讀清單",
+  "description": "將選取的連結儲存到 Safari 閱讀清單。",
+  "name": "加入 Safari 閱讀清單"
+}

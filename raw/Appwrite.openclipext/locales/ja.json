@@ -1,0 +1,9 @@
+{
+  "action.subaction.execute-function.option.apiKey.label": "API キー（任意）",
+  "action.subaction.execute-function.option.endpoint.label": "エンドポイント",
+  "action.subaction.execute-function.option.functionId.label": "関数 ID",
+  "action.subaction.execute-function.option.method.label": "HTTP メソッド",
+  "action.subaction.execute-function.option.path.label": "パス",
+  "action.subaction.execute-function.option.projectId.label": "プロジェクト ID",
+  "description": "選択テキストを Appwrite プロジェクトで活用：関数を実行し、その応答を利用します。"
+}

@@ -1,0 +1,5 @@
+{
+  "action.title": "擷取 IP 位址",
+  "description": "使用正規表示式擷取所有 IPv4 位址並整理成清單。",
+  "name": "擷取 IP 位址"
+}

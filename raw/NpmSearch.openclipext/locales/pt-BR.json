@@ -1,0 +1,5 @@
+{
+  "action.title": "Pesquisa no npm",
+  "description": "Pesquisa pacotes JavaScript no registro npm.",
+  "name": "Pesquisa no npm"
+}

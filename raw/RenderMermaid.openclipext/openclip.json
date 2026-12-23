@@ -1,22 +1,10 @@
 {
   "identifier": "com.openclip.render-mermaid",
-  "name": {
-    "en": "Render Mermaid",
-    "zh-Hans": "渲染 Mermaid",
-    "zh-Hant": "渲染 Mermaid",
-    "fr": "Rendre Mermaid",
-    "ja": "Mermaid を描画"
-  },
-  "version": "1.2.0",
-  "releaseNotes": "Switched to official Mermaid 13.0.0 with support for all 34 built-in diagram types.",
-  "minOpenClipVersion": "1.7.0",
-  "description": {
-    "en": "Turn selected Mermaid code into SVG or PNG diagrams, offline with Mermaid 13.",
-    "zh-Hans": "使用 Mermaid 13 将选中的 Mermaid 代码离线转换为 SVG 或 PNG 图表。",
-    "zh-Hant": "使用 Mermaid 13 將選取的 Mermaid 程式碼離線轉換為 SVG 或 PNG 圖表。",
-    "fr": "Transformez le code Mermaid sélectionné en diagrammes SVG ou PNG hors ligne avec Mermaid 13.",
-    "ja": "選択した Mermaid コードを Mermaid 13 でオフラインで SVG または PNG 図に変換します。"
-  },
+  "name": "%name%",
+  "version": "1.2.1",
+  "releaseNotes": "Localize strings with shared locale files.",
+  "minOpenClipVersion": "1.13.0",
+  "description": "%description%",
   "keywords": [
     "mermaid",
     "diagram",
@@ -26,37 +14,19 @@
     "png"
   ],
   "action": {
-    "title": {
-      "en": "Render Mermaid",
-      "zh-Hans": "渲染 Mermaid",
-      "zh-Hant": "渲染 Mermaid",
-      "fr": "Rendre Mermaid",
-      "ja": "Mermaid を描画"
-    },
+    "title": "%action.title%",
     "icon": "icon.svg",
     "type": "shell",
     "script": "run.sh",
     "output": "file",
     "result": "preview",
     "loading": true,
-    "loadingMessage": {
-      "en": "Rendering Mermaid…",
-      "zh-Hans": "正在渲染 Mermaid…",
-      "zh-Hant": "正在渲染 Mermaid…",
-      "fr": "Rendu Mermaid…",
-      "ja": "Mermaid を描画中…"
-    }
+    "loadingMessage": "%action.loadingMessage%"
   },
   "options": [
     {
       "identifier": "format",
-      "label": {
-        "en": "Format",
-        "zh-Hans": "格式",
-        "zh-Hant": "格式",
-        "fr": "Format",
-        "ja": "形式"
-      },
+      "label": "%option.format.label%",
       "type": "multiple",
       "default": "svg",
       "values": [
@@ -66,13 +36,7 @@
     },
     {
       "identifier": "theme",
-      "label": {
-        "en": "Theme",
-        "zh-Hans": "主题",
-        "zh-Hant": "主題",
-        "fr": "Thème",
-        "ja": "テーマ"
-      },
+      "label": "%option.theme.label%",
       "type": "multiple",
       "default": "light",
       "values": [
@@ -82,25 +46,13 @@
     },
     {
       "identifier": "transparent",
-      "label": {
-        "en": "Transparent background",
-        "zh-Hans": "透明背景",
-        "zh-Hant": "透明背景",
-        "fr": "Arrière-plan transparent",
-        "ja": "背景を透明にする"
-      },
+      "label": "%option.transparent.label%",
       "type": "boolean",
       "default": "false"
     },
     {
       "identifier": "fontSize",
-      "label": {
-        "en": "Font size",
-        "zh-Hans": "字体大小",
-        "zh-Hant": "字型大小",
-        "fr": "Taille du texte",
-        "ja": "文字サイズ"
-      },
+      "label": "%option.fontSize.label%",
       "type": "multiple",
       "default": "16",
       "values": [
@@ -112,13 +64,7 @@
     },
     {
       "identifier": "padding",
-      "label": {
-        "en": "Padding (pixels)",
-        "zh-Hans": "边距（像素）",
-        "zh-Hant": "邊距（像素）",
-        "fr": "Marge (pixels)",
-        "ja": "余白（ピクセル）"
-      },
+      "label": "%option.padding.label%",
       "type": "multiple",
       "default": "8",
       "values": [
@@ -130,13 +76,7 @@
     },
     {
       "identifier": "scale",
-      "label": {
-        "en": "PNG scale multiplier",
-        "zh-Hans": "PNG 缩放倍数",
-        "zh-Hant": "PNG 縮放倍數",
-        "fr": "Multiplicateur de résolution PNG",
-        "ja": "PNG 解像度の倍率"
-      },
+      "label": "%option.scale.label%",
       "type": "multiple",
       "default": "2",
       "values": [

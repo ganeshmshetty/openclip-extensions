@@ -1,22 +1,10 @@
 {
   "identifier": "com.openclip.jwt",
-  "name": {
-    "en": "JWT",
-    "zh-Hans": "JWT",
-    "zh-Hant": "JWT",
-    "ja": "JWT",
-    "fr": "JWT"
-  },
-  "version": "2.0.0",
-  "minOpenClipVersion": "1.7.0",
+  "name": "JWT",
+  "version": "2.0.1",
+  "minOpenClipVersion": "1.13.0",
   "author": "OpenClip Team",
-  "description": {
-    "en": "Decode JSON Web Tokens offline. Shows expiry at a glance.",
-    "zh-Hans": "离线解码 JSON Web Token，一眼看清有效期。",
-    "zh-Hant": "離線解碼 JSON Web Token，一眼看清有效期。",
-    "fr": "Décodez des JSON Web Tokens hors ligne. L’expiration en un coup d’œil.",
-    "ja": "JSON Web Token をオフラインでデコード。有効期限が一目でわかります。"
-  },
+  "description": "%description%",
   "keywords": [
     "jwt",
     "token",
@@ -30,13 +18,7 @@
   ],
   "action": {
     "id": "decode",
-    "title": {
-      "en": "Decode JWT",
-      "zh-Hans": "解码 JWT",
-      "zh-Hant": "解碼 JWT",
-      "ja": "JWT をデコード",
-      "fr": "Décoder le JWT"
-    },
+    "title": "%action.title%",
     "icon": "icon.svg",
     "type": "javascript",
     "script": "decode.js",
@@ -58,5 +40,6 @@
     ],
     "output": "text",
     "result": "preview"
-  }
+  },
+  "releaseNotes": "Localize strings with shared locale files."
 }

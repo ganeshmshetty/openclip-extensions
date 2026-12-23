@@ -1,0 +1,7 @@
+{
+  "action.loadingMessage": "正在发送到 Zapier…",
+  "action.option.secretHeader.label": "密钥令牌（可选）",
+  "action.option.webhookUrl.label": "Webhook URL（Catch Raw Hook）",
+  "action.title": "发送到 Zapier",
+  "description": "将选中的文本直接发送到 Zapier 自动化工作流和 Webhook。"
+}

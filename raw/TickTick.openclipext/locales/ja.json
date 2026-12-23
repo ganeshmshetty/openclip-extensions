@@ -1,0 +1,10 @@
+{
+  "action.title": "TickTick に追加",
+  "description": "選択したテキストを TickTick のタスクとして追加します。",
+  "name": "TickTick",
+  "option.list.label": "リスト（任意）",
+  "option.priority.label": "優先度",
+  "option.splitNotes.label": "1行目をタイトルにする（残りをメモにする）",
+  "option.tags.label": "タグ（カンマ区切り）",
+  "option.when.label": "日付（終日）"
+}

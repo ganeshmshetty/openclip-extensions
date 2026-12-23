@@ -1,33 +1,16 @@
 {
   "identifier": "com.openclip.reversetext",
-  "name": {
-    "en": "Reverse Text",
-    "zh-Hans": "翻转文本",
-    "zh-Hant": "翻轉文字",
-    "ja": "テキスト反転",
-    "fr": "Inverser le texte"
-  },
-  "version": "1.1.0",
-  "minOpenClipVersion": "1.0.0",
+  "name": "%name%",
+  "version": "1.1.1",
+  "minOpenClipVersion": "1.13.0",
   "author": "OpenClip Team",
-  "description": {
-    "en": "Reverse the entire string character-by-character.",
-    "zh-Hans": "逐字符颠倒整个文本字符串。",
-    "zh-Hant": "逐字元顛倒整個文字字串。",
-    "ja": "文字列全体を1文字ずつ反転します。",
-    "fr": "Inverse la chaîne complète caractère par caractère."
-  },
+  "description": "%description%",
   "action": {
-    "title": {
-      "en": "Reverse Text",
-      "zh-Hans": "翻转文本",
-      "zh-Hant": "翻轉文字",
-      "ja": "テキスト反転",
-      "fr": "Inverser le texte"
-    },
+    "title": "%action.title%",
     "icon": "icon.svg",
     "type": "javascript",
     "script": "main.js",
     "output": "text"
-  }
+  },
+  "releaseNotes": "Localize strings with shared locale files."
 }

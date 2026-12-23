@@ -1,0 +1,5 @@
+{
+  "action.title": "인라인 코드",
+  "description": "선택한 텍스트를 인라인 Markdown 코드로 서식을 지정합니다.",
+  "name": "인라인 코드"
+}

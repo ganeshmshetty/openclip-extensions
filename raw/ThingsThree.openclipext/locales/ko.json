@@ -1,0 +1,7 @@
+{
+  "description": "Things 3에 할 일을 빠르게 추가하거나 오른쪽 클릭으로 빠른 입력을 엽니다.",
+  "option.list.label": "프로젝트 또는 영역(선택 사항)",
+  "option.splitNotes.label": "첫 줄을 제목으로(나머지는 메모)",
+  "option.tags.label": "태그(선택 사항)",
+  "option.when.label": "예약 시간"
+}

@@ -1,0 +1,5 @@
+{
+  "action.title": "URL 추출",
+  "description": "정규식으로 모든 HTTP/HTTPS 링크를 추출해 깔끔한 목록으로 만듭니다.",
+  "name": "URL 추출"
+}

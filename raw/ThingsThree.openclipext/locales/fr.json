@@ -1,0 +1,7 @@
+{
+  "description": "Ajoutez rapidement une tâche à Things 3, ou faites un clic droit pour ouvrir la saisie rapide.",
+  "option.list.label": "Projet ou Domaine (facultatif)",
+  "option.splitNotes.label": "Première ligne comme titre (le reste en notes)",
+  "option.tags.label": "Étiquettes (facultatif)",
+  "option.when.label": "Planifier pour"
+}

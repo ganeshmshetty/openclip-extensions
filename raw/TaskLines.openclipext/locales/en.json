@@ -1,0 +1,5 @@
+{
+  "action.title": "Task Lines",
+  "description": "Prefix each line with a Markdown task checkbox.",
+  "name": "Task Lines"
+}

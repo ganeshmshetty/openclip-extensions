@@ -1,0 +1,5 @@
+{
+  "action.title": "Unir párrafos",
+  "description": "Une las líneas cortadas en una línea por párrafo, conservando los saltos de párrafo y los elementos de lista.",
+  "name": "Unir párrafos"
+}

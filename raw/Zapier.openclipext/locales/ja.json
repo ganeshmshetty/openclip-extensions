@@ -1,0 +1,7 @@
+{
+  "action.loadingMessage": "Zapier に送信中…",
+  "action.option.secretHeader.label": "シークレットトークン（任意）",
+  "action.option.webhookUrl.label": "Webhook URL (Catch Raw Hook)",
+  "action.title": "Zapier に送信",
+  "description": "選択テキストを Zapier の自動化ワークフローや Webhook に直接送信します。"
+}

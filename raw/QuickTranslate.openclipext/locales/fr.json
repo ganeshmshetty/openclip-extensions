@@ -1,0 +1,8 @@
+{
+  "action.title": "Traduction rapide",
+  "description": "Traduisez instantanément le texte sélectionné — résultat prévisualisé dans la popup ou collé sur place. Sans clé API : cascade entre Google, LibreTranslate, SimplyTranslate et Lingva avec détection automatique de la langue source.",
+  "name": "Traduction rapide",
+  "option.alreadyTarget.label": "Si le texte est déjà dans cette langue",
+  "option.secondLang.label": "Langue secondaire (clic droit / ⇧-clic)",
+  "option.targetLang.label": "Langue principale (clic)"
+}

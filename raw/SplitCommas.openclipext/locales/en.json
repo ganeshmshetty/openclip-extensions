@@ -1,0 +1,5 @@
+{
+  "action.title": "Split by Commas",
+  "description": "Split a comma-separated list into separate lines.",
+  "name": "Split by Commas"
+}

@@ -1,0 +1,5 @@
+{
+  "action.title": "Resaltar",
+  "description": "Resaltar el texto seleccionado con el propio atajo de la app en primer plano.",
+  "name": "Resaltar"
+}

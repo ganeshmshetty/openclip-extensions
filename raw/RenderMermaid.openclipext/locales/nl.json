@@ -1,0 +1,12 @@
+{
+  "action.loadingMessage": "Mermaid wordt weergegeven…",
+  "action.title": "Mermaid weergeven",
+  "description": "De geselecteerde Mermaid-code offline omzetten in SVG- of PNG-diagrammen met Mermaid 13.",
+  "name": "Mermaid weergeven",
+  "option.fontSize.label": "Lettergrootte",
+  "option.format.label": "Indeling",
+  "option.padding.label": "Opvulling (pixels)",
+  "option.scale.label": "PNG-schaalfactor",
+  "option.theme.label": "Thema",
+  "option.transparent.label": "Transparante achtergrond"
+}

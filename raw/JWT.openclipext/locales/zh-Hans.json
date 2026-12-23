@@ -1,0 +1,4 @@
+{
+  "action.title": "解码 JWT",
+  "description": "离线解码 JSON Web Token，一眼看清有效期。"
+}

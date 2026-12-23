@@ -1,0 +1,7 @@
+{
+  "action.subaction.inbox.loadingMessage": "正在新增至收件匣…",
+  "action.subaction.inbox.title": "新增至收件匣",
+  "action.subaction.quickentry.loadingMessage": "正在開啟快速輸入…",
+  "action.subaction.quickentry.title": "快速輸入",
+  "description": "將選取文字作為收件匣任務傳送至 OmniFocus 4，或透過快速輸入建立。"
+}

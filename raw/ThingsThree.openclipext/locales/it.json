@@ -1,0 +1,7 @@
+{
+  "description": "Aggiungi rapidamente una cosa da fare a Things 3 o fai clic destro per aprire Inserimento rapido.",
+  "option.list.label": "Progetto o area (facoltativo)",
+  "option.splitNotes.label": "Prima riga come titolo (il resto come note)",
+  "option.tags.label": "Tag (facoltativo)",
+  "option.when.label": "Pianifica per"
+}

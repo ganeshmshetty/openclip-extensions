@@ -1,0 +1,5 @@
+{
+  "action.title": "時間戳轉換",
+  "description": "將秒或毫秒級的 Unix 時間戳轉換為可读 UTC 日期时间。",
+  "name": "Unix 時間戳轉換"
+}

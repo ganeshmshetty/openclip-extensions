@@ -1,0 +1,11 @@
+{
+  "action.option.affirmativeLabel.label": "肯定標籤（是）",
+  "action.option.apiKey.label": "API 金鑰",
+  "action.option.endpoint.label": "端點 URL",
+  "action.option.model.label": "模型",
+  "action.option.negativeLabel.label": "否定標籤（否）",
+  "action.option.question.label": "評估問題",
+  "action.title": "快速決策",
+  "description": "對選取文字快速做出二元決策。",
+  "name": "快速決策"
+}

@@ -1,0 +1,5 @@
+{
+  "action.toast.message": "Ajouté à Scratchpad",
+  "description": "Ajouter le texte sélectionné à la fin de Scratchpad.",
+  "name": "Enregistrer dans Scratchpad"
+}

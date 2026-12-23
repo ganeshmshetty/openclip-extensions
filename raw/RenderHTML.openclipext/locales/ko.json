@@ -1,0 +1,5 @@
+{
+  "action.title": "HTML 렌더링",
+  "description": "선택한 HTML 마크업을 해석해 서식 있는 텍스트로 렌더링하여 붙여넣습니다.",
+  "name": "HTML 렌더링"
+}

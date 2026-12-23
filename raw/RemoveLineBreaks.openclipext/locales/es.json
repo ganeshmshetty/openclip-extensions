@@ -1,0 +1,6 @@
+{
+  "action.title": "Eliminar saltos de línea",
+  "description": "Reemplaza los saltos de línea por espacios.",
+  "name": "Eliminar saltos de línea",
+  "option.separator.label": "Separador"
+}

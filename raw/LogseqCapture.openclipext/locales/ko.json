@@ -1,0 +1,5 @@
+{
+  "action.title": "Logseq 캡처",
+  "description": "선택한 텍스트를 Logseq 빠른 캡처로 보냅니다.",
+  "name": "Logseq 캡처"
+}

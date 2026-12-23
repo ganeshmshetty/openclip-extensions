@@ -1,0 +1,5 @@
+{
+  "action.title": "Paragraph Count",
+  "description": "Count the paragraphs in the selected text.",
+  "name": "Paragraph Count"
+}

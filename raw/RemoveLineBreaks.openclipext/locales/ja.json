@@ -1,0 +1,6 @@
+{
+  "action.title": "改行を削除",
+  "description": "改行をスペースに置き換えます。",
+  "name": "改行を削除",
+  "option.separator.label": "区切り文字"
+}

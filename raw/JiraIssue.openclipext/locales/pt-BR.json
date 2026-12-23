@@ -1,0 +1,11 @@
+{
+  "action.loadingMessage": "Criando issue do Jira…",
+  "action.title": "Criar issue no Jira",
+  "description": "Crie um chamado no Jira a partir do texto selecionado. A primeira linha vira o resumo e o restante a descrição.",
+  "name": "Issue do Jira",
+  "option.apiToken.label": "Token de API",
+  "option.email.label": "E-mail",
+  "option.issueType.label": "Tipo de problema",
+  "option.projectKey.label": "Chave do projeto",
+  "option.siteUrl.label": "URL do site"
+}

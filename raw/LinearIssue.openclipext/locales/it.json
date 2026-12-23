@@ -1,0 +1,8 @@
+{
+  "action.loadingMessage": "Creazione issue Linear…",
+  "action.title": "Crea issue Linear",
+  "description": "Crea un problema Linear dal testo selezionato. La prima riga diventa il titolo e il resto la descrizione.",
+  "name": "Problema Linear",
+  "option.apiKey.label": "Chiave API",
+  "option.teamKey.label": "Chiave team"
+}

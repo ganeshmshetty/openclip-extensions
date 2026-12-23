@@ -1,0 +1,9 @@
+{
+  "action.subaction.anki.title": "加入 Anki",
+  "action.subaction.anki.toast.message": "已儲存到 Leafy",
+  "action.subaction.define.title": "查詞",
+  "action.subaction.save.title": "儲存",
+  "action.subaction.save.toast.message": "已儲存到 Leafy",
+  "action.subaction.translate.title": "翻譯",
+  "description": "用 Leafy 查詢、翻譯或儲存選取的單字。"
+}

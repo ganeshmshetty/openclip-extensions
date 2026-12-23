@@ -1,0 +1,5 @@
+{
+  "action.title": "擷取 URL 連結",
+  "description": "使用正規表示式擷取所有 HTTP/HTTPS 連結並整理成清單。",
+  "name": "擷取 URL 連結"
+}

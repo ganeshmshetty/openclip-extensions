@@ -1,0 +1,9 @@
+{
+  "action.title": "渲染 LaTeX 數學公式",
+  "description": "使用 MathJax 離線將選取的 LaTeX 數學公式轉為 SVG 圖像。僅支援數學公式，不支援完整文件。",
+  "name": "渲染 LaTeX 數學公式",
+  "option.macros.label": "自訂巨集（以 ; 分隔），例如 \\R = \\mathbb{R}",
+  "option.mode.label": "無定界符的公式",
+  "option.size.label": "大小",
+  "option.theme.label": "主題"
+}

@@ -1,0 +1,5 @@
+{
+  "action.title": "Logseq 快速捕获",
+  "description": "将选中文本发送到 Logseq 快速捕获。",
+  "name": "Logseq 快速捕获"
+}

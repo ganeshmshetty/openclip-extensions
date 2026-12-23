@@ -1,0 +1,5 @@
+{
+  "action.title": "camelCase",
+  "description": "Zet geselecteerde tekst om naar camelCase.",
+  "name": "camelCase"
+}

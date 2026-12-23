@@ -1,0 +1,5 @@
+{
+  "action.title": "Citatieaanduidingen verwijderen",
+  "description": "Verwijder e-mailachtige citatiemarkeringen \"> \" aan het begin van elke regel, ook geneste.",
+  "name": "Citatieaanduidingen verwijderen"
+}

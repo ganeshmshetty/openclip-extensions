@@ -1,0 +1,5 @@
+{
+  "action.title": "Aperçu couleur",
+  "description": "Affiche la couleur hexadécimale de la sélection sous forme de nuancier. L'action n'apparaît que si la sélection contient un code hexadécimal.",
+  "name": "Aperçu couleur"
+}

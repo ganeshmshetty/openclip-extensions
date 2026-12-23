@@ -1,0 +1,8 @@
+{
+  "action.loadingMessage": "Création du ticket Linear…",
+  "action.title": "Créer un ticket Linear",
+  "description": "Créez un ticket Linear à partir du texte sélectionné. La première ligne devient le titre, le reste la description.",
+  "name": "Ticket Linear",
+  "option.apiKey.label": "Clé API",
+  "option.teamKey.label": "Clé d'équipe"
+}

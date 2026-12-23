@@ -1,0 +1,5 @@
+{
+  "action.title": "Juntar parágrafos",
+  "description": "Junte linhas quebradas em uma linha por parágrafo, mantendo quebras de parágrafo e itens de lista.",
+  "name": "Juntar parágrafos"
+}

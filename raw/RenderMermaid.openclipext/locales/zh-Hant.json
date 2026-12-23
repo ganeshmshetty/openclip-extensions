@@ -1,0 +1,12 @@
+{
+  "action.loadingMessage": "正在渲染 Mermaid…",
+  "action.title": "渲染 Mermaid",
+  "description": "使用 Mermaid 13 將選取的 Mermaid 程式碼離線轉換為 SVG 或 PNG 圖表。",
+  "name": "渲染 Mermaid",
+  "option.fontSize.label": "字型大小",
+  "option.format.label": "格式",
+  "option.padding.label": "邊距（像素）",
+  "option.scale.label": "PNG 縮放倍數",
+  "option.theme.label": "主題",
+  "option.transparent.label": "透明背景"
+}

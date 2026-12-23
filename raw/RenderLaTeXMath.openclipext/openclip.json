@@ -1,22 +1,10 @@
 {
   "identifier": "com.openclip.render-latex-math",
-  "name": {
-    "en": "Render LaTeX Math",
-    "zh-Hans": "渲染 LaTeX 数学公式",
-    "zh-Hant": "渲染 LaTeX 數學公式",
-    "fr": "Rendre les maths LaTeX",
-    "ja": "LaTeX 数式を描画"
-  },
-  "version": "1.0.0",
-  "minOpenClipVersion": "1.7.0",
+  "name": "%name%",
+  "version": "1.0.1",
+  "minOpenClipVersion": "1.13.0",
   "author": "OpenClip Team",
-  "description": {
-    "en": "Turn selected LaTeX math into an SVG image, offline with MathJax. Math only, not full LaTeX documents.",
-    "zh-Hans": "使用 MathJax 离线将选中的 LaTeX 数学公式转为 SVG 图像。仅支持数学公式，不支持完整文档。",
-    "zh-Hant": "使用 MathJax 離線將選取的 LaTeX 數學公式轉為 SVG 圖像。僅支援數學公式，不支援完整文件。",
-    "fr": "Transforme les maths LaTeX sélectionnées en image SVG hors ligne avec MathJax. Maths uniquement.",
-    "ja": "選択した LaTeX 数式を MathJax でオフラインで SVG 画像にします。数式のみ対応で、文書全体は非対応です。"
-  },
+  "description": "%description%",
   "keywords": [
     "latex",
     "mathjax",
@@ -29,13 +17,7 @@
   "options": [
     {
       "identifier": "size",
-      "label": {
-        "en": "Size",
-        "zh-Hans": "大小",
-        "zh-Hant": "大小",
-        "fr": "Taille",
-        "ja": "サイズ"
-      },
+      "label": "%option.size.label%",
       "type": "multiple",
       "default": "Medium",
       "values": [
@@ -46,13 +28,7 @@
     },
     {
       "identifier": "theme",
-      "label": {
-        "en": "Theme",
-        "zh-Hans": "主题",
-        "zh-Hant": "主題",
-        "fr": "Thème",
-        "ja": "テーマ"
-      },
+      "label": "%option.theme.label%",
       "type": "multiple",
       "default": "System",
       "values": [
@@ -63,13 +39,7 @@
     },
     {
       "identifier": "mode",
-      "label": {
-        "en": "Math without delimiters",
-        "zh-Hans": "无定界符的公式",
-        "zh-Hant": "無定界符的公式",
-        "fr": "Maths sans délimiteurs",
-        "ja": "区切り記号なしの数式"
-      },
+      "label": "%option.mode.label%",
       "type": "multiple",
       "default": "Display",
       "values": [
@@ -79,25 +49,13 @@
     },
     {
       "identifier": "macros",
-      "label": {
-        "en": "Custom macros (separate with ;), e.g. \\R = \\mathbb{R}",
-        "zh-Hans": "自定义宏（用 ; 分隔），例如 \\R = \\mathbb{R}",
-        "zh-Hant": "自訂巨集（以 ; 分隔），例如 \\R = \\mathbb{R}",
-        "fr": "Macros personnalisées (séparées par ;), ex. \\R = \\mathbb{R}",
-        "ja": "カスタムマクロ（; で区切る）例: \\R = \\mathbb{R}"
-      },
+      "label": "%option.macros.label%",
       "type": "string",
       "default": ""
     }
   ],
   "action": {
-    "title": {
-      "en": "Render LaTeX Math",
-      "zh-Hans": "渲染 LaTeX 数学公式",
-      "zh-Hant": "渲染 LaTeX 數學公式",
-      "fr": "Rendre les maths LaTeX",
-      "ja": "LaTeX 数式を描画"
-    },
+    "title": "%action.title%",
     "icon": "icon.svg",
     "type": "javascript",
     "script": "dist/main.js",
@@ -106,5 +64,6 @@
     "requirements": {
       "regex": "\\\\[a-zA-Z]{2,}\\s*[{_^]|\\\\(?:alpha|beta|gamma|delta|epsilon|theta|lambda|mu|pi|sigma|omega|infty|cdot|times|pm|leq|geq|neq|approx|to|sum|int|prod|sqrt|frac|partial|nabla|Delta|Sigma|Omega)(?![a-zA-Z])|[A-Za-z0-9)}]\\^[A-Za-z0-9{(\\\\]|_\\{|^\\s*(?:\\$\\$|\\\\\\[|\\\\\\()|^\\s*\\$[^$\\s][^$]*\\$\\s*$|(?:^|[\\s(=+\\-*,$])[A-Za-z]_(?:\\d+|[a-z])(?![A-Za-z0-9_])"
     }
-  }
+  },
+  "releaseNotes": "Localize strings with shared locale files."
 }

@@ -1,0 +1,5 @@
+{
+  "action.title": "Pegar como texto sin formato",
+  "description": "Pega el contenido del portapapeles como texto sin formato, eliminando el formato.",
+  "name": "Pegar como texto sin formato"
+}

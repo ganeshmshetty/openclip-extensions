@@ -1,33 +1,18 @@
 {
   "identifier": "com.openclip.underline",
-  "name": {
-    "en": "Underline",
-    "zh-Hans": "下划线",
-    "zh-Hant": "底線",
-    "ja": "下線",
-    "fr": "Souligné"
-  },
-  "version": "1.2.0",
-  "minOpenClipVersion": "1.0.0",
+  "name": "%name%",
+  "version": "1.2.1",
+  "minOpenClipVersion": "1.13.0",
   "author": "OpenClip Team",
-  "description": {
-    "en": "Toggle underline formatting in rich text editors.",
-    "zh-Hans": "在富文本编辑器中切换文本下划线格式。",
-    "zh-Hant": "在富文字編輯器中切換文字底線格式。",
-    "ja": "リッチテキストエディタで下線の書式を切り替えます。",
-    "fr": "Bascule le soulignement dans les éditeurs de texte enrichi."
-  },
+  "description": "%description%",
   "action": {
-    "title": {
-      "en": "Underline",
-      "zh-Hans": "下划线",
-      "zh-Hant": "底線",
-      "ja": "下線",
-      "fr": "Souligné"
-    },
+    "title": "%action.title%",
     "icon": "underline",
     "type": "keypress",
     "keyPress": "command+u",
-    "requirements": { "input": "editableSelection" }
-  }
+    "requirements": {
+      "input": "editableSelection"
+    }
+  },
+  "releaseNotes": "Localize strings with shared locale files."
 }

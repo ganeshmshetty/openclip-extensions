@@ -1,0 +1,8 @@
+{
+  "action.title": "em ダッシュを整理",
+  "description": "AIが生成したテキスト内の過剰なemダッシュを整理し、自然な句読点に変換します。",
+  "name": "em ダッシュを整理",
+  "option.cleanDoubleHyphens.label": "二重ハイフン（--）を整理",
+  "option.cleanEnDashes.label": "スペース付き en ダッシュ（ – ）を整理",
+  "option.style.label": "置換スタイル"
+}

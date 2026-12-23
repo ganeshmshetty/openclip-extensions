@@ -1,0 +1,9 @@
+{
+  "action.title": "コマンド実行",
+  "description": "選択したテキストをアクティブなターミナルウィンドウでコマンドとして実行します。Terminal、iTerm2、Warp、Ghostty、kitty、cmux をサポートしています。",
+  "name": "ターミナルで実行",
+  "option.append.label": "コマンドの後に追加",
+  "option.newtab.label": "新しいタブを使用",
+  "option.prepend.label": "コマンドの前に追加",
+  "option.term.label": "ターミナルエミュレータ"
+}

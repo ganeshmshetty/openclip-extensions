@@ -1,0 +1,9 @@
+{
+  "action.subaction.anki.title": "Ankiに追加",
+  "action.subaction.anki.toast.message": "Leafy に保存しました",
+  "action.subaction.define.title": "調べる",
+  "action.subaction.save.title": "保存",
+  "action.subaction.save.toast.message": "Leafy に保存しました",
+  "action.subaction.translate.title": "翻訳",
+  "description": "選択した単語を Leafy で調べる、翻訳する、保存する。"
+}

@@ -1,0 +1,5 @@
+{
+  "action.title": "字符计数",
+  "description": "统计选中文本中的字符数。",
+  "name": "字符计数"
+}

@@ -1,0 +1,12 @@
+{
+  "action.loadingMessage": "Mermaid を描画中…",
+  "action.title": "Mermaid を描画",
+  "description": "選択した Mermaid コードを Mermaid 13 でオフラインで SVG または PNG 図に変換します。",
+  "name": "Mermaid を描画",
+  "option.fontSize.label": "文字サイズ",
+  "option.format.label": "形式",
+  "option.padding.label": "余白（ピクセル）",
+  "option.scale.label": "PNG 解像度の倍率",
+  "option.theme.label": "テーマ",
+  "option.transparent.label": "背景を透明にする"
+}

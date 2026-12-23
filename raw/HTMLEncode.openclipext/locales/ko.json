@@ -1,0 +1,7 @@
+{
+  "action.subaction.decode.title": "HTML 디코딩",
+  "action.subaction.encode.title": "HTML 인코딩",
+  "action.title": "HTML 엔티티",
+  "description": "HTML 특수 문자 엔티티를 인코딩하거나 디코딩합니다.",
+  "name": "HTML 엔티티"
+}

@@ -1,0 +1,5 @@
+{
+  "action.title": "Extract Hashtags",
+  "description": "Regex-extract all #hashtags into a clean list.",
+  "name": "Extract Hashtags"
+}

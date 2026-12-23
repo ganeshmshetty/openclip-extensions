@@ -1,0 +1,8 @@
+{
+  "action.loadingMessage": "短縮中…",
+  "action.title": "リンク短縮",
+  "description": "is.gd または v.gd で URL を短縮し、必要に応じて自動で代替サービスを試します。",
+  "name": "短縮リンク作成",
+  "option.automaticFallback.label": "もう一方のサービスを自動で試す",
+  "option.domain.label": "優先サービス"
+}

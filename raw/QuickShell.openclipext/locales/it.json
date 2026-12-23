@@ -1,0 +1,8 @@
+{
+  "action.loadingMessage": "Esecuzione del comando…",
+  "action.title": "Shell rapido",
+  "description": "Esegue comandi shell in silenzio in background con feedback visivo adattivo, avvisi di stato e opzioni di prefisso/suffisso.",
+  "name": "Shell rapido",
+  "option.append.label": "Aggiungi comando in coda",
+  "option.prepend.label": "Anteponi comando"
+}

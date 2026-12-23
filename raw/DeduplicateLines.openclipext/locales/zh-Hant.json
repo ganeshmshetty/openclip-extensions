@@ -1,0 +1,5 @@
+{
+  "action.title": "行去重",
+  "description": "移除選取文字中的所有重複行。",
+  "name": "行去重"
+}

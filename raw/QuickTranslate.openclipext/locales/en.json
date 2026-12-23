@@ -1,0 +1,8 @@
+{
+  "action.title": "Quick Translate",
+  "description": "Translate the selected text instantly — result previewed in the popup or pasted in place. Fully keyless: cascades across Google, LibreTranslate, SimplyTranslate, and Lingva endpoints with source-language auto-detection.",
+  "name": "Quick Translate",
+  "option.alreadyTarget.label": "If text is already in that language",
+  "option.secondLang.label": "Secondary Language (Right-click / ⇧-click)",
+  "option.targetLang.label": "Primary Language (Click)"
+}

@@ -1,0 +1,5 @@
+{
+  "action.title": "Rejoindre les lignes",
+  "description": "Fusionne les lignes coupées en une ligne par paragraphe, en gardant les sauts de paragraphe et les listes.",
+  "name": "Rejoindre les paragraphes"
+}

@@ -1,0 +1,5 @@
+{
+  "action.title": "按字母排序",
+  "description": "按字母顺序（A 到 Z）对各行进行排序。",
+  "name": "按字母排序"
+}

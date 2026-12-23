@@ -1,0 +1,8 @@
+{
+  "action.secondaryToast.message": "Empilhado no topo",
+  "action.title": "Empilhar",
+  "action.toast.message": "Empilhado",
+  "description": "Empilha o texto selecionado na área de transferência. Clique com o botão direito ou Shift-clique para empilhar no topo.",
+  "name": "Empilhar na área de transferência",
+  "option.separator.label": "Separador"
+}

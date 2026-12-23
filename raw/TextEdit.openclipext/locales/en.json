@@ -1,0 +1,5 @@
+{
+  "action.title": "TextEdit",
+  "description": "Create a new TextEdit document containing the selected text.",
+  "name": "New Document in TextEdit"
+}

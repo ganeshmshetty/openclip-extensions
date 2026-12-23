@@ -1,0 +1,10 @@
+{
+  "action.option.bulletListMarker.label": "Contrassegno elenco puntato",
+  "action.option.emDelimiter.label": "Delimitatore corsivo",
+  "action.option.headingStyle.label": "Stile intestazione",
+  "action.option.linkStyle.label": "Stile collegamento",
+  "action.option.strongDelimiter.label": "Delimitatore forte",
+  "action.title": "Copia come Markdown",
+  "description": "Converte l'HTML della selezione in Markdown e lo copia.",
+  "name": "Copia come Markdown"
+}

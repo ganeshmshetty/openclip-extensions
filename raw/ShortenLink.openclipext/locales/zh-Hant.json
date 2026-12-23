@@ -1,0 +1,8 @@
+{
+  "action.loadingMessage": "正在縮短…",
+  "action.title": "縮短網址",
+  "description": "使用 is.gd 或 v.gd 縮短選取的網址，並可自動嘗試備用服務。",
+  "name": "縮短網址",
+  "option.automaticFallback.label": "自動嘗試另一個服務",
+  "option.domain.label": "偏好服務"
+}

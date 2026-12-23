@@ -1,0 +1,7 @@
+{
+  "action.subaction.inbox.loadingMessage": "Añadiendo a la bandeja de entrada…",
+  "action.subaction.inbox.title": "Añadir a la bandeja de entrada",
+  "action.subaction.quickentry.loadingMessage": "Abriendo Entrada rápida…",
+  "action.subaction.quickentry.title": "Entrada rápida",
+  "description": "Envía el texto seleccionado a OmniFocus 4 como tarea de bandeja de entrada o mediante Entrada rápida."
+}

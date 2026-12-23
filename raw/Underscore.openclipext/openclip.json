@@ -1,34 +1,16 @@
 {
   "identifier": "com.openclip.underscore",
-  "name": {
-    "en": "Underscore",
-    "zh-Hans": "替换为空白下划线",
-    "zh-Hant": "替換為空白底線",
-    "ja": "アンダースコア置換",
-    "fr": "Soulignement de mots"
-  },
-  "version": "1.2.0",
-  "minOpenClipVersion": "1.0.0",
+  "name": "%name%",
+  "version": "1.2.1",
+  "minOpenClipVersion": "1.13.0",
   "author": "OpenClip Team",
-  "description": {
-    "en": "Replace spaces with underscores, and vice versa.",
-    "zh-Hans": "在空格与下划线之间互相转换。",
-    "zh-Hant": "在空格與底線之間互相轉換。",
-    "ja": "スペースとアンダースコアを相互に変換します。",
-    "fr": "Remplace les espaces par des tirets bas, et inversement."
-  },
+  "description": "%description%",
   "action": {
-    "title": {
-      "en": "Underscore",
-      "zh-Hans": "下划线替换",
-      "zh-Hant": "底線替換",
-      "ja": "アンダースコア置換",
-      "fr": "Remplacer par underscore"
-    },
+    "title": "%action.title%",
     "icon": "icon.svg",
     "type": "javascript",
     "script": "main.js",
     "output": "text"
   },
-  "releaseNotes": "Converts both ways and uses a new icon. Contributed by @rogercrocha."
+  "releaseNotes": "Localize strings with shared locale files."
 }

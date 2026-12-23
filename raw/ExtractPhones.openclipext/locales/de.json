@@ -1,0 +1,5 @@
+{
+  "action.title": "Telefonnummern extrahieren",
+  "description": "Alle Telefonnummern per Regex in eine saubere Liste extrahieren.",
+  "name": "Telefonnummern extrahieren"
+}

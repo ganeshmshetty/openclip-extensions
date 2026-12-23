@@ -1,0 +1,5 @@
+{
+  "action.title": "转为 Slug",
+  "description": "用连字符替换空格，移除特殊字符并转换为小写。",
+  "name": "转为别名 Slug"
+}

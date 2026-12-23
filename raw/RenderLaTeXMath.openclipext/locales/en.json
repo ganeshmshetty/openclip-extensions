@@ -1,0 +1,9 @@
+{
+  "action.title": "Render LaTeX Math",
+  "description": "Turn selected LaTeX math into an SVG image, offline with MathJax. Math only, not full LaTeX documents.",
+  "name": "Render LaTeX Math",
+  "option.macros.label": "Custom macros (separate with ;), e.g. \\R = \\mathbb{R}",
+  "option.mode.label": "Math without delimiters",
+  "option.size.label": "Size",
+  "option.theme.label": "Theme"
+}

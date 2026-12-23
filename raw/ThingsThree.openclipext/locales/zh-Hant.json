@@ -1,0 +1,7 @@
+{
+  "description": "快速新增待辦事項至 Things 3，或按右鍵開啟快速輸入面板。",
+  "option.list.label": "專案或區域（選填）",
+  "option.splitNotes.label": "首行作為標題（其餘作為備忘）",
+  "option.tags.label": "標籤（選填）",
+  "option.when.label": "排程時間"
+}

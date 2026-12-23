@@ -1,0 +1,6 @@
+{
+  "action.title": "Währung umrechnen",
+  "description": "Rechnet Weltwährungen direkt inline anhand aktueller Wechselkurse um.",
+  "name": "Währungsumrechner",
+  "option.targetCurrency.label": "Zielwährung"
+}

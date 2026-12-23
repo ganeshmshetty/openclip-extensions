@@ -1,0 +1,5 @@
+{
+  "action.title": "Slugify",
+  "description": "Substitui espaços por hífens, remove caracteres especiais e converte para minúsculas.",
+  "name": "Slugify"
+}

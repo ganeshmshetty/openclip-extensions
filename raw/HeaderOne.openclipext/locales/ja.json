@@ -1,0 +1,5 @@
+{
+  "action.title": "見出し 1",
+  "description": "選択したテキストを Markdown の見出し 1（H1）に設定します。",
+  "name": "見出し 1"
+}

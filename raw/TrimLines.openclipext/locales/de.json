@@ -1,0 +1,6 @@
+{
+  "action.title": "Zeilen kürzen",
+  "description": "Führende und/oder nachgestellte Leerzeichen aus jeder Zeile entfernen.",
+  "name": "Zeilen kürzen",
+  "option.mode.label": "Kürzen"
+}

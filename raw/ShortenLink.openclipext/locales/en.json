@@ -1,0 +1,8 @@
+{
+  "action.loadingMessage": "Shortening…",
+  "action.title": "Shorten Link",
+  "description": "Shorten the selected URL using is.gd or v.gd, with optional automatic fallback.",
+  "name": "Shorten Link",
+  "option.automaticFallback.label": "Try other service automatically",
+  "option.domain.label": "Preferred service"
+}

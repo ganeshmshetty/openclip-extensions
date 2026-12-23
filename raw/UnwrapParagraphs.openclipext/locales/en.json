@@ -1,0 +1,5 @@
+{
+  "action.title": "Unwrap Paragraphs",
+  "description": "Join hard-wrapped lines into one line per paragraph, keeping paragraph breaks and list items.",
+  "name": "Unwrap Paragraphs"
+}

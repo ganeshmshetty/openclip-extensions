@@ -1,0 +1,12 @@
+{
+  "action.loadingMessage": "Renderizando Mermaid…",
+  "action.title": "Renderizar Mermaid",
+  "description": "Converter o código Mermaid selecionado em diagramas SVG ou PNG, offline com Mermaid 13.",
+  "name": "Renderizar Mermaid",
+  "option.fontSize.label": "Tamanho da fonte",
+  "option.format.label": "Formato",
+  "option.padding.label": "Preenchimento (pixels)",
+  "option.scale.label": "Multiplicador de escala PNG",
+  "option.theme.label": "Tema",
+  "option.transparent.label": "Fundo transparente"
+}

@@ -1,0 +1,6 @@
+{
+  "action.title": "货币换算",
+  "description": "直接在弹窗栏中实时转换全球主流货币汇率。",
+  "name": "货币转换器",
+  "option.targetCurrency.label": "目标货币"
+}

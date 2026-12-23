@@ -1,0 +1,5 @@
+{
+  "action.title": "Markdown 斜体",
+  "description": "選択したテキストを Markdown の斜体としてフォーマットします。",
+  "name": "Markdown 斜体"
+}

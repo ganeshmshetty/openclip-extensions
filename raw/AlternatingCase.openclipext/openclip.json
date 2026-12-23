@@ -1,33 +1,16 @@
 {
   "identifier": "com.openclip.alternatingcase",
-  "name": {
-    "en": "Alternating Case",
-    "zh-Hans": "交替大小写",
-    "zh-Hant": "交替大小寫",
-    "ja": "大文字小文字交互",
-    "fr": "Casse alternée"
-  },
-  "version": "1.1.0",
-  "minOpenClipVersion": "1.0.0",
+  "name": "%name%",
+  "version": "1.1.1",
+  "minOpenClipVersion": "1.13.0",
   "author": "OpenClip Team",
-  "description": {
-    "en": "Convert selected text to aLtErNaTiNg CaSe.",
-    "zh-Hans": "将选中的文本转换为 aLtErNaTiNg CaSe 交替大小写。",
-    "zh-Hant": "將選取的文字轉換為 aLtErNaTiNg CaSe 交替大小寫。",
-    "ja": "選択したテキストを aLtErNaTiNg CaSe（大文字小文字の交互）に変換します。",
-    "fr": "Convertit le texte sélectionné en aLtErNaTiNg CaSe."
-  },
+  "description": "%description%",
   "action": {
-    "title": {
-      "en": "Alternating Case",
-      "zh-Hans": "交替大小写",
-      "zh-Hant": "交替大小寫",
-      "ja": "大文字小文字交互",
-      "fr": "Casse alternée"
-    },
+    "title": "%action.title%",
     "icon": "icon.svg",
     "type": "javascript",
     "script": "main.js",
     "output": "text"
-  }
+  },
+  "releaseNotes": "Localize strings with shared locale files."
 }

@@ -1,0 +1,8 @@
+{
+  "action.loadingMessage": "Accorciamento…",
+  "action.title": "Accorcia link",
+  "description": "Accorcia l'URL selezionata con is.gd o v.gd, con fallback automatico opzionale.",
+  "name": "Accorcia link",
+  "option.automaticFallback.label": "Prova automaticamente l'altro servizio",
+  "option.domain.label": "Servizio preferito"
+}

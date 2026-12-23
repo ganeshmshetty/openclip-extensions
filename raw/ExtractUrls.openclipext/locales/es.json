@@ -1,0 +1,5 @@
+{
+  "action.title": "Extraer URL",
+  "description": "Extrae con regex todos los enlaces HTTP/HTTPS en una lista limpia.",
+  "name": "Extraer URL"
+}

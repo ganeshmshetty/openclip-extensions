@@ -1,0 +1,5 @@
+{
+  "action.title": "駝峰命名",
+  "description": "將選取的文字轉換為 camelCase 駝峰命名。",
+  "name": "駝峰命名"
+}

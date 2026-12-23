@@ -1,0 +1,5 @@
+{
+  "action.title": "Link opschonen",
+  "description": "Verwijdert trackingparameters, affiliatietags en marketingrommel uit URL's.",
+  "name": "Link opschonen"
+}

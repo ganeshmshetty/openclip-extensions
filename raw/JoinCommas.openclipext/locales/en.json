@@ -1,0 +1,5 @@
+{
+  "action.title": "Join Commas",
+  "description": "Join lines into a comma-separated string.",
+  "name": "Join Commas"
+}

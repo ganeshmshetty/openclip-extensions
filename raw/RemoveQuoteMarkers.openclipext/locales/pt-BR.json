@@ -1,0 +1,5 @@
+{
+  "action.title": "Remover marcadores de citação",
+  "description": "Remove marcadores de citação estilo e-mail \"> \" do início de cada linha, incluindo os aninhados.",
+  "name": "Remover marcadores de citação"
+}

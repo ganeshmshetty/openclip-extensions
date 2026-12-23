@@ -1,0 +1,8 @@
+{
+  "action.title": "クイック翻訳",
+  "description": "選択したテキストを瞬時に翻訳 — ポップアップで結果をプレビューまたはその場で貼り付け。APIキー不要：言語自動検出に対応し、Google、LibreTranslate、SimplyTranslate、Lingva を順にフォールバック。",
+  "name": "クイック翻訳",
+  "option.alreadyTarget.label": "テキストがすでにその言語の場合",
+  "option.secondLang.label": "サブ言語（右クリック / ⇧+クリック）",
+  "option.targetLang.label": "メイン言語（クリック）"
+}

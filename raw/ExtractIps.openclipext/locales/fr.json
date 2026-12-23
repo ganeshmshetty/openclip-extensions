@@ -1,0 +1,5 @@
+{
+  "action.title": "Extraire les adresses IP",
+  "description": "Extrait toutes les adresses IPv4 sous forme de liste propre.",
+  "name": "Extraire les adresses IP"
+}

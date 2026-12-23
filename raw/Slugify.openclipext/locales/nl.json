@@ -1,0 +1,5 @@
+{
+  "action.title": "Slugify",
+  "description": "Vervangt spaties door koppeltekens, verwijdert speciale tekens en zet om naar kleine letters.",
+  "name": "Slugify"
+}

@@ -1,0 +1,5 @@
+{
+  "action.title": "Rendre le HTML",
+  "description": "Interprète le balisage HTML sélectionné et le colle sous forme de texte enrichi.",
+  "name": "Rendre le HTML"
+}

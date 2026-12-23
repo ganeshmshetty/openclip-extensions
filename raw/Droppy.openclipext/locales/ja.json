@@ -1,0 +1,6 @@
+{
+  "action.toast.message": "Droppy に追加しました",
+  "description": "選択したリンク、ファイル、テキストノートをワンクリックで Droppy にステージングします。",
+  "name": "Droppy に送信",
+  "option.target.label": "保存先"
+}

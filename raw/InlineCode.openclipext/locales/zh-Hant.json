@@ -1,0 +1,5 @@
+{
+  "action.title": "行內程式碼",
+  "description": "將選取文字格式化為 Markdown 行內程式碼。",
+  "name": "行內程式碼"
+}

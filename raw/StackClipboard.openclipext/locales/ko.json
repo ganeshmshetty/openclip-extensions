@@ -1,0 +1,8 @@
+{
+  "action.secondaryToast.message": "맨 위에 쌓임",
+  "action.title": "스택",
+  "action.toast.message": "쌓임",
+  "description": "선택한 텍스트를 클립보드에 스택합니다. 오른쪽 클릭 또는 Shift-클릭하면 맨 위에 쌓입니다.",
+  "name": "클립보드에 쌓기",
+  "option.separator.label": "구분 기호"
+}

@@ -1,0 +1,6 @@
+{
+  "action.title": "Aparar linhas",
+  "description": "Remove espaços iniciais e/ou finais de cada linha.",
+  "name": "Aparar linhas",
+  "option.mode.label": "Aparar"
+}

@@ -1,33 +1,16 @@
 {
   "identifier": "com.openclip.bulletlines",
-  "name": {
-    "en": "Bullet Lines",
-    "zh-Hans": "项目符号列表",
-    "zh-Hant": "項目符號清單",
-    "ja": "箇条書きリスト",
-    "fr": "Liste à puces"
-  },
-  "version": "1.1.0",
-  "minOpenClipVersion": "1.0.0",
+  "name": "%name%",
+  "version": "1.1.1",
+  "minOpenClipVersion": "1.13.0",
   "author": "OpenClip Team",
-  "description": {
-    "en": "Convert plain lines into a Markdown bullet list.",
-    "zh-Hans": "将普通文本行转换为 Markdown 项目符号列表。",
-    "zh-Hant": "將純文字行轉換為 Markdown 項目符號清單。",
-    "ja": "各行を Markdown の箇条書きリストに変換します。",
-    "fr": "Convertit les lignes sélectionnées en liste à puces Markdown."
-  },
+  "description": "%description%",
   "action": {
-    "title": {
-      "en": "Bullet Lines",
-      "zh-Hans": "项目符号列表",
-      "zh-Hant": "項目符號清單",
-      "ja": "箇条書きリスト",
-      "fr": "Liste à puces"
-    },
+    "title": "%action.title%",
     "icon": "icon.svg",
     "type": "javascript",
     "script": "main.js",
     "output": "text"
-  }
+  },
+  "releaseNotes": "Localize strings with shared locale files."
 }

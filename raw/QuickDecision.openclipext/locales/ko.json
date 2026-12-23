@@ -1,0 +1,11 @@
+{
+  "action.option.affirmativeLabel.label": "긍정 레이블(예)",
+  "action.option.apiKey.label": "API 키",
+  "action.option.endpoint.label": "엔드포인트 URL",
+  "action.option.model.label": "모델",
+  "action.option.negativeLabel.label": "부정 레이블(아니요)",
+  "action.option.question.label": "질문",
+  "action.title": "빠른 결정",
+  "description": "선택한 텍스트에 대해 빠르게 이분법적 결정을 내립니다.",
+  "name": "빠른 결정"
+}

@@ -1,0 +1,7 @@
+{
+  "action.subaction.inbox.loadingMessage": "Toevoegen aan inbox…",
+  "action.subaction.inbox.title": "Aan inbox toevoegen",
+  "action.subaction.quickentry.loadingMessage": "Snelle invoer wordt geopend…",
+  "action.subaction.quickentry.title": "Snelle invoer",
+  "description": "Stuur geselecteerde tekst als Inbox-taak naar OmniFocus 4 of via Snelle invoer."
+}

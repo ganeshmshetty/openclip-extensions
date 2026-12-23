@@ -1,0 +1,4 @@
+{
+  "action.title": "JWT decoderen",
+  "description": "Decodeert JSON Web Tokens offline. Toont de vervaldatum in één oogopslag."
+}

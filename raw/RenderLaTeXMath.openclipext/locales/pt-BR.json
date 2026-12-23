@@ -1,0 +1,9 @@
+{
+  "action.title": "Renderizar matemática LaTeX",
+  "description": "Transforma a matemática LaTeX selecionada em uma imagem SVG, offline com MathJax. Somente fórmulas, não documentos LaTeX completos.",
+  "name": "Renderizar matemática LaTeX",
+  "option.macros.label": "Macros personalizadas (separar com ;), ex.: \\R = \\mathbb{R}",
+  "option.mode.label": "Matemática sem delimitadores",
+  "option.size.label": "Tamanho",
+  "option.theme.label": "Tema"
+}

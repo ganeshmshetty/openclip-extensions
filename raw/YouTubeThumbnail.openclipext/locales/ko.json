@@ -1,0 +1,6 @@
+{
+  "action.loadingMessage": "썸네일 다운로드 중…",
+  "action.title": "썸네일",
+  "description": "선택한 YouTube 동영상 링크의 최고 해상도 썸네일 이미지를 다운로드합니다.",
+  "name": "YouTube 썸네일"
+}

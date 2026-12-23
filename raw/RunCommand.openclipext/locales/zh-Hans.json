@@ -1,0 +1,9 @@
+{
+  "action.title": "终端运行",
+  "description": "在活动终端窗口中将选中文本作为命令运行，支持可选的前置/后置文本。支持 Terminal、iTerm2、Warp、Ghostty、kitty 和 cmux。",
+  "name": "在终端中运行",
+  "option.append.label": "后置命令",
+  "option.newtab.label": "使用新标签页",
+  "option.prepend.label": "前置命令",
+  "option.term.label": "终端模拟器"
+}

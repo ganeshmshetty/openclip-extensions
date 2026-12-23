@@ -1,0 +1,14 @@
+{
+  "action.loadingMessage": "正在生成代码图片…",
+  "action.title": "代码图片",
+  "description": "将选中的代码离线转换为 12 种主题风格的 PNG 或 SVG 图片。",
+  "name": "代码图片",
+  "option.background.label": "显示背景",
+  "option.darkMode.label": "深色模式",
+  "option.format.label": "格式",
+  "option.lineNumbers.label": "显示行号",
+  "option.padding.label": "边距（像素）",
+  "option.scale.label": "PNG 缩放倍数",
+  "option.theme.label": "主题",
+  "option.title.label": "窗口标题（可选）"
+}

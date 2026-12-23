@@ -1,0 +1,8 @@
+{
+  "action.loadingMessage": "Encurtando…",
+  "action.title": "Encurtar link",
+  "description": "Encurtar a URL selecionada com is.gd ou v.gd, com fallback automático opcional.",
+  "name": "Encurtar link",
+  "option.automaticFallback.label": "Tentar o outro serviço automaticamente",
+  "option.domain.label": "Serviço preferido"
+}

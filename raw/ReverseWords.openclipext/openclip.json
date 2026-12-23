@@ -1,33 +1,16 @@
 {
   "identifier": "com.openclip.reversewords",
-  "name": {
-    "en": "Reverse Words",
-    "zh-Hans": "反转单词顺序",
-    "zh-Hant": "反轉單詞順序",
-    "ja": "単語順を反転",
-    "fr": "Inverser les mots"
-  },
-  "version": "1.1.0",
-  "minOpenClipVersion": "1.0.0",
+  "name": "%name%",
+  "version": "1.1.1",
+  "minOpenClipVersion": "1.13.0",
   "author": "OpenClip Team",
-  "description": {
-    "en": "Reverse word order while keeping word characters intact.",
-    "zh-Hans": "颠倒单词排列顺序，同时保持单词字符不变。",
-    "zh-Hant": "顛倒單詞排列順序，同時保持單詞字元不變。",
-    "ja": "単語の文字を保持したまま、単語の並び順を反転します。",
-    "fr": "Inverse l'ordre des mots tout en conservant les caractères de chaque mot."
-  },
+  "description": "%description%",
   "action": {
-    "title": {
-      "en": "Reverse Words",
-      "zh-Hans": "反转单词顺序",
-      "zh-Hant": "反轉單詞順序",
-      "ja": "単語順を反転",
-      "fr": "Inverser les mots"
-    },
+    "title": "%action.title%",
     "icon": "icon.svg",
     "type": "javascript",
     "script": "main.js",
     "output": "text"
-  }
+  },
+  "releaseNotes": "Localize strings with shared locale files."
 }

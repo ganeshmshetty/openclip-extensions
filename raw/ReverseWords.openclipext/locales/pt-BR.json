@@ -1,0 +1,5 @@
+{
+  "action.title": "Inverter palavras",
+  "description": "Inverter a ordem das palavras mantendo os caracteres intactos.",
+  "name": "Inverter palavras"
+}

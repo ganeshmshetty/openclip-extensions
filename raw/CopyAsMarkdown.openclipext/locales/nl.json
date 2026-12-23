@@ -1,0 +1,10 @@
+{
+  "action.option.bulletListMarker.label": "Opsommingsteken",
+  "action.option.emDelimiter.label": "Cursief-scheidingsteken",
+  "action.option.headingStyle.label": "Kopstijl",
+  "action.option.linkStyle.label": "Linkstijl",
+  "action.option.strongDelimiter.label": "Sterk scheidingsteken",
+  "action.title": "Kopiëren als Markdown",
+  "description": "Zet de HTML van de selectie om naar Markdown en kopieert het.",
+  "name": "Kopiëren als Markdown"
+}

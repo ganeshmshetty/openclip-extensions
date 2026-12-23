@@ -1,0 +1,5 @@
+{
+  "action.title": "渲染 Markdown",
+  "description": "解析所選 Markdown 原始碼並將其作為格式化文字渲染貼上。",
+  "name": "渲染 Markdown"
+}

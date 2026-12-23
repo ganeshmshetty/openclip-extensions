@@ -1,0 +1,5 @@
+{
+  "action.title": "Markdown 링크",
+  "description": "선택한 텍스트를 Markdown 링크 템플릿으로 서식을 지정합니다.",
+  "name": "Markdown 링크"
+}

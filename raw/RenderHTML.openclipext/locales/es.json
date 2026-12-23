@@ -1,0 +1,5 @@
+{
+  "action.title": "Renderizar HTML",
+  "description": "Interpreta el marcado HTML seleccionado y lo pega como texto enriquecido representado.",
+  "name": "Renderizar HTML"
+}

@@ -1,0 +1,9 @@
+{
+  "action.subaction.check.title": "Revisar redacción",
+  "action.subaction.dictionary.title": "Añadir al diccionario",
+  "action.subaction.fix.title": "Corregir texto",
+  "action.subaction.forget.title": "Eliminar del diccionario",
+  "action.subaction.report.title": "Copiar informe",
+  "description": "Revisar la selección con Harper, el corrector gramatical sin conexión.",
+  "option.dialect.label": "Dialecto del inglés"
+}

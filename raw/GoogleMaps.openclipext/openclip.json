@@ -1,31 +1,14 @@
 {
   "identifier": "com.openclip.googlemaps",
-  "name": {
-    "en": "Google Maps",
-    "zh-Hans": "Google 地图",
-    "zh-Hant": "Google 地圖",
-    "ja": "Google マップ",
-    "fr": "Google Maps"
-  },
-  "version": "1.1.0",
-  "minOpenClipVersion": "1.0.0",
+  "name": "%name%",
+  "version": "1.1.1",
+  "minOpenClipVersion": "1.13.0",
   "author": "OpenClip Team",
-  "description": {
-    "en": "Open Google Maps with the selected text as a search query.",
-    "zh-Hans": "使用选中文本作为搜索词在 Google 地图中打开。",
-    "zh-Hant": "使用選取文字作為搜尋關鍵字在 Google 地圖中開啟。",
-    "ja": "選択したテキストを検索キーワードとして Google マップで開きます。",
-    "fr": "Ouvrir Google Maps avec le texte sélectionné comme requête."
-  },
+  "description": "%description%",
   "action": {
-    "title": {
-      "en": "Google Maps",
-      "zh-Hans": "Google 地图",
-      "zh-Hant": "Google 地圖",
-      "ja": "Google マップ",
-      "fr": "Google Maps"
-    },
+    "title": "%action.title%",
     "icon": "map",
     "url": "https://www.google.com/maps/search/{text}"
-  }
+  },
+  "releaseNotes": "Localize strings with shared locale files."
 }

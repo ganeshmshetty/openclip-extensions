@@ -1,0 +1,5 @@
+{
+  "action.title": "Remover todos os espaços",
+  "description": "Remover todos os espaços em branco do texto selecionado.",
+  "name": "Remover todos os espaços"
+}

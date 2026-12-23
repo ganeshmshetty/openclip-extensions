@@ -1,0 +1,7 @@
+{
+  "action.loadingMessage": "Bitlyで短縮中…",
+  "action.title": "Bitlyで短縮",
+  "description": "選択したURLをBitlyで短縮し、短縮URLをテキストとして返します。",
+  "name": "Bitly URL短縮",
+  "option.accessToken.label": "アクセストークン"
+}

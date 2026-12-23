@@ -1,0 +1,5 @@
+{
+  "action.title": "HTML rendern",
+  "description": "Interpretiert das ausgewählte HTML-Markup und fügt es als formatierten Rich-Text ein.",
+  "name": "HTML rendern"
+}

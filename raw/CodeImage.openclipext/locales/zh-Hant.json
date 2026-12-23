@@ -1,0 +1,14 @@
+{
+  "action.loadingMessage": "正在產生程式碼圖片…",
+  "action.title": "程式碼圖片",
+  "description": "將選取的程式碼離線轉換為 12 種主題風格的 PNG 或 SVG 圖片。",
+  "name": "程式碼圖片",
+  "option.background.label": "顯示背景",
+  "option.darkMode.label": "深色模式",
+  "option.format.label": "格式",
+  "option.lineNumbers.label": "顯示行號",
+  "option.padding.label": "邊距（像素）",
+  "option.scale.label": "PNG 縮放倍數",
+  "option.theme.label": "主題",
+  "option.title.label": "視窗標題（選填）"
+}

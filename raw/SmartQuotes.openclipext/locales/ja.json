@@ -1,0 +1,7 @@
+{
+  "action.subaction.curl.title": "カーリー引用符に変換",
+  "action.subaction.straighten.title": "ストレート引用符に変換",
+  "action.title": "スマート引用符",
+  "description": "ストレート引用符をカーリー引用符に、またはその逆に変換します。",
+  "name": "スマート引用符"
+}

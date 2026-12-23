@@ -1,0 +1,9 @@
+{
+  "action.subaction.execute-function.option.apiKey.label": "API 키(선택 사항)",
+  "action.subaction.execute-function.option.endpoint.label": "엔드포인트",
+  "action.subaction.execute-function.option.functionId.label": "함수 ID",
+  "action.subaction.execute-function.option.method.label": "HTTP 메서드",
+  "action.subaction.execute-function.option.path.label": "경로",
+  "action.subaction.execute-function.option.projectId.label": "프로젝트 ID",
+  "description": "선택한 텍스트를 Appwrite 프로젝트와 함께 사용합니다. 함수를 실행하고 응답을 활용하세요."
+}

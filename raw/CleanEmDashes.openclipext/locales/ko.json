@@ -1,0 +1,8 @@
+{
+  "action.title": "긴 줄표 정리",
+  "description": "AI가 생성한 과도한 긴 줄표를 정리해 자연스러운 문장 부호로 바꿉니다.",
+  "name": "긴 줄표 정리",
+  "option.cleanDoubleHyphens.label": "이중 하이픈(--) 정리",
+  "option.cleanEnDashes.label": "공백이 있는 en 대시 정리 ( – )",
+  "option.style.label": "바꾸기 스타일"
+}

@@ -1,0 +1,6 @@
+{
+  "action.title": "Remover quebras de linha",
+  "description": "Substitui quebras de linha por espaços.",
+  "name": "Remover quebras de linha",
+  "option.separator.label": "Separador"
+}

@@ -1,0 +1,9 @@
+{
+  "action.title": "LaTeX-Mathematik rendern",
+  "description": "Wandelt ausgewählte LaTeX-Mathematik offline mit MathJax in ein SVG-Bild um. Nur Formeln, keine vollständigen LaTeX-Dokumente.",
+  "name": "LaTeX-Mathematik rendern",
+  "option.macros.label": "Benutzerdefinierte Makros (mit ; trennen), z. B. \\R = \\mathbb{R}",
+  "option.mode.label": "Mathe ohne Begrenzungszeichen",
+  "option.size.label": "Größe",
+  "option.theme.label": "Design"
+}

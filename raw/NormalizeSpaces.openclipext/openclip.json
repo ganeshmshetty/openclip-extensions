@@ -1,33 +1,16 @@
 {
   "identifier": "com.openclip.normalizespaces",
-  "name": {
-    "en": "Normalize Spaces",
-    "zh-Hans": "规范化空格",
-    "zh-Hant": "規格化空格",
-    "ja": "スペースを正規化",
-    "fr": "Normaliser les espaces"
-  },
-  "version": "1.1.0",
-  "minOpenClipVersion": "1.0.0",
+  "name": "%name%",
+  "version": "1.1.1",
+  "minOpenClipVersion": "1.13.0",
   "author": "OpenClip Team",
-  "description": {
-    "en": "Collapse consecutive whitespace into single spaces.",
-    "zh-Hans": "将连续空格合并为单个空格。",
-    "zh-Hant": "將連續空格合併為單個空格。",
-    "ja": "連続する空白を単一のスペースにまとめます。",
-    "fr": "Réduit les espaces consécutifs en un seul espace."
-  },
+  "description": "%description%",
   "action": {
-    "title": {
-      "en": "Normalize Spaces",
-      "zh-Hans": "规范化空格",
-      "zh-Hant": "規格化空格",
-      "ja": "スペースを正規化",
-      "fr": "Normaliser les espaces"
-    },
+    "title": "%action.title%",
     "icon": "icon.svg",
     "type": "javascript",
     "script": "main.js",
     "output": "text"
-  }
+  },
+  "releaseNotes": "Localize strings with shared locale files."
 }

@@ -1,0 +1,8 @@
+{
+  "action.title": "Schnell übersetzen",
+  "description": "Übersetzt den ausgewählten Text sofort — das Ergebnis wird im Popup angezeigt oder direkt an Ort und Stelle eingefügt. Vollständig ohne Schlüssel: wechselt automatisch zwischen Google-, LibreTranslate-, SimplyTranslate- und Lingva-Endpunkten mit automatischer Erkennung der Ausgangssprache.",
+  "name": "Schnell übersetzen",
+  "option.alreadyTarget.label": "Wenn der Text bereits in dieser Sprache ist",
+  "option.secondLang.label": "Zweitsprache (Rechtsklick / ⇧-Klick)",
+  "option.targetLang.label": "Hauptsprache (Klick)"
+}

@@ -1,0 +1,5 @@
+{
+  "action.toast.message": "Saved to GoodLinks",
+  "description": "Save the selected URL to GoodLinks.",
+  "name": "Save to GoodLinks"
+}

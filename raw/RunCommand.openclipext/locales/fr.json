@@ -1,0 +1,9 @@
+{
+  "action.title": "Exécuter",
+  "description": "Exécuter le texte sélectionné comme commande dans la fenêtre de terminal active avec texte préfixé/suffixé optionnel. Prend en charge Terminal, iTerm2, Warp, Ghostty, kitty et cmux.",
+  "name": "Exécuter dans le Terminal",
+  "option.append.label": "Suffixer la commande",
+  "option.newtab.label": "Ouvrir dans un nouvel onglet",
+  "option.prepend.label": "Préfixer la commande",
+  "option.term.label": "Émulateur de terminal"
+}

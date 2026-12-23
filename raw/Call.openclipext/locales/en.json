@@ -1,0 +1,5 @@
+{
+  "action.title": "Call",
+  "description": "Call the selected phone number via iPhone or FaceTime.",
+  "name": "Call Phone Number"
+}

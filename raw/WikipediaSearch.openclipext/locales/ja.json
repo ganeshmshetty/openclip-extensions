@@ -1,0 +1,5 @@
+{
+  "action.title": "Wikipedia",
+  "description": "選択したテキストを Wikipedia で調べます。",
+  "name": "Wikipedia 検索"
+}

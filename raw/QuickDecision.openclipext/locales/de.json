@@ -1,0 +1,11 @@
+{
+  "action.option.affirmativeLabel.label": "Positives Label (Ja)",
+  "action.option.apiKey.label": "API-Schlüssel",
+  "action.option.endpoint.label": "Endpunkt-URL",
+  "action.option.model.label": "Modell",
+  "action.option.negativeLabel.label": "Negatives Label (Nein)",
+  "action.option.question.label": "Frage",
+  "action.title": "Schnelle Entscheidung",
+  "description": "Schnelle Ja/Nein-Entscheidungen zum ausgewählten Text treffen.",
+  "name": "Schnelle Entscheidung"
+}

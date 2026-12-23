@@ -1,0 +1,11 @@
+{
+  "action.loadingMessage": "Jira-Issue wird erstellt…",
+  "action.title": "Jira-Vorgang erstellen",
+  "description": "Erstellt ein Jira-Ticket aus dem ausgewählten Text. Die erste Zeile wird zur Zusammenfassung, der Rest zur Beschreibung.",
+  "name": "Jira-Vorgang",
+  "option.apiToken.label": "API-Token",
+  "option.email.label": "E-Mail",
+  "option.issueType.label": "Issue-Typ",
+  "option.projectKey.label": "Projektschlüssel",
+  "option.siteUrl.label": "Website-URL"
+}

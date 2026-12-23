@@ -1,0 +1,7 @@
+{
+  "description": "Things 3 にすばやくタスクを追加。右クリックでクイック入力を表示します。",
+  "option.list.label": "プロジェクトまたはエリア（任意）",
+  "option.splitNotes.label": "1行目をタイトルにする（残りをメモにする）",
+  "option.tags.label": "タグ（任意）",
+  "option.when.label": "スケジュール"
+}

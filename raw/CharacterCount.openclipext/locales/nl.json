@@ -1,0 +1,5 @@
+{
+  "action.title": "Aantal tekens",
+  "description": "Telt de tekens in de geselecteerde tekst.",
+  "name": "Aantal tekens"
+}

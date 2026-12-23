@@ -1,0 +1,5 @@
+{
+  "action.title": "npm 検索",
+  "description": "npm レジストリで JavaScript パッケージを検索します。",
+  "name": "npm 検索"
+}

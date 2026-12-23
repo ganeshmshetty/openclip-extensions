@@ -1,0 +1,5 @@
+{
+  "action.title": "キャメルケース",
+  "description": "選択したテキストを camelCase に変換します。",
+  "name": "キャメルケース"
+}

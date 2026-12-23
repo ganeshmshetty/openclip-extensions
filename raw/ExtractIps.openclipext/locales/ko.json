@@ -1,0 +1,5 @@
+{
+  "action.title": "IP 추출",
+  "description": "정규식으로 모든 IPv4 주소를 추출하여 깔끔한 목록으로 만듭니다.",
+  "name": "IP 추출"
+}

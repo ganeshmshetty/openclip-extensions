@@ -1,0 +1,6 @@
+{
+  "action.title": "Convert Currency",
+  "description": "Convert world currencies directly inline based on current exchange rates.",
+  "name": "Currency Converter",
+  "option.targetCurrency.label": "Target Currency"
+}

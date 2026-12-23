@@ -1,0 +1,6 @@
+{
+  "action.title": "Ajouter à Tot",
+  "description": "Ajouter le texte sélectionné à une page Tot choisie.",
+  "name": "Ajouter à Tot",
+  "option.page.label": "Page Tot"
+}

@@ -1,43 +1,19 @@
 {
   "identifier": "com.openclip.copy-as-markdown",
-  "name": {
-    "en": "Copy as Markdown",
-    "zh-Hans": "复制为 Markdown",
-    "zh-Hant": "複製為 Markdown",
-    "ja": "Markdown としてコピー",
-    "fr": "Copier en Markdown"
-  },
-  "version": "1.1.0",
-  "minOpenClipVersion": "1.0.0",
+  "name": "%name%",
+  "version": "1.1.1",
+  "minOpenClipVersion": "1.13.0",
   "author": "OpenClip Team",
-  "description": {
-    "en": "Convert the selection's HTML to Markdown and copy it.",
-    "zh-Hans": "将选中文本的 HTML 转换为 Markdown 并复制到剪贴板。",
-    "zh-Hant": "將選取文字的 HTML 轉換為 Markdown 並複製到剪貼簿。",
-    "ja": "選択範囲の HTML を Markdown に変換してコピーします。",
-    "fr": "Convertit le code HTML sélectionné en Markdown et le copie."
-  },
+  "description": "%description%",
   "action": {
-    "title": {
-      "en": "Copy as Markdown",
-      "zh-Hans": "复制为 Markdown",
-      "zh-Hant": "複製為 Markdown",
-      "ja": "Markdown としてコピー",
-      "fr": "Copier en Markdown"
-    },
+    "title": "%action.title%",
     "icon": "icon.svg",
     "type": "javascript",
     "script": "dist/main.js",
     "options": [
       {
         "identifier": "headingStyle",
-        "label": {
-          "en": "Heading Style",
-          "zh-Hans": "标题样式",
-          "zh-Hant": "標題樣式",
-          "ja": "見出しスタイル",
-          "fr": "Style d'en-tête"
-        },
+        "label": "%action.option.headingStyle.label%",
         "type": "multiple",
         "values": [
           "atx",
@@ -47,13 +23,7 @@
       },
       {
         "identifier": "bulletListMarker",
-        "label": {
-          "en": "Bullet List Marker",
-          "zh-Hans": "项目符号标记",
-          "zh-Hant": "項目符號標記",
-          "ja": "箇条書きマーカー",
-          "fr": "Marqueur de liste à puces"
-        },
+        "label": "%action.option.bulletListMarker.label%",
         "type": "multiple",
         "values": [
           "*",
@@ -64,13 +34,7 @@
       },
       {
         "identifier": "emDelimiter",
-        "label": {
-          "en": "Emphasis Delimiter",
-          "zh-Hans": "斜体定界符",
-          "zh-Hant": "斜體定界符",
-          "ja": "強調区切り文字",
-          "fr": "Délimiteur d'emphase"
-        },
+        "label": "%action.option.emDelimiter.label%",
         "type": "multiple",
         "values": [
           "*",
@@ -80,13 +44,7 @@
       },
       {
         "identifier": "strongDelimiter",
-        "label": {
-          "en": "Strong Delimiter",
-          "zh-Hans": "粗体定界符",
-          "zh-Hant": "粗體定界符",
-          "ja": "太字区切り文字",
-          "fr": "Délimiteur de texte gras"
-        },
+        "label": "%action.option.strongDelimiter.label%",
         "type": "multiple",
         "values": [
           "**",
@@ -96,13 +54,7 @@
       },
       {
         "identifier": "linkStyle",
-        "label": {
-          "en": "Link Style",
-          "zh-Hans": "链接样式",
-          "zh-Hant": "連結樣式",
-          "ja": "リンクスタイル",
-          "fr": "Style de lien"
-        },
+        "label": "%action.option.linkStyle.label%",
         "type": "multiple",
         "values": [
           "inlined",
@@ -112,5 +64,6 @@
       }
     ],
     "output": "none"
-  }
+  },
+  "releaseNotes": "Localize strings with shared locale files."
 }

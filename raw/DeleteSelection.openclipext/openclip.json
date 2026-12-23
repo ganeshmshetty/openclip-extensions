@@ -1,33 +1,18 @@
 {
   "identifier": "com.openclip.deleteselection",
-  "name": {
-    "en": "Delete Selection",
-    "zh-Hans": "删除选中内容",
-    "zh-Hant": "刪除選取內容",
-    "ja": "選択範囲を削除",
-    "fr": "Supprimer la sélection"
-  },
-  "version": "1.2.0",
-  "minOpenClipVersion": "1.0.0",
+  "name": "%name%",
+  "version": "1.2.1",
+  "minOpenClipVersion": "1.13.0",
   "author": "OpenClip Team",
-  "description": {
-    "en": "Delete the selected text.",
-    "zh-Hans": "删除选中的文本。",
-    "zh-Hant": "刪除選取的文字。",
-    "ja": "選択したテキストを削除します。",
-    "fr": "Supprime le texte sélectionné."
-  },
+  "description": "%description%",
   "action": {
-    "title": {
-      "en": "Delete Selection",
-      "zh-Hans": "删除选中内容",
-      "zh-Hant": "刪除選取內容",
-      "ja": "選択範囲を削除",
-      "fr": "Supprimer la sélection"
-    },
+    "title": "%action.title%",
     "icon": "icon.svg",
     "type": "keypress",
     "keyPress": "forwarddelete",
-    "requirements": { "input": "editableSelection" }
-  }
+    "requirements": {
+      "input": "editableSelection"
+    }
+  },
+  "releaseNotes": "Localize strings with shared locale files."
 }

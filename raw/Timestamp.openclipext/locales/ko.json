@@ -1,0 +1,6 @@
+{
+  "action.title": "타임스탬프 삽입",
+  "description": "커서 위치에 현재 날짜와 시간을 붙여넣습니다.",
+  "name": "타임스탬프 삽입",
+  "option.format.label": "형식"
+}

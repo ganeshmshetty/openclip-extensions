@@ -1,0 +1,5 @@
+{
+  "action.title": "Spaties normaliseren",
+  "description": "Meerdere opeenvolgende spaties samenvoegen tot één spatie.",
+  "name": "Spaties normaliseren"
+}

@@ -1,0 +1,5 @@
+{
+  "action.title": "Recuento de caracteres",
+  "description": "Cuenta los caracteres del texto seleccionado.",
+  "name": "Recuento de caracteres"
+}

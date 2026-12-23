@@ -1,0 +1,5 @@
+{
+  "action.title": "Dédupliquer les lignes",
+  "description": "Supprime toutes les lignes en double du texte sélectionné.",
+  "name": "Dédupliquer les lignes"
+}

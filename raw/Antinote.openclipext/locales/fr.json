@@ -1,0 +1,4 @@
+{
+  "description": "Créer une nouvelle note dans Antinote ou ajouter à la note active.",
+  "option.defaultAction.label": "Action du clic gauche"
+}

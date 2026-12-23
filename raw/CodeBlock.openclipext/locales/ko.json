@@ -1,0 +1,5 @@
+{
+  "action.title": "코드 블록",
+  "description": "선택한 텍스트를 Markdown 코드 블록으로 서식 지정합니다.",
+  "name": "코드 블록"
+}

@@ -1,0 +1,5 @@
+{
+  "action.title": "Estrai email",
+  "description": "Estrai con regex tutti gli indirizzi email in un elenco pulito.",
+  "name": "Estrai email"
+}

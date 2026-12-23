@@ -1,0 +1,5 @@
+{
+  "action.title": "Extraire les numéros de téléphone",
+  "description": "Extrait tous les numéros de téléphone sous forme de liste propre.",
+  "name": "Extraire les numéros de téléphone"
+}

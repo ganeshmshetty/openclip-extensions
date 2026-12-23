@@ -1,0 +1,11 @@
+{
+  "action.subaction.bump-major.title": "Incrementa versione maggiore",
+  "action.subaction.bump-minor.title": "Incrementa versione minore",
+  "action.subaction.bump-patch.title": "Incrementa patch",
+  "action.subaction.bump-prerelease.option.preid.label": "Identificatore di pre-release (es. alpha, beta, rc)",
+  "action.subaction.bump-prerelease.option.prestart.label": "Primo numero di pre-release",
+  "action.subaction.bump-prerelease.title": "Incrementa pre-release",
+  "action.title": "Versione semantica",
+  "description": "Incrementa la parte maggiore, minore, patch o pre-release di una versione semantica selezionata.",
+  "name": "Versione semantica"
+}

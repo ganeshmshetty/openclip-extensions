@@ -1,0 +1,7 @@
+{
+  "action.subaction.decode.title": "URL 디코드",
+  "action.subaction.encode.title": "URL 인코딩",
+  "action.title": "URL 인코딩",
+  "description": "선택한 텍스트를 퍼센트 인코딩하거나 디코딩합니다.",
+  "name": "URL 인코딩"
+}

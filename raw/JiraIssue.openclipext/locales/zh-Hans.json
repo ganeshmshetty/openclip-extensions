@@ -1,0 +1,11 @@
+{
+  "action.loadingMessage": "正在创建 Jira 事务…",
+  "action.title": "创建 Jira 事务",
+  "description": "用所选文本创建 Jira 事务。第一行作为摘要，其余作为描述。",
+  "name": "Jira 事务",
+  "option.apiToken.label": "API 令牌",
+  "option.email.label": "电子邮件",
+  "option.issueType.label": "事务类型",
+  "option.projectKey.label": "项目键",
+  "option.siteUrl.label": "站点网址"
+}

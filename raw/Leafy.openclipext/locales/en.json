@@ -1,0 +1,9 @@
+{
+  "action.subaction.anki.title": "Add to Anki",
+  "action.subaction.anki.toast.message": "Saved to Leafy",
+  "action.subaction.define.title": "Look up",
+  "action.subaction.save.title": "Save",
+  "action.subaction.save.toast.message": "Saved to Leafy",
+  "action.subaction.translate.title": "Translate",
+  "description": "Look up, translate, or save the selected word with Leafy."
+}

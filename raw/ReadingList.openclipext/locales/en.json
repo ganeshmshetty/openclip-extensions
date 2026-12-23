@@ -1,0 +1,6 @@
+{
+  "action.title": "Reading List",
+  "action.toast.message": "Added to Reading List",
+  "description": "Save the selected URL to Safari Reading List.",
+  "name": "Add to Safari Reading List"
+}

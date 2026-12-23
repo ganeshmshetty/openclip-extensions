@@ -1,0 +1,5 @@
+{
+  "action.title": "Lignes de tâches",
+  "description": "Préfixe chaque ligne avec une case à cocher de tâche Markdown `- [ ] `.",
+  "name": "Lignes de tâches"
+}

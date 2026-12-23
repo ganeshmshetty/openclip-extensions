@@ -1,0 +1,8 @@
+{
+  "action.title": "Gedankenstriche bereinigen",
+  "description": "Bereinigt übermäßige KI-generierte Gedankenstriche und wandelt sie in natürliche Satzzeichen um.",
+  "name": "Gedankenstriche bereinigen",
+  "option.cleanDoubleHyphens.label": "Doppelte Bindestriche (--) bereinigen",
+  "option.cleanEnDashes.label": "Mit Leerzeichen versehene Halbgeviertstriche ( – ) bereinigen",
+  "option.style.label": "Ersetzungsstil"
+}

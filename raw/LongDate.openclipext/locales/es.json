@@ -1,0 +1,5 @@
+{
+  "action.title": "Fecha larga",
+  "description": "Pega la fecha de hoy escrita completa, como \"domingo, 25 de octubre de 2026\", en tu idioma.",
+  "name": "Fecha larga"
+}

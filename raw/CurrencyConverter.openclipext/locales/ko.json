@@ -1,0 +1,6 @@
+{
+  "action.title": "통화 변환",
+  "description": "현재 환율을 기준으로 전 세계 통화를 인라인에서 바로 변환합니다.",
+  "name": "환율 변환기",
+  "option.targetCurrency.label": "대상 통화"
+}

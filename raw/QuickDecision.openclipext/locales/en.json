@@ -1,0 +1,11 @@
+{
+  "action.option.affirmativeLabel.label": "Positive Label (Yes)",
+  "action.option.apiKey.label": "API Key",
+  "action.option.endpoint.label": "Endpoint URL",
+  "action.option.model.label": "Model",
+  "action.option.negativeLabel.label": "Negative Label (No)",
+  "action.option.question.label": "Question",
+  "action.title": "Quick Decision",
+  "description": "Make fast binary decisions on selected text.",
+  "name": "Quick Decision"
+}

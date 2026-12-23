@@ -1,0 +1,6 @@
+{
+  "action.title": "Inserir carimbo de data/hora",
+  "description": "Colar a data e hora atuais na posição do cursor.",
+  "name": "Inserir carimbo de data/hora",
+  "option.format.label": "Formato"
+}

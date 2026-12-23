@@ -1,0 +1,6 @@
+{
+  "action.loadingMessage": "正在下載縮圖…",
+  "action.title": "縮圖",
+  "description": "下載選取 YouTube 影片連結的最高解析度縮圖。",
+  "name": "YouTube 縮圖"
+}

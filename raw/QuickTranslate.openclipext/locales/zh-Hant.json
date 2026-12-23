@@ -1,0 +1,8 @@
+{
+  "action.title": "快速翻譯",
+  "description": "即時翻譯選取文字 — 在彈窗中預覽結果或直接就地貼上。完全免金鑰：自動偵測來源語言，在 Google、LibreTranslate、SimplyTranslate 和 Lingva 節點間自動容錯移轉。",
+  "name": "快速翻譯",
+  "option.alreadyTarget.label": "若文本已是該語言",
+  "option.secondLang.label": "次要語言（右鍵 / ⇧+單擊）",
+  "option.targetLang.label": "主要語言（單擊）"
+}

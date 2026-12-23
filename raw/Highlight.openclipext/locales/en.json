@@ -1,0 +1,5 @@
+{
+  "action.title": "Highlight",
+  "description": "Highlight the selected text with the frontmost app's own shortcut.",
+  "name": "Highlight"
+}

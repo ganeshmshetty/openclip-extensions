@@ -1,0 +1,10 @@
+{
+  "action.option.bulletListMarker.label": "項目符號標記",
+  "action.option.emDelimiter.label": "斜體定界符",
+  "action.option.headingStyle.label": "標題樣式",
+  "action.option.linkStyle.label": "連結樣式",
+  "action.option.strongDelimiter.label": "粗體定界符",
+  "action.title": "複製為 Markdown",
+  "description": "將選取文字的 HTML 轉換為 Markdown 並複製到剪貼簿。",
+  "name": "複製為 Markdown"
+}

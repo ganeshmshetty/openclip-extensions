@@ -1,0 +1,4 @@
+{
+  "description": "Aplica a cifra de substituição ROT13 ao texto selecionado.",
+  "name": "Cifra ROT13"
+}

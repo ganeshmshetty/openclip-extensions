@@ -1,0 +1,5 @@
+{
+  "action.title": "CONSTANT_CASE",
+  "description": "Geselecteerde tekst omzetten naar CONSTANT_CASE (screaming snake case).",
+  "name": "CONSTANT_CASE"
+}

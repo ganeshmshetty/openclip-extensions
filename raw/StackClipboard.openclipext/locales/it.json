@@ -1,0 +1,8 @@
+{
+  "action.secondaryToast.message": "Impilato in cima",
+  "action.title": "Impila",
+  "action.toast.message": "Impilato",
+  "description": "Impila il testo selezionato negli appunti. Fai clic destro o Maiusc-clic per impilarlo in cima.",
+  "name": "Impila negli appunti",
+  "option.separator.label": "Separatore"
+}

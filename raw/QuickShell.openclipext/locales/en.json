@@ -1,0 +1,8 @@
+{
+  "action.loadingMessage": "Running command…",
+  "action.title": "Quick Shell",
+  "description": "Run shell commands silently in the background with adaptive visual feedback, status toasts, and prepend/append options.",
+  "name": "Quick Shell",
+  "option.append.label": "Append Command",
+  "option.prepend.label": "Prepend Command"
+}

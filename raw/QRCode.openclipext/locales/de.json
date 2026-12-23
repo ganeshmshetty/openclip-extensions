@@ -1,0 +1,7 @@
+{
+  "action.title": "QR-Code",
+  "description": "Erzeugt einen QR-Code aus Text oder URL mit Live-Vorschau, Speichern, Kopieren und Ziehen.",
+  "name": "QR-Code",
+  "option.errorCorrection.label": "Fehlerkorrektur",
+  "option.format.label": "Format"
+}

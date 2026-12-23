@@ -1,0 +1,5 @@
+{
+  "action.title": "大文字小文字交互",
+  "description": "選択したテキストを aLtErNaTiNg CaSe（大文字小文字の交互）に変換します。",
+  "name": "大文字小文字交互"
+}

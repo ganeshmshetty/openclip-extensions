@@ -1,0 +1,8 @@
+{
+  "action.loadingMessage": "Executando comando…",
+  "action.title": "Shell rápido",
+  "description": "Executa comandos shell silenciosamente em segundo plano com feedback visual adaptativo, avisos de status e opções de prefixar/anexar.",
+  "name": "Shell rápido",
+  "option.append.label": "Adicionar comando ao final",
+  "option.prepend.label": "Prefixar comando"
+}

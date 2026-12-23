@@ -1,0 +1,8 @@
+{
+  "action.title": "Nettoyer les tirets cadratins",
+  "description": "Nettoyez les tirets cadratins excessifs générés par l'IA et convertissez-les en ponctuation naturelle.",
+  "name": "Nettoyer les tirets cadratins",
+  "option.cleanDoubleHyphens.label": "Nettoyer les doubles traits d'union (--)",
+  "option.cleanEnDashes.label": "Nettoyer les tirets moyens espacés ( – )",
+  "option.style.label": "Style de remplacement"
+}

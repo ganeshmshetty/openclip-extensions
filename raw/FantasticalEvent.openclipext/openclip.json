@@ -1,32 +1,15 @@
 {
   "identifier": "com.openclip.fantasticalevent",
-  "name": {
-    "en": "Fantastical Event",
-    "zh-Hans": "Fantastical 日程",
-    "zh-Hant": "Fantastical 行程",
-    "ja": "Fantastical イベント",
-    "fr": "Événement Fantastical"
-  },
-  "version": "1.1.1",
-  "minOpenClipVersion": "1.0.0",
+  "name": "%name%",
+  "version": "1.1.2",
+  "minOpenClipVersion": "1.13.0",
   "author": "OpenClip Team",
-  "description": {
-    "en": "Parse natural language calendar events in Fantastical.",
-    "zh-Hans": "使用 Fantastical 解析自然语言日历事件。",
-    "zh-Hant": "使用 Fantastical 解析自然語言行事曆行程。",
-    "ja": "Fantastical で自然言語のカレンダーイベントを解析します。",
-    "fr": "Créer des événements de calendrier en langage naturel dans Fantastical."
-  },
+  "description": "%description%",
   "action": {
-    "title": {
-      "en": "Fantastical Event",
-      "zh-Hans": "Fantastical 日程",
-      "zh-Hant": "Fantastical 行程",
-      "ja": "Fantastical イベント",
-      "fr": "Événement Fantastical"
-    },
+    "title": "%action.title%",
     "icon": "icon.svg",
     "type": "url",
     "url": "x-fantastical://parse?sentence={text}"
-  }
+  },
+  "releaseNotes": "Localize strings with shared locale files."
 }

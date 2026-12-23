@@ -1,0 +1,6 @@
+{
+  "action.toast.message": "Adicionado ao Droppy",
+  "description": "Coloca instantaneamente links, arquivos e notas de texto selecionados no Droppy com um clique.",
+  "name": "Enviar para Droppy",
+  "option.target.label": "Destino"
+}

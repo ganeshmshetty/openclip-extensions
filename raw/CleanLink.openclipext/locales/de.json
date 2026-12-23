@@ -1,0 +1,5 @@
+{
+  "action.title": "Link bereinigen",
+  "description": "Entfernt Tracking-Parameter, Affiliate-Tags und Marketing-Ballast aus URLs.",
+  "name": "Link bereinigen"
+}

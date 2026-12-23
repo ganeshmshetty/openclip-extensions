@@ -1,22 +1,10 @@
 {
   "identifier": "com.openclip.things",
-  "name": {
-    "en": "Things 3",
-    "zh-Hans": "Things 3",
-    "zh-Hant": "Things 3",
-    "ja": "Things 3",
-    "fr": "Things 3"
-  },
-  "version": "1.2.0",
-  "minOpenClipVersion": "1.1.0",
+  "name": "Things 3",
+  "version": "1.2.1",
+  "minOpenClipVersion": "1.13.0",
   "author": "OpenClip Team",
-  "description": {
-    "en": "Quickly add a to-do to Things 3, or right-click to open Quick Entry.",
-    "zh-Hans": "快速添加待办事项至 Things 3，或右键打开快捷输入面板。",
-    "zh-Hant": "快速新增待辦事項至 Things 3，或按右鍵開啟快速輸入面板。",
-    "ja": "Things 3 にすばやくタスクを追加。右クリックでクイック入力を表示します。",
-    "fr": "Ajoutez rapidement une tâche à Things 3, ou faites un clic droit pour ouvrir la saisie rapide."
-  },
+  "description": "%description%",
   "keywords": [
     "things",
     "things3",
@@ -36,13 +24,7 @@
   "options": [
     {
       "identifier": "when",
-      "label": {
-        "en": "Schedule for",
-        "zh-Hans": "计划时间",
-        "zh-Hant": "排程時間",
-        "ja": "スケジュール",
-        "fr": "Planifier pour"
-      },
+      "label": "%option.when.label%",
       "type": "multiple",
       "default": "inbox",
       "values": [
@@ -55,49 +37,25 @@
     },
     {
       "identifier": "splitNotes",
-      "label": {
-        "en": "First line as title (rest as notes)",
-        "zh-Hans": "首行作为标题（其余作为备注）",
-        "zh-Hant": "首行作為標題（其餘作為備忘）",
-        "ja": "1行目をタイトルにする（残りをメモにする）",
-        "fr": "Première ligne comme titre (le reste en notes)"
-      },
+      "label": "%option.splitNotes.label%",
       "type": "boolean",
       "default": "false"
     },
     {
       "identifier": "list",
-      "label": {
-        "en": "Project or Area (optional)",
-        "zh-Hans": "项目或区域（可选）",
-        "zh-Hant": "專案或區域（選填）",
-        "ja": "プロジェクトまたはエリア（任意）",
-        "fr": "Projet ou Domaine (facultatif)"
-      },
+      "label": "%option.list.label%",
       "type": "string",
       "default": ""
     },
     {
       "identifier": "tags",
-      "label": {
-        "en": "Tags (optional)",
-        "zh-Hans": "标签（可选）",
-        "zh-Hant": "標籤（選填）",
-        "ja": "タグ（任意）",
-        "fr": "Étiquettes (facultatif)"
-      },
+      "label": "%option.tags.label%",
       "type": "string",
       "default": ""
     }
   ],
   "action": {
-    "title": {
-      "en": "Things 3",
-      "zh-Hans": "Things 3",
-      "zh-Hant": "Things 3",
-      "ja": "Things 3",
-      "fr": "Things 3"
-    },
+    "title": "Things 3",
     "icon": "icon.svg",
     "type": "javascript",
     "script": "main.js",
@@ -110,5 +68,6 @@
       "タスク"
     ],
     "output": "none"
-  }
+  },
+  "releaseNotes": "Localize strings with shared locale files."
 }

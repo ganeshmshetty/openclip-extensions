@@ -1,0 +1,5 @@
+{
+  "action.title": "コードブロック",
+  "description": "選択したテキストを Markdown コードブロックとして整形します。",
+  "name": "コードブロック"
+}

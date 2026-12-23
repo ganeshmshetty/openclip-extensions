@@ -1,23 +1,11 @@
 {
   "identifier": "com.openclip.translate",
-  "name": {
-    "en": "Google Translate",
-    "zh-Hans": "Google 翻译",
-    "zh-Hant": "Google 翻譯",
-    "ja": "Google 翻訳",
-    "fr": "Google Traduction"
-  },
-  "version": "1.2.2",
-  "minOpenClipVersion": "1.1.0",
-  "releaseNotes": "Uses a monochrome 32x32 icon that follows the catalog guidelines.",
+  "name": "%name%",
+  "version": "1.2.3",
+  "minOpenClipVersion": "1.13.0",
+  "releaseNotes": "Localize strings with shared locale files.",
   "author": "OpenClip Team",
-  "description": {
-    "en": "Translate the selected text with Google Translate in the language you choose.",
-    "zh-Hans": "使用 Google 翻译将选中文本翻译为你选择的目标语言。",
-    "zh-Hant": "使用 Google 翻譯將選取文字翻譯為你選擇的目標語言。",
-    "ja": "選択したテキストを、指定した言語で Google 翻訳に送ります。",
-    "fr": "Traduire le texte sélectionné avec Google Traduction dans la langue de votre choix."
-  },
+  "description": "%description%",
   "keywords": [
     "translate",
     "translation",
@@ -31,13 +19,7 @@
   "options": [
     {
       "identifier": "targetLang",
-      "label": {
-        "en": "Translate to",
-        "zh-Hans": "翻译为",
-        "zh-Hant": "翻譯為",
-        "ja": "翻訳先",
-        "fr": "Traduire vers"
-      },
+      "label": "%option.targetLang.label%",
       "type": "multiple",
       "default": "English",
       "values": [
@@ -92,13 +74,7 @@
     }
   ],
   "action": {
-    "title": {
-      "en": "Google Translate",
-      "zh-Hans": "Google 翻译",
-      "zh-Hant": "Google 翻譯",
-      "ja": "Google 翻訳",
-      "fr": "Google Traduction"
-    },
+    "title": "%action.title%",
     "icon": "icon.svg",
     "type": "javascript",
     "script": "main.js",

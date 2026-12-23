@@ -1,0 +1,5 @@
+{
+  "action.title": "Estrai hashtag",
+  "description": "Estrae tutti gli #hashtag con regex in un elenco pulito.",
+  "name": "Estrai hashtag"
+}

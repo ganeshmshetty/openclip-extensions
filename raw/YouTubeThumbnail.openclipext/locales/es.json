@@ -1,0 +1,6 @@
+{
+  "action.loadingMessage": "Descargando miniatura…",
+  "action.title": "Miniatura",
+  "description": "Descarga la miniatura a resolución completa del enlace de vídeo de YouTube seleccionado.",
+  "name": "Miniatura de YouTube"
+}

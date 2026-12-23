@@ -1,0 +1,6 @@
+{
+  "action.title": "Tot に追記",
+  "description": "選択したテキストを Tot の指定ドットに追記します。",
+  "name": "Tot に追記",
+  "option.page.label": "Tot ページ"
+}

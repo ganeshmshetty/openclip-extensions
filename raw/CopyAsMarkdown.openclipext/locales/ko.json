@@ -1,0 +1,10 @@
+{
+  "action.option.bulletListMarker.label": "글머리 기호 표시",
+  "action.option.emDelimiter.label": "강조 구분자",
+  "action.option.headingStyle.label": "제목 스타일",
+  "action.option.linkStyle.label": "링크 스타일",
+  "action.option.strongDelimiter.label": "굵은 텍스트 구분 기호",
+  "action.title": "Markdown으로 복사",
+  "description": "선택 영역의 HTML을 Markdown으로 변환하여 복사합니다.",
+  "name": "Markdown으로 복사"
+}

@@ -1,0 +1,14 @@
+{
+  "action.loadingMessage": "Rendu de l'image de code…",
+  "action.title": "Image de code",
+  "description": "Transforme le code sélectionné en images PNG ou SVG stylisées avec 12 thèmes, hors ligne.",
+  "name": "Image de code",
+  "option.background.label": "Afficher l'arrière-plan",
+  "option.darkMode.label": "Mode sombre",
+  "option.format.label": "Format",
+  "option.lineNumbers.label": "Afficher les numéros de ligne",
+  "option.padding.label": "Marge (pixels)",
+  "option.scale.label": "Multiplicateur de résolution PNG",
+  "option.theme.label": "Thème",
+  "option.title.label": "Titre de fenêtre (facultatif)"
+}
