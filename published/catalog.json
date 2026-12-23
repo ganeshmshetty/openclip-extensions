@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22T17:56:52Z",
+  "updatedAt": "2026-12-23T14:14:36Z",
   "extensions": [
     {
       "id": "com.openclip.alternatingcase",
@@ -7,12 +7,13 @@
       "description": "Convert selected text to aLtErNaTiNg CaSe.",
       "author": "OpenClip Team",
       "icon": "icon.svg",
-      "version": "1.1.0",
+      "version": "1.1.1",
       "downloadCount": 151,
-      "downloadURL": "https://github.com/ganeshmshetty/openclip-extensions/releases/download/com.openclip.alternatingcase@1.1.0/AlternatingCase.openclipext.zip",
+      "downloadURL": "https://github.com/ganeshmshetty/openclip-extensions/releases/download/com.openclip.alternatingcase@1.1.1/AlternatingCase.openclipext.zip",
       "iconURL": "https://cdn.jsdelivr.net/gh/ganeshmshetty/openclip-extensions@main/published/icons/com.openclip.alternatingcase.svg",
-      "publishedAt": "2026-09-24T23:46:29+05:30",
-      "addedAt": "2026-08-20T21:44:44+05:30"
+      "publishedAt": "2026-12-23T19:36:24+05:30",
+      "addedAt": "2026-08-20T21:44:44+05:30",
+      "minOpenClipVersion": "1.13.0"
     },
     {
       "id": "com.openclip.anglebrackets",
@@ -20,12 +21,13 @@
       "description": "Wrap selected text in angle brackets.",
       "author": "OpenClip Team",
       "icon": "icon.svg",
-      "version": "1.1.0",
+      "version": "1.1.1",
       "downloadCount": 116,
-      "downloadURL": "https://github.com/ganeshmshetty/openclip-extensions/releases/download/com.openclip.anglebrackets@1.1.0/AngleBrackets.openclipext.zip",
+      "downloadURL": "https://github.com/ganeshmshetty/openclip-extensions/releases/download/com.openclip.anglebrackets@1.1.1/AngleBrackets.openclipext.zip",
       "iconURL": "https://cdn.jsdelivr.net/gh/ganeshmshetty/openclip-extensions@main/published/icons/com.openclip.anglebrackets.svg",
-      "publishedAt": "2026-09-24T23:46:29+05:30",
-      "addedAt": "2026-08-20T22:11:59+05:30"
+      "publishedAt": "2026-12-23T19:36:24+05:30",
+      "addedAt": "2026-08-20T22:11:59+05:30",
+      "minOpenClipVersion": "1.13.0"
     },
     {
       "id": "com.openclip.antinote",
@@ -33,12 +35,13 @@
       "description": "Create a new note in Antinote or append to the current note.",
       "author": "OpenClip Team",
       "icon": "icon.svg",
-      "version": "1.1.0",
+      "version": "1.1.1",
       "downloadCount": 194,
-      "downloadURL": "https://github.com/ganeshmshetty/openclip-extensions/releases/download/com.openclip.antinote@1.1.0/Antinote.openclipext.zip",
+      "downloadURL": "https://github.com/ganeshmshetty/openclip-extensions/releases/download/com.openclip.antinote@1.1.1/Antinote.openclipext.zip",
       "iconURL": "https://cdn.jsdelivr.net/gh/ganeshmshetty/openclip-extensions@main/published/icons/com.openclip.antinote.svg",
-      "publishedAt": "2026-09-24T23:46:29+05:30",
-      "addedAt": "2026-09-08T20:29:52+05:30"
+      "publishedAt": "2026-12-23T19:36:24+05:30",
+      "addedAt": "2026-09-08T20:29:52+05:30",
+      "minOpenClipVersion": "1.13.0"
     },
     {
       "id": "com.openclip.applemessages",
@@ -46,12 +49,13 @@
       "description": "Share selected text directly via Apple Messages.",
       "author": "OpenClip Team",
       "icon": "icon.svg",
-      "version": "1.1.0",
+      "version": "1.1.1",
       "downloadCount": 256,
-      "downloadURL": "https://github.com/ganeshmshetty/openclip-extensions/releases/download/com.openclip.applemessages@1.1.0/AppleMessages.openclipext.zip",
+      "downloadURL": "https://github.com/ganeshmshetty/openclip-extensions/releases/download/com.openclip.applemessages@1.1.1/AppleMessages.openclipext.zip",
       "iconURL": "https://cdn.jsdelivr.net/gh/ganeshmshetty/openclip-extensions@main/published/icons/com.openclip.applemessages.svg",
-      "publishedAt": "2026-09-24T23:46:29+05:30",
-      "addedAt": "2026-08-20T22:28:33+05:30"
+      "publishedAt": "2026-12-23T19:36:24+05:30",
+      "addedAt": "2026-08-20T22:28:33+05:30",
+      "minOpenClipVersion": "1.13.0"
     },
     {
       "id": "com.openclip.applemusic",
@@ -59,12 +63,13 @@
       "description": "Search Apple Music for the selected text.",
       "author": "OpenClip Team",
       "icon": "music.note",
-      "version": "1.2.0",
+      "version": "1.2.1",
       "downloadCount": 160,
-      "downloadURL": "https://github.com/ganeshmshetty/openclip-extensions/releases/download/com.openclip.applemusic@1.2.0/AppleMusic.openclipext.zip",
+      "downloadURL": "https://github.com/ganeshmshetty/openclip-extensions/releases/download/com.openclip.applemusic@1.2.1/AppleMusic.openclipext.zip",
       "iconURL": "https://cdn.jsdelivr.net/gh/ganeshmshetty/openclip-extensions@main/published/icons/com.openclip.applemusic.svg",
-      "publishedAt": "2026-09-24T23:46:29+05:30",
-      "addedAt": "2026-08-05T22:25:01+05:30"
+      "publishedAt": "2026-12-23T19:36:24+05:30",
+      "addedAt": "2026-08-05T22:25:01+05:30",
+      "minOpenClipVersion": "1.13.0"
     },
     {
       "id": "com.openclip.applereminders",
@@ -72,25 +77,27 @@
       "description": "Quick add a new reminder task to Apple Reminders.",
       "author": "OpenClip Team",
       "icon": "icon.svg",
-      "version": "1.1.0",
+      "version": "1.1.1",
       "downloadCount": 479,
-      "downloadURL": "https://github.com/ganeshmshetty/openclip-extensions/releases/download/com.openclip.applereminders@1.1.0/AppleReminders.openclipext.zip",
+      "downloadURL": "https://github.com/ganeshmshetty/openclip-extensions/releases/download/com.openclip.applereminders@1.1.1/AppleReminders.openclipext.zip",
       "iconURL": "https://cdn.jsdelivr.net/gh/ganeshmshetty/openclip-extensions@main/published/icons/com.openclip.applereminders.svg",
-      "publishedAt": "2026-09-24T23:46:29+05:30",
-      "addedAt": "2026-08-20T22:28:33+05:30"
+      "publishedAt": "2026-12-23T19:36:24+05:30",
+      "addedAt": "2026-08-20T22:28:33+05:30",
+      "minOpenClipVersion": "1.13.0"
     },
     {
       "id": "io.appwrite.openclip",
       "name": "Appwrite",
       "description": "Use the selection with your Appwrite project: execute a Function on it and use the reply.",
-      "author": "Matej \"Meldiron\" Ba\u010do",
+      "author": "Matej \"Meldiron\" Bačo",
       "icon": "icon.svg",
-      "version": "1.1.0",
+      "version": "1.1.1",
       "downloadCount": 26,
-      "downloadURL": "https://github.com/ganeshmshetty/openclip-extensions/releases/download/io.appwrite.openclip@1.1.0/Appwrite.openclipext.zip",
+      "downloadURL": "https://github.com/ganeshmshetty/openclip-extensions/releases/download/io.appwrite.openclip@1.1.1/Appwrite.openclipext.zip",
       "iconURL": "https://cdn.jsdelivr.net/gh/ganeshmshetty/openclip-extensions@main/published/icons/io.appwrite.openclip.svg",
-      "publishedAt": "2026-09-24T23:46:29+05:30",
-      "addedAt": "2026-09-10T00:47:52+05:30"
+      "publishedAt": "2026-12-23T19:36:24+05:30",
+      "addedAt": "2026-09-10T00:47:52+05:30",
+      "minOpenClipVersion": "1.13.0"
     },
     {
       "id": "com.openclip.base64",
@@ -98,12 +105,13 @@
       "description": "Encode or decode the selected text as Base64.",
       "author": "OpenClip Team",
       "icon": "icon.svg",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "downloadCount": 89,
-      "downloadURL": "https://github.com/ganeshmshetty/openclip-extensions/releases/download/com.openclip.base64@1.0.0/Base64.openclipext.zip",
+      "downloadURL": "https://github.com/ganeshmshetty/openclip-extensions/releases/download/com.openclip.base64@1.0.1/Base64.openclipext.zip",
       "iconURL": "https://cdn.jsdelivr.net/gh/ganeshmshetty/openclip-extensions@main/published/icons/com.openclip.base64.svg",
-      "publishedAt": "2026-10-08T15:53:43+05:30",
-      "addedAt": "2026-10-08T15:53:43+05:30"
+      "publishedAt": "2026-12-23T19:36:24+05:30",
+      "addedAt": "2026-10-08T15:53:43+05:30",
+      "minOpenClipVersion": "1.13.0"
     },
     {
       "id": "com.openclip.bearnotes",
@@ -111,12 +119,13 @@
       "description": "Create a new note in Bear.",
       "author": "OpenClip Team",
       "icon": "icon.svg",
-      "version": "1.1.0",
+      "version": "1.1.1",
       "downloadCount": 73,
-      "downloadURL": "https://github.com/ganeshmshetty/openclip-extensions/releases/download/com.openclip.bearnotes@1.1.0/BearNotes.openclipext.zip",
+      "downloadURL": "https://github.com/ganeshmshetty/openclip-extensions/releases/download/com.openclip.bearnotes@1.1.1/BearNotes.openclipext.zip",
       "iconURL": "https://cdn.jsdelivr.net/gh/ganeshmshetty/openclip-extensions@main/published/icons/com.openclip.bearnotes.svg",
-      "publishedAt": "2026-09-24T23:46:29+05:30",
-      "addedAt": "2026-08-20T22:28:33+05:30"
+      "publishedAt": "2026-12-23T19:36:24+05:30",
+      "addedAt": "2026-08-20T22:28:33+05:30",
+      "minOpenClipVersion": "1.13.0"
     },
     {
       "id": "com.openclip.bitly",
@@ -124,12 +133,13 @@
       "description": "Shorten a selected URL with Bitly and return the shortened URL as text.",
       "author": "OpenClip Team",
       "icon": "icon.svg",
-      "version": "1.1.0",
+      "version": "1.1.1",
       "downloadCount": 62,
-      "downloadURL": "https://github.com/ganeshmshetty/openclip-extensions/releases/download/com.openclip.bitly@1.1.0/Bitly.openclipext.zip",
+      "downloadURL": "https://github.com/ganeshmshetty/openclip-extensions/releases/download/com.openclip.bitly@1.1.1/Bitly.openclipext.zip",
       "iconURL": "https://cdn.jsdelivr.net/gh/ganeshmshetty/openclip-extensions@main/published/icons/com.openclip.bitly.svg",
-      "publishedAt": "2026-10-03T20:43:55+05:30",
-      "addedAt": "2026-10-01T23:38:29+05:30"
+      "publishedAt": "2026-12-23T19:36:24+05:30",
+      "addedAt": "2026-10-01T23:38:29+05:30",
+      "minOpenClipVersion": "1.13.0"
     },
     {
       "id": "io.github.s010s.openclip.bob",
@@ -137,12 +147,13 @@
       "description": "Translate selected text in Bob using your existing translation services.",
       "author": "s010s",
       "icon": "icon.svg",
-      "version": "1.1.1",
+      "version": "1.1.2",
       "downloadCount": 436,
-      "downloadURL": "https://github.com/ganeshmshetty/openclip-extensions/releases/download/io.github.s010s.openclip.bob@1.1.1/Bob.openclipext.zip",
+      "downloadURL": "https://github.com/ganeshmshetty/openclip-extensions/releases/download/io.github.s010s.openclip.bob@1.1.2/Bob.openclipext.zip",
       "iconURL": "https://cdn.jsdelivr.net/gh/ganeshmshetty/openclip-extensions@main/published/icons/io.github.s010s.openclip.bob.svg",
-      "publishedAt": "2026-10-16T21:09:15+05:30",
-      "addedAt": "2026-09-08T08:15:57+05:30"
+      "publishedAt": "2026-12-23T19:36:24+05:30",
+      "addedAt": "2026-09-08T08:15:57+05:30",
+      "minOpenClipVersion": "1.13.0"
     },
     {
       "id": "com.openclip.bold",
@@ -150,12 +161,13 @@
       "description": "Toggle bold formatting in rich text editors.",
       "author": "OpenClip Team",
       "icon": "bold",
-      "version": "1.2.0",
+      "version": "1.2.1",
       "downloadCount": 301,
-      "downloadURL": "https://github.com/ganeshmshetty/openclip-extensions/releases/download/com.openclip.bold@1.2.0/Bold.openclipext.zip",
+      "downloadURL": "https://github.com/ganeshmshetty/openclip-extensions/releases/download/com.openclip.bold@1.2.1/Bold.openclipext.zip",
       "iconURL": "https://cdn.jsdelivr.net/gh/ganeshmshetty/openclip-extensions@main/published/icons/com.openclip.bold.svg",
-      "publishedAt": "2026-10-03T20:43:55+05:30",
-      "addedAt": "2026-08-21T21:29:28+05:30"
+      "publishedAt": "2026-12-23T19:36:24+05:30",
+      "addedAt": "2026-08-21T21:29:28+05:30",
+      "minOpenClipVersion": "1.13.0"
     },
     {
       "id": "com.openclip.bulletlines",
@@ -163,12 +175,13 @@
       "description": "Convert plain lines into a Markdown bullet list.",
       "author": "OpenClip Team",
       "icon": "icon.svg",
-      "version": "1.1.0",
+      "version": "1.1.1",
       "downloadCount": 322,
-      "downloadURL": "https://github.com/ganeshmshetty/openclip-extensions/releases/download/com.openclip.bulletlines@1.1.0/BulletLines.openclipext.zip",
+      "downloadURL": "https://github.com/ganeshmshetty/openclip-extensions/releases/download/com.openclip.bulletlines@1.1.1/BulletLines.openclipext.zip",
       "iconURL": "https://cdn.jsdelivr.net/gh/ganeshmshetty/openclip-extensions@main/published/icons/com.openclip.bulletlines.svg",
-      "publishedAt": "2026-09-24T23:46:29+05:30",
-      "addedAt": "2026-08-20T22:07:34+05:30"
+      "publishedAt": "2026-12-23T19:36:24+05:30",
+      "addedAt": "2026-08-20T22:07:34+05:30",
+      "minOpenClipVersion": "1.13.0"
     },
     {
       "id": "com.openclip.call",
@@ -176,12 +189,13 @@
       "description": "Call the selected phone number via iPhone or FaceTime.",
       "author": "OpenClip Team",
       "icon": "icon.svg",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "downloadCount": 67,
-      "downloadURL": "https://github.com/ganeshmshetty/openclip-extensions/releases/download/com.openclip.call@1.0.0/Call.openclipext.zip",
+      "downloadURL": "https://github.com/ganeshmshetty/openclip-extensions/releases/download/com.openclip.call@1.0.1/Call.openclipext.zip",
       "iconURL": "https://cdn.jsdelivr.net/gh/ganeshmshetty/openclip-extensions@main/published/icons/com.openclip.call.svg",
-      "publishedAt": "2026-10-08T15:50:56+05:30",
-      "addedAt": "2026-10-08T15:50:56+05:30"
+      "publishedAt": "2026-12-23T19:36:24+05:30",
+      "addedAt": "2026-10-08T15:50:56+05:30",
+      "minOpenClipVersion": "1.13.0"
     },
     {
       "id": "com.openclip.camelcase",
@@ -189,12 +203,13 @@
       "description": "Convert selected text to camelCase.",
       "author": "OpenClip Team",
       "icon": "icon.svg",
-      "version": "1.1.0",
+      "version": "1.1.1",
       "downloadCount": 136,
-      "downloadURL": "https://github.com/ganeshmshetty/openclip-extensions/releases/download/com.openclip.camelcase@1.1.0/CamelCase.openclipext.zip",
+      "downloadURL": "https://github.com/ganeshmshetty/openclip-extensions/releases/download/com.openclip.camelcase@1.1.1/CamelCase.openclipext.zip",
       "iconURL": "https://cdn.jsdelivr.net/gh/ganeshmshetty/openclip-extensions@main/published/icons/com.openclip.camelcase.svg",
-      "publishedAt": "2026-09-24T23:46:29+05:30",
-      "addedAt": "2026-08-20T21:44:44+05:30"
+      "publishedAt": "2026-12-23T19:36:24+05:30",
+      "addedAt": "2026-08-20T21:44:44+05:30",
+      "minOpenClipVersion": "1.13.0"
     },
     {
       "id": "com.openclip.caniuse",
@@ -202,12 +217,13 @@
       "description": "Browser compatibility table lookup on Can I Use.",
       "author": "OpenClip Team",
       "icon": "icon.svg",
-      "version": "1.1.0",
+      "version": "1.1.1",
       "downloadCount": 64,
-      "downloadURL": "https://github.com/ganeshmshetty/openclip-extensions/releases/download/com.openclip.caniuse@1.1.0/CanIUse.openclipext.zip",
+      "downloadURL": "https://github.com/ganeshmshetty/openclip-extensions/releases/download/com.openclip.caniuse@1.1.1/CanIUse.openclipext.zip",
       "iconURL": "https://cdn.jsdelivr.net/gh/ganeshmshetty/openclip-extensions@main/published/icons/com.openclip.caniuse.svg",
-      "publishedAt": "2026-09-24T23:46:29+05:30",
-      "addedAt": "2026-08-20T22:24:26+05:30"
+      "publishedAt": "2026-12-23T19:36:24+05:30",
+      "addedAt": "2026-08-20T22:24:26+05:30",
+      "minOpenClipVersion": "1.13.0"
     },
     {
       "id": "com.openclip.capitalizewords",
@@ -215,12 +231,13 @@
       "description": "Capitalize the first letter of every word.",
       "author": "OpenClip Team",
       "icon": "icon.svg",
-      "version": "1.1.2",
+      "version": "1.1.3",
       "downloadCount": 803,
-      "downloadURL": "https://github.com/ganeshmshetty/openclip-extensions/releases/download/com.openclip.capitalizewords@1.1.2/CapitalizeWords.openclipext.zip",
+      "downloadURL": "https://github.com/ganeshmshetty/openclip-extensions/releases/download/com.openclip.capitalizewords@1.1.3/CapitalizeWords.openclipext.zip",
       "iconURL": "https://cdn.jsdelivr.net/gh/ganeshmshetty/openclip-extensions@main/published/icons/com.openclip.capitalizewords.svg",
-      "publishedAt": "2026-11-06T00:00:34+05:30",
-      "addedAt": "2026-08-20T21:44:44+05:30"
+      "publishedAt": "2026-12-23T19:36:24+05:30",
+      "addedAt": "2026-08-20T21:44:44+05:30",
+      "minOpenClipVersion": "1.13.0"
     },
     {
       "id": "com.openclip.charactercount",
@@ -228,12 +245,13 @@
       "description": "Count the characters in the selected text.",
       "author": "OpenClip Team",
       "icon": "icon.svg",
-      "version": "1.2.0",
+      "version": "1.2.1",
       "downloadCount": 407,
-      "downloadURL": "https://github.com/ganeshmshetty/openclip-extensions/releases/download/com.openclip.charactercount@1.2.0/CharacterCount.openclipext.zip",
+      "downloadURL": "https://github.com/ganeshmshetty/openclip-extensions/releases/download/com.openclip.charactercount@1.2.1/CharacterCount.openclipext.zip",
       "iconURL": "https://cdn.jsdelivr.net/gh/ganeshmshetty/openclip-extensions@main/published/icons/com.openclip.charactercount.svg",
-      "publishedAt": "2026-09-24T23:46:29+05:30",
-      "addedAt": "2026-08-20T22:15:43+05:30"
+      "publishedAt": "2026-12-23T19:36:24+05:30",
+      "addedAt": "2026-08-20T22:15:43+05:30",
+      "minOpenClipVersion": "1.13.0"
     },
     {
       "id": "com.openclip.cleanemdashes",
@@ -241,12 +259,13 @@
       "description": "Clean up excessive AI-generated em-dashes and convert them into natural punctuation.",
       "author": "OpenClip Team",
       "icon": "icon.svg",
-      "version": "1.1.0",
+      "version": "1.1.1",
       "downloadCount": 982,
-      "downloadURL": "https://github.com/ganeshmshetty/openclip-extensions/releases/download/com.openclip.cleanemdashes@1.1.0/CleanEmDashes.openclipext.zip",
+      "downloadURL": "https://github.com/ganeshmshetty/openclip-extensions/releases/download/com.openclip.cleanemdashes@1.1.1/CleanEmDashes.openclipext.zip",
       "iconURL": "https://cdn.jsdelivr.net/gh/ganeshmshetty/openclip-extensions@main/published/icons/com.openclip.cleanemdashes.svg",
-      "publishedAt": "2026-09-24T23:46:29+05:30",
-      "addedAt": "2026-09-13T21:36:54+05:30"
+      "publishedAt": "2026-12-23T19:36:24+05:30",
+      "addedAt": "2026-09-13T21:36:54+05:30",
+      "minOpenClipVersion": "1.13.0"
     },
     {
       "id": "com.openclip.cleanlink",
@@ -254,12 +273,13 @@
       "description": "Strip tracking parameters, affiliate tags, and marketing junk from URLs.",
       "author": "OpenClip Team",
       "icon": "icon.svg",
-      "version": "1.1.0",
+      "version": "1.1.1",
       "downloadCount": 336,
-      "downloadURL": "https://github.com/ganeshmshetty/openclip-extensions/releases/download/com.openclip.cleanlink@1.1.0/CleanLink.openclipext.zip",
+      "downloadURL": "https://github.com/ganeshmshetty/openclip-extensions/releases/download/com.openclip.cleanlink@1.1.1/CleanLink.openclipext.zip",
       "iconURL": "https://cdn.jsdelivr.net/gh/ganeshmshetty/openclip-extensions@main/published/icons/com.openclip.cleanlink.svg",
-      "publishedAt": "2026-10-29T12:46:30+05:30",
-      "addedAt": "2026-10-03T00:45:37+05:30"
+      "publishedAt": "2026-12-23T19:36:24+05:30",
+      "addedAt": "2026-10-03T00:45:37+05:30",
+      "minOpenClipVersion": "1.13.0"
     },
     {
       "id": "com.openclip.codeblock",
@@ -267,12 +287,13 @@
       "description": "Format selected text as a Markdown code block.",
       "author": "OpenClip Team",
       "icon": "icon.svg",
-      "version": "1.1.0",
+      "version": "1.1.1",
       "downloadCount": 217,
-      "downloadURL": "https://github.com/ganeshmshetty/openclip-extensions/releases/download/com.openclip.codeblock@1.1.0/CodeBlock.openclipext.zip",
+      "downloadURL": "https://github.com/ganeshmshetty/openclip-extensions/releases/download/com.openclip.codeblock@1.1.1/CodeBlock.openclipext.zip",
       "iconURL": "https://cdn.jsdelivr.net/gh/ganeshmshetty/openclip-extensions@main/published/icons/com.openclip.codeblock.svg",
-      "publishedAt": "2026-09-24T23:46:29+05:30",
-      "addedAt": "2026-08-20T22:11:59+05:30"
+      "publishedAt": "2026-12-23T19:36:24+05:30",
+      "addedAt": "2026-08-20T22:11:59+05:30",
+      "minOpenClipVersion": "1.13.0"
     },
     {
       "id": "com.openclip.code-image",
@@ -280,12 +301,13 @@
       "description": "Turn selected code into styled PNG or SVG images with 12 themes, offline.",
       "author": "OpenClip Team",
       "icon": "icon.svg",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "downloadCount": 45,
-      "downloadURL": "https://github.com/ganeshmshetty/openclip-extensions/releases/download/com.openclip.code-image@1.0.0/CodeImage.openclipext.zip",
+      "downloadURL": "https://github.com/ganeshmshetty/openclip-extensions/releases/download/com.openclip.code-image@1.0.1/CodeImage.openclipext.zip",
       "iconURL": "https://cdn.jsdelivr.net/gh/ganeshmshetty/openclip-extensions@main/published/icons/com.openclip.code-image.svg",
-      "publishedAt": "2026-11-28T22:08:51+05:30",
-      "addedAt": "2026-11-28T22:08:51+05:30"
+      "publishedAt": "2026-12-23T19:36:24+05:30",
+      "addedAt": "2026-11-28T22:08:51+05:30",
+      "minOpenClipVersion": "1.13.0"
     },
     {
       "id": "com.openclip.colorpeek",
@@ -293,12 +315,13 @@
       "description": "Previews a hex color in the selection as a swatch. Only selections containing a hex code show the action.",
       "author": "OpenClip Team",
       "icon": "paintpalette",
-      "version": "1.0.1",
+      "version": "1.0.2",
       "downloadCount": 103,
-      "downloadURL": "https://github.com/ganeshmshetty/openclip-extensions/releases/download/com.openclip.colorpeek@1.0.1/ColorPeek.openclipext.zip",
+      "downloadURL": "https://github.com/ganeshmshetty/openclip-extensions/releases/download/com.openclip.colorpeek@1.0.2/ColorPeek.openclipext.zip",
       "iconURL": "https://cdn.jsdelivr.net/gh/ganeshmshetty/openclip-extensions@main/published/icons/com.openclip.colorpeek.svg",
-      "publishedAt": "2026-11-16T16:41:38+05:30",
-      "addedAt": "2026-11-15T21:45:21+05:30"
+      "publishedAt": "2026-12-23T19:36:24+05:30",
+      "addedAt": "2026-11-15T21:45:21+05:30",
+      "minOpenClipVersion": "1.13.0"
     },
     {
       "id": "com.openclip.constantcase",
@@ -306,12 +329,13 @@
       "description": "Convert selected text to CONSTANT_CASE (screaming snake case).",
       "author": "OpenClip Team",
       "icon": "icon.svg",
-      "version": "1.1.0",
+      "version": "1.1.1",
       "downloadCount": 102,
-      "downloadURL": "https://github.com/ganeshmshetty/openclip-extensions/releases/download/com.openclip.constantcase@1.1.0/ConstantCase.openclipext.zip",
+      "downloadURL": "https://github.com/ganeshmshetty/openclip-extensions/releases/download/com.openclip.constantcase@1.1.1/ConstantCase.openclipext.zip",
       "iconURL": "https://cdn.jsdelivr.net/gh/ganeshmshetty/openclip-extensions@main/published/icons/com.openclip.constantcase.svg",
-      "publishedAt": "2026-09-24T23:46:29+05:30",
-      "addedAt": "2026-08-20T21:44:44+05:30"
+      "publishedAt": "2026-12-23T19:36:24+05:30",
+      "addedAt": "2026-08-20T21:44:44+05:30",
+      "minOpenClipVersion": "1.13.0"
     },
     {
       "id": "com.openclip.copy-as-markdown",
@@ -319,12 +343,13 @@
       "description": "Convert the selection's HTML to Markdown and copy it.",
       "author": "OpenClip Team",
       "icon": "icon.svg",
-      "version": "1.1.0",
+      "version": "1.1.1",
       "downloadCount": 718,
-      "downloadURL": "https://github.com/ganeshmshetty/openclip-extensions/releases/download/com.openclip.copy-as-markdown@1.1.0/CopyAsMarkdown.openclipext.zip",
+      "downloadURL": "https://github.com/ganeshmshetty/openclip-extensions/releases/download/com.openclip.copy-as-markdown@1.1.1/CopyAsMarkdown.openclipext.zip",
       "iconURL": "https://cdn.jsdelivr.net/gh/ganeshmshetty/openclip-extensions@main/published/icons/com.openclip.copy-as-markdown.svg",
-      "publishedAt": "2026-09-24T23:46:29+05:30",
-      "addedAt": "2026-08-22T10:44:48+05:30"
+      "publishedAt": "2026-12-23T19:36:24+05:30",
+      "addedAt": "2026-08-22T10:44:48+05:30",
+      "minOpenClipVersion": "1.13.0"
     },
     {
       "id": "com.openclip.craftdocs",
@@ -332,12 +357,13 @@
       "description": "Add selected text to Craft documents.",
       "author": "OpenClip Team",
       "icon": "icon.svg",
-      "version": "1.1.0",
+      "version": "1.1.1",
       "downloadCount": 86,
-      "downloadURL": "https://github.com/ganeshmshetty/openclip-extensions/releases/download/com.openclip.craftdocs@1.1.0/CraftDocs.openclipext.zip",
+      "downloadURL": "https://github.com/ganeshmshetty/openclip-extensions/releases/download/com.openclip.craftdocs@1.1.1/CraftDocs.openclipext.zip",
       "iconURL": "https://cdn.jsdelivr.net/gh/ganeshmshetty/openclip-extensions@main/published/icons/com.openclip.craftdocs.svg",
-      "publishedAt": "2026-09-24T23:46:29+05:30",
-      "addedAt": "2026-08-20T22:28:33+05:30"
+      "publishedAt": "2026-12-23T19:36:24+05:30",
+      "addedAt": "2026-08-20T22:28:33+05:30",
+      "minOpenClipVersion": "1.13.0"
     },
     {
       "id": "com.openclip.curlybrackets",
@@ -345,12 +371,13 @@
       "description": "Wrap selected text in curly brackets.",
       "author": "OpenClip Team",
       "icon": "icon.svg",
-      "version": "1.1.0",
+      "version": "1.1.1",
       "downloadCount": 115,
-      "downloadURL": "https://github.com/ganeshmshetty/openclip-extensions/releases/download/com.openclip.curlybrackets@1.1.0/CurlyBrackets.openclipext.zip",
+      "downloadURL": "https://github.com/ganeshmshetty/openclip-extensions/releases/download/com.openclip.curlybrackets@1.1.1/CurlyBrackets.openclipext.zip",
       "iconURL": "https://cdn.jsdelivr.net/gh/ganeshmshetty/openclip-extensions@main/published/icons/com.openclip.curlybrackets.svg",
-      "publishedAt": "2026-09-24T23:46:29+05:30",
-      "addedAt": "2026-08-20T22:11:59+05:30"
+      "publishedAt": "2026-12-23T19:36:24+05:30",
+      "addedAt": "2026-08-20T22:11:59+05:30",
+      "minOpenClipVersion": "1.13.0"
     },
     {
       "id": "com.openclip.currency-converter",
@@ -358,12 +385,13 @@
       "description": "Convert world currencies directly inline based on current exchange rates.",
       "author": "OpenClip Team",
       "icon": "icon.svg",
-      "version": "1.1.0",
+      "version": "1.1.1",
       "downloadCount": 356,
-      "downloadURL": "https://github.com/ganeshmshetty/openclip-extensions/releases/download/com.openclip.currency-converter@1.1.0/CurrencyConverter.openclipext.zip",
+      "downloadURL": "https://github.com/ganeshmshetty/openclip-extensions/releases/download/com.openclip.currency-converter@1.1.1/CurrencyConverter.openclipext.zip",
       "iconURL": "https://cdn.jsdelivr.net/gh/ganeshmshetty/openclip-extensions@main/published/icons/com.openclip.currency-converter.svg",
-      "publishedAt": "2026-09-24T23:46:29+05:30",
-      "addedAt": "2026-09-11T11:32:34+05:30"
+      "publishedAt": "2026-12-23T19:36:24+05:30",
+      "addedAt": "2026-09-11T11:32:34+05:30",
+      "minOpenClipVersion": "1.13.0"
     },
     {
       "id": "com.openclip.dash",
@@ -371,12 +399,13 @@
       "description": "Search API documentation in Dash.",
       "author": "OpenClip Team",
       "icon": "icon.svg",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "downloadCount": 26,
-      "downloadURL": "https://github.com/ganeshmshetty/openclip-extensions/releases/download/com.openclip.dash@1.0.0/Dash.openclipext.zip",
+      "downloadURL": "https://github.com/ganeshmshetty/openclip-extensions/releases/download/com.openclip.dash@1.0.1/Dash.openclipext.zip",
       "iconURL": "https://cdn.jsdelivr.net/gh/ganeshmshetty/openclip-extensions@main/published/icons/com.openclip.dash.svg",
-      "publishedAt": "2026-10-08T15:52:14+05:30",
-      "addedAt": "2026-10-08T15:52:14+05:30"
+      "publishedAt": "2026-12-23T19:36:24+05:30",
+      "addedAt": "2026-10-08T15:52:14+05:30",
+      "minOpenClipVersion": "1.13.0"
     },
     {
       "id": "com.openclip.deduplicatelines",
@@ -384,12 +413,13 @@
       "description": "Remove all duplicate lines from the selection.",
       "author": "OpenClip Team",
       "icon": "icon.svg",
-      "version": "1.1.0",
+      "version": "1.1.1",
       "downloadCount": 162,
-      "downloadURL": "https://github.com/ganeshmshetty/openclip-extensions/releases/download/com.openclip.deduplicatelines@1.1.0/DeduplicateLines.openclipext.zip",
+      "downloadURL": "https://github.com/ganeshmshetty/openclip-extensions/releases/download/com.openclip.deduplicatelines@1.1.1/DeduplicateLines.openclipext.zip",
       "iconURL": "https://cdn.jsdelivr.net/gh/ganeshmshetty/openclip-extensions@main/published/icons/com.openclip.deduplicatelines.svg",
-      "publishedAt": "2026-09-24T23:46:29+05:30",
-      "addedAt": "2026-08-20T22:07:34+05:30"
+      "publishedAt": "2026-12-23T19:36:24+05:30",
+      "addedAt": "2026-08-20T22:07:34+05:30",
+      "minOpenClipVersion": "1.13.0"
     },
     {
       "id": "com.openclip.deleteselection",
@@ -397,12 +427,13 @@
       "description": "Delete the selected text.",
       "author": "OpenClip Team",
       "icon": "icon.svg",
-      "version": "1.2.0",
+      "version": "1.2.1",
       "downloadCount": 232,
-      "downloadURL": "https://github.com/ganeshmshetty/openclip-extensions/releases/download/com.openclip.deleteselection@1.2.0/DeleteSelection.openclipext.zip",
+      "downloadURL": "https://github.com/ganeshmshetty/openclip-extensions/releases/download/com.openclip.deleteselection@1.2.1/DeleteSelection.openclipext.zip",
       "iconURL": "https://cdn.jsdelivr.net/gh/ganeshmshetty/openclip-extensions@main/published/icons/com.openclip.deleteselection.svg",
-      "publishedAt": "2026-10-03T20:43:55+05:30",
-      "addedAt": "2026-08-20T22:20:25+05:30"
+      "publishedAt": "2026-12-23T19:36:24+05:30",
+      "addedAt": "2026-08-20T22:20:25+05:30",
+      "minOpenClipVersion": "1.13.0"
     },
     {
       "id": "com.openclip.devdocs",
@@ -410,12 +441,13 @@
       "description": "Instant unified API documentation search on DevDocs.",
       "author": "OpenClip Team",
       "icon": "icon.svg",
-      "version": "1.1.0",
+      "version": "1.1.1",
       "downloadCount": 48,
-      "downloadURL": "https://github.com/ganeshmshetty/openclip-extensions/releases/download/com.openclip.devdocs@1.1.0/DevDocsSearch.openclipext.zip",
+      "downloadURL": "https://github.com/ganeshmshetty/openclip-extensions/releases/download/com.openclip.devdocs@1.1.1/DevDocsSearch.openclipext.zip",
       "iconURL": "https://cdn.jsdelivr.net/gh/ganeshmshetty/openclip-extensions@main/published/icons/com.openclip.devdocs.svg",
-      "publishedAt": "2026-09-24T23:46:29+05:30",
-      "addedAt": "2026-08-20T22:24:26+05:30"
+      "publishedAt": "2026-12-23T19:36:24+05:30",
+      "addedAt": "2026-08-20T22:24:26+05:30",
+      "minOpenClipVersion": "1.13.0"
     },
     {
       "id": "com.openclip.dotcase",
@@ -423,12 +455,13 @@
       "description": "Convert selected text to dot.case.",
       "author": "OpenClip Team",
       "icon": "icon.svg",
-      "version": "1.1.0",
+      "version": "1.1.1",
       "downloadCount": 81,
-      "downloadURL": "https://github.com/ganeshmshetty/openclip-extensions/releases/download/com.openclip.dotcase@1.1.0/DotCase.openclipext.zip",
+      "downloadURL": "https://github.com/ganeshmshetty/openclip-extensions/releases/download/com.openclip.dotcase@1.1.1/DotCase.openclipext.zip",
       "iconURL": "https://cdn.jsdelivr.net/gh/ganeshmshetty/openclip-extensions@main/published/icons/com.openclip.dotcase.svg",
-      "publishedAt": "2026-09-24T23:46:29+05:30",
-      "addedAt": "2026-08-20T21:44:44+05:30"
+      "publishedAt": "2026-12-23T19:36:24+05:30",
+      "addedAt": "2026-08-20T21:44:44+05:30",
+      "minOpenClipVersion": "1.13.0"
     },
     {
       "id": "com.openclip.doublequotes",
@@ -436,12 +469,13 @@
       "description": "Wrap selected text in double quotes.",
       "author": "OpenClip Team",
       "icon": "icon.svg",
-      "version": "1.1.0",
+      "version": "1.1.1",
       "downloadCount": 257,
-      "downloadURL": "https://github.com/ganeshmshetty/openclip-extensions/releases/download/com.openclip.doublequotes@1.1.0/DoubleQuotes.openclipext.zip",
+      "downloadURL": "https://github.com/ganeshmshetty/openclip-extensions/releases/download/com.openclip.doublequotes@1.1.1/DoubleQuotes.openclipext.zip",
       "iconURL": "https://cdn.jsdelivr.net/gh/ganeshmshetty/openclip-extensions@main/published/icons/com.openclip.doublequotes.svg",
-      "publishedAt": "2026-09-24T23:46:29+05:30",
-      "addedAt": "2026-08-20T22:11:59+05:30"
+      "publishedAt": "2026-12-23T19:36:24+05:30",
+      "addedAt": "2026-08-20T22:11:59+05:30",
+      "minOpenClipVersion": "1.13.0"
     },
     {
       "id": "com.openclip.drafts",
@@ -449,12 +483,13 @@
       "description": "Create a new note in Drafts.",
       "author": "OpenClip Team",
       "icon": "icon.svg",
-      "version": "1.1.0",
+      "version": "1.1.1",
       "downloadCount": 87,
-      "downloadURL": "https://github.com/ganeshmshetty/openclip-extensions/releases/download/com.openclip.drafts@1.1.0/DraftsNote.openclipext.zip",
+      "downloadURL": "https://github.com/ganeshmshetty/openclip-extensions/releases/download/com.openclip.drafts@1.1.1/DraftsNote.openclipext.zip",
       "iconURL": "https://cdn.jsdelivr.net/gh/ganeshmshetty/openclip-extensions@main/published/icons/com.openclip.drafts.svg",
-      "publishedAt": "2026-09-24T23:46:29+05:30",
-      "addedAt": "2026-08-20T22:28:33+05:30"
+      "publishedAt": "2026-12-23T19:36:24+05:30",
+      "addedAt": "2026-08-20T22:28:33+05:30",
+      "minOpenClipVersion": "1.13.0"
     },
     {
       "id": "com.openclip.droppy",
@@ -462,12 +497,13 @@
       "description": "Instantly stage selected links, files, and text notes into Droppy in one click.",
       "author": "OpenClip Team",
       "icon": "icon.svg",
-      "version": "1.1.0",
+      "version": "1.1.1",
       "downloadCount": 142,
-      "downloadURL": "https://github.com/ganeshmshetty/openclip-extensions/releases/download/com.openclip.droppy@1.1.0/Droppy.openclipext.zip",
+      "downloadURL": "https://github.com/ganeshmshetty/openclip-extensions/releases/download/com.openclip.droppy@1.1.1/Droppy.openclipext.zip",
       "iconURL": "https://cdn.jsdelivr.net/gh/ganeshmshetty/openclip-extensions@main/published/icons/com.openclip.droppy.svg",
-      "publishedAt": "2026-09-24T23:46:29+05:30",
-      "addedAt": "2026-09-20T01:15:47+05:30"
+      "publishedAt": "2026-12-23T19:36:24+05:30",
+      "addedAt": "2026-09-20T01:15:47+05:30",
+      "minOpenClipVersion": "1.13.0"
     },
     {
       "id": "com.echohn.openclip.due",
@@ -475,12 +511,13 @@
       "description": "Create a new reminder in Due from the selected text.",
       "author": "echohn",
       "icon": "due.svg",
-      "version": "1.1.0",
+      "version": "1.1.1",
       "downloadCount": 43,
-      "downloadURL": "https://github.com/ganeshmshetty/openclip-extensions/releases/download/com.echohn.openclip.due@1.1.0/Due.openclipext.zip",
+      "downloadURL": "https://github.com/ganeshmshetty/openclip-extensions/releases/download/com.echohn.openclip.due@1.1.1/Due.openclipext.zip",
       "iconURL": "https://cdn.jsdelivr.net/gh/ganeshmshetty/openclip-extensions@main/published/icons/com.echohn.openclip.due.svg",
-      "publishedAt": "2026-09-24T23:46:29+05:30",
-      "addedAt": "2026-09-13T15:17:33+08:00"
+      "publishedAt": "2026-12-23T19:36:24+05:30",
+      "addedAt": "2026-09-13T15:17:33+08:00",
+      "minOpenClipVersion": "1.13.0"
     },
     {
       "id": "com.openclip.eudic",
@@ -488,12 +525,13 @@
       "description": "Look up the selected text in Eudic, the Chinese-English dictionary.",
       "author": "Kearney3",
       "icon": "icon.svg",
-      "version": "1.0.1",
+      "version": "1.0.2",
       "downloadCount": 41,
-      "downloadURL": "https://github.com/ganeshmshetty/openclip-extensions/releases/download/com.openclip.eudic@1.0.1/Eudic.openclipext.zip",
+      "downloadURL": "https://github.com/ganeshmshetty/openclip-extensions/releases/download/com.openclip.eudic@1.0.2/Eudic.openclipext.zip",
       "iconURL": "https://cdn.jsdelivr.net/gh/ganeshmshetty/openclip-extensions@main/published/icons/com.openclip.eudic.svg",
-      "publishedAt": "2026-10-20T22:43:44+05:30",
-      "addedAt": "2026-10-16T21:10:26+05:30"
+      "publishedAt": "2026-12-23T19:36:24+05:30",
+      "addedAt": "2026-10-16T21:10:26+05:30",
+      "minOpenClipVersion": "1.13.0"
     },
     {
       "id": "com.openclip.extractemails",
@@ -501,12 +539,13 @@
       "description": "Regex-extract all email addresses into a clean list.",
       "author": "OpenClip Team",
       "icon": "icon.svg",
-      "version": "1.1.0",
+      "version": "1.1.1",
       "downloadCount": 154,
-      "downloadURL": "https://github.com/ganeshmshetty/openclip-extensions/releases/download/com.openclip.extractemails@1.1.0/ExtractEmails.openclipext.zip",
+      "downloadURL": "https://github.com/ganeshmshetty/openclip-extensions/releases/download/com.openclip.extractemails@1.1.1/ExtractEmails.openclipext.zip",
       "iconURL": "https://cdn.jsdelivr.net/gh/ganeshmshetty/openclip-extensions@main/published/icons/com.openclip.extractemails.svg",
-      "publishedAt": "2026-09-24T23:46:29+05:30",
-      "addedAt": "2026-08-20T22:15:43+05:30"
+      "publishedAt": "2026-12-23T19:36:24+05:30",
+      "addedAt": "2026-08-20T22:15:43+05:30",
+      "minOpenClipVersion": "1.13.0"
     },
     {
       "id": "com.openclip.extracthashtags",
@@ -514,12 +553,13 @@
       "description": "Regex-extract all #hashtags into a clean list.",
       "author": "OpenClip Team",
       "icon": "icon.svg",
-      "version": "1.1.0",
+      "version": "1.1.1",
       "downloadCount": 67,
-      "downloadURL": "https://github.com/ganeshmshetty/openclip-extensions/releases/download/com.openclip.extracthashtags@1.1.0/ExtractHashtags.openclipext.zip",
+      "downloadURL": "https://github.com/ganeshmshetty/openclip-extensions/releases/download/com.openclip.extracthashtags@1.1.1/ExtractHashtags.openclipext.zip",
       "iconURL": "https://cdn.jsdelivr.net/gh/ganeshmshetty/openclip-extensions@main/published/icons/com.openclip.extracthashtags.svg",
-      "publishedAt": "2026-09-24T23:46:29+05:30",
-      "addedAt": "2026-08-20T22:15:43+05:30"
+      "publishedAt": "2026-12-23T19:36:24+05:30",
+      "addedAt": "2026-08-20T22:15:43+05:30",
+      "minOpenClipVersion": "1.13.0"
     },
     {
       "id": "com.openclip.extractips",
@@ -527,12 +567,13 @@
       "description": "Regex-extract all IPv4 addresses into a clean list.",
       "author": "OpenClip Team",
       "icon": "icon.svg",
-      "version": "1.1.0",
+      "version": "1.1.1",
       "downloadCount": 72,
-      "downloadURL": "https://github.com/ganeshmshetty/openclip-extensions/releases/download/com.openclip.extractips@1.1.0/ExtractIps.openclipext.zip",
+      "downloadURL": "https://github.com/ganeshmshetty/openclip-extensions/releases/download/com.openclip.extractips@1.1.1/ExtractIps.openclipext.zip",
       "iconURL": "https://cdn.jsdelivr.net/gh/ganeshmshetty/openclip-extensions@main/published/icons/com.openclip.extractips.svg",
-      "publishedAt": "2026-09-24T23:46:29+05:30",
-      "addedAt": "2026-08-20T22:15:43+05:30"
+      "publishedAt": "2026-12-23T19:36:24+05:30",
+      "addedAt": "2026-08-20T22:15:43+05:30",
+      "minOpenClipVersion": "1.13.0"
     },
     {
       "id": "com.openclip.extractphones",
@@ -540,12 +581,13 @@
       "description": "Regex-extract all phone numbers into a clean list.",
       "author": "OpenClip Team",
       "icon": "icon.svg",
-      "version": "1.1.0",
+      "version": "1.1.1",
       "downloadCount": 102,
-      "downloadURL": "https://github.com/ganeshmshetty/openclip-extensions/releases/download/com.openclip.extractphones@1.1.0/ExtractPhones.openclipext.zip",
+      "downloadURL": "https://github.com/ganeshmshetty/openclip-extensions/releases/download/com.openclip.extractphones@1.1.1/ExtractPhones.openclipext.zip",
       "iconURL": "https://cdn.jsdelivr.net/gh/ganeshmshetty/openclip-extensions@main/published/icons/com.openclip.extractphones.svg",
-      "publishedAt": "2026-09-24T23:46:29+05:30",
-      "addedAt": "2026-08-20T22:15:43+05:30"
+      "publishedAt": "2026-12-23T19:36:24+05:30",
+      "addedAt": "2026-08-20T22:15:43+05:30",
+      "minOpenClipVersion": "1.13.0"
     },
     {
       "id": "com.openclip.extracturls",
@@ -553,12 +595,13 @@
       "description": "Regex-extract all HTTP/HTTPS links into a clean list.",
       "author": "OpenClip Team",
       "icon": "icon.svg",
-      "version": "1.1.0",
+      "version": "1.1.1",
       "downloadCount": 156,
-      "downloadURL": "https://github.com/ganeshmshetty/openclip-extensions/releases/download/com.openclip.extracturls@1.1.0/ExtractUrls.openclipext.zip",
+      "downloadURL": "https://github.com/ganeshmshetty/openclip-extensions/releases/download/com.openclip.extracturls@1.1.1/ExtractUrls.openclipext.zip",
       "iconURL": "https://cdn.jsdelivr.net/gh/ganeshmshetty/openclip-extensions@main/published/icons/com.openclip.extracturls.svg",
-      "publishedAt": "2026-09-24T23:46:29+05:30",
-      "addedAt": "2026-08-20T22:15:43+05:30"
+      "publishedAt": "2026-12-23T19:36:24+05:30",
+      "addedAt": "2026-08-20T22:15:43+05:30",
+      "minOpenClipVersion": "1.13.0"
     },
     {
       "id": "com.openclip.fantasticalevent",
@@ -566,12 +609,13 @@
       "description": "Parse natural language calendar events in Fantastical.",
       "author": "OpenClip Team",
       "icon": "icon.svg",
-      "version": "1.1.1",
+      "version": "1.1.2",
       "downloadCount": 74,
-      "downloadURL": "https://github.com/ganeshmshetty/openclip-extensions/releases/download/com.openclip.fantasticalevent@1.1.1/FantasticalEvent.openclipext.zip",
+      "downloadURL": "https://github.com/ganeshmshetty/openclip-extensions/releases/download/com.openclip.fantasticalevent@1.1.2/FantasticalEvent.openclipext.zip",
       "iconURL": "https://cdn.jsdelivr.net/gh/ganeshmshetty/openclip-extensions@main/published/icons/com.openclip.fantasticalevent.svg",
-      "publishedAt": "2026-10-25T18:01:08+05:30",
-      "addedAt": "2026-08-20T22:28:33+05:30"
+      "publishedAt": "2026-12-23T19:36:24+05:30",
+      "addedAt": "2026-08-20T22:28:33+05:30",
+      "minOpenClipVersion": "1.13.0"
     },
     {
       "id": "com.openclip.githubsearch",
@@ -579,12 +623,13 @@
       "description": "Search GitHub code and repositories.",
       "author": "OpenClip Team",
       "icon": "icon.svg",
-      "version": "1.1.0",
+      "version": "1.1.1",
       "downloadCount": 195,
-      "downloadURL": "https://github.com/ganeshmshetty/openclip-extensions/releases/download/com.openclip.githubsearch@1.1.0/GitHubSearch.openclipext.zip",
+      "downloadURL": "https://github.com/ganeshmshetty/openclip-extensions/releases/download/com.openclip.githubsearch@1.1.1/GitHubSearch.openclipext.zip",
       "iconURL": "https://cdn.jsdelivr.net/gh/ganeshmshetty/openclip-extensions@main/published/icons/com.openclip.githubsearch.svg",
-      "publishedAt": "2026-09-24T23:46:29+05:30",
-      "addedAt": "2026-08-20T22:24:26+05:30"
+      "publishedAt": "2026-12-23T19:36:24+05:30",
+      "addedAt": "2026-08-20T22:24:26+05:30",
+      "minOpenClipVersion": "1.13.0"
     },
     {
       "id": "com.openclip.goodlinks",
@@ -592,12 +637,13 @@
       "description": "Save the selected URL to GoodLinks.",
       "author": "OpenClip Team",
       "icon": "icon.svg",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "downloadCount": 21,
-      "downloadURL": "https://github.com/ganeshmshetty/openclip-extensions/releases/download/com.openclip.goodlinks@1.0.0/GoodLinks.openclipext.zip",
+      "downloadURL": "https://github.com/ganeshmshetty/openclip-extensions/releases/download/com.openclip.goodlinks@1.0.1/GoodLinks.openclipext.zip",
       "iconURL": "https://cdn.jsdelivr.net/gh/ganeshmshetty/openclip-extensions@main/published/icons/com.openclip.goodlinks.svg",
-      "publishedAt": "2026-10-22T14:25:54+05:30",
-      "addedAt": "2026-10-22T14:25:54+05:30"
+      "publishedAt": "2026-12-23T19:36:24+05:30",
+      "addedAt": "2026-10-22T14:25:54+05:30",
+      "minOpenClipVersion": "1.13.0"
     },
     {
       "id": "com.openclip.googleimages",
@@ -605,12 +651,13 @@
       "description": "Search Google Images for the selected text.",
       "author": "OpenClip Team",
       "icon": "photo",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "downloadCount": 88,
-      "downloadURL": "https://github.com/ganeshmshetty/openclip-extensions/releases/download/com.openclip.googleimages@1.0.0/GoogleImages.openclipext.zip",
+      "downloadURL": "https://github.com/ganeshmshetty/openclip-extensions/releases/download/com.openclip.googleimages@1.0.1/GoogleImages.openclipext.zip",
       "iconURL": "https://cdn.jsdelivr.net/gh/ganeshmshetty/openclip-extensions@main/published/icons/com.openclip.googleimages.svg",
-      "publishedAt": "2026-11-14T14:12:18+05:30",
-      "addedAt": "2026-11-14T14:12:18+05:30"
+      "publishedAt": "2026-12-23T19:36:24+05:30",
+      "addedAt": "2026-11-14T14:12:18+05:30",
+      "minOpenClipVersion": "1.13.0"
     },
     {
       "id": "com.openclip.googlemaps",
@@ -618,12 +665,13 @@
       "description": "Open Google Maps with the selected text as a search query.",
       "author": "OpenClip Team",
       "icon": "map",
-      "version": "1.1.0",
+      "version": "1.1.1",
       "downloadCount": 458,
-      "downloadURL": "https://github.com/ganeshmshetty/openclip-extensions/releases/download/com.openclip.googlemaps@1.1.0/GoogleMaps.openclipext.zip",
+      "downloadURL": "https://github.com/ganeshmshetty/openclip-extensions/releases/download/com.openclip.googlemaps@1.1.1/GoogleMaps.openclipext.zip",
       "iconURL": "https://cdn.jsdelivr.net/gh/ganeshmshetty/openclip-extensions@main/published/icons/com.openclip.googlemaps.svg",
-      "publishedAt": "2026-09-24T23:46:29+05:30",
-      "addedAt": "2026-08-05T22:25:01+05:30"
+      "publishedAt": "2026-12-23T19:36:24+05:30",
+      "addedAt": "2026-08-05T22:25:01+05:30",
+      "minOpenClipVersion": "1.13.0"
     },
     {
       "id": "com.openclip.googlescholar",
@@ -631,12 +679,13 @@
       "description": "Search academic papers and scholarly research on Google Scholar.",
       "author": "OpenClip Team",
       "icon": "icon.svg",
-      "version": "1.1.0",
+      "version": "1.1.1",
       "downloadCount": 145,
-      "downloadURL": "https://github.com/ganeshmshetty/openclip-extensions/releases/download/com.openclip.googlescholar@1.1.0/GoogleScholar.openclipext.zip",
+      "downloadURL": "https://github.com/ganeshmshetty/openclip-extensions/releases/download/com.openclip.googlescholar@1.1.1/GoogleScholar.openclipext.zip",
       "iconURL": "https://cdn.jsdelivr.net/gh/ganeshmshetty/openclip-extensions@main/published/icons/com.openclip.googlescholar.svg",
-      "publishedAt": "2026-09-24T23:46:29+05:30",
-      "addedAt": "2026-08-20T22:24:26+05:30"
+      "publishedAt": "2026-12-23T19:36:24+05:30",
+      "addedAt": "2026-08-20T22:24:26+05:30",
+      "minOpenClipVersion": "1.13.0"
     },
     {
       "id": "com.openclip.translate",
@@ -644,12 +693,13 @@
       "description": "Translate the selected text with Google Translate in the language you choose.",
       "author": "OpenClip Team",
       "icon": "icon.svg",
-      "version": "1.2.2",
+      "version": "1.2.3",
       "downloadCount": 1260,
-      "downloadURL": "https://github.com/ganeshmshetty/openclip-extensions/releases/download/com.openclip.translate@1.2.2/GoogleTranslate.openclipext.zip",
+      "downloadURL": "https://github.com/ganeshmshetty/openclip-extensions/releases/download/com.openclip.translate@1.2.3/GoogleTranslate.openclipext.zip",
       "iconURL": "https://cdn.jsdelivr.net/gh/ganeshmshetty/openclip-extensions@main/published/icons/com.openclip.translate.svg",
-      "publishedAt": "2026-11-17T23:06:04+05:30",
-      "addedAt": "2026-08-05T22:25:01+05:30"
+      "publishedAt": "2026-12-23T19:36:24+05:30",
+      "addedAt": "2026-08-05T22:25:01+05:30",
+      "minOpenClipVersion": "1.13.0"
     },
     {
       "id": "com.openclip.htmlencode",
@@ -657,12 +707,13 @@
       "description": "Encode or decode HTML special character entities.",
       "author": "OpenClip Team",
       "icon": "icon.svg",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "downloadCount": 30,
-      "downloadURL": "https://github.com/ganeshmshetty/openclip-extensions/releases/download/com.openclip.htmlencode@1.0.0/HTMLEncode.openclipext.zip",
+      "downloadURL": "https://github.com/ganeshmshetty/openclip-extensions/releases/download/com.openclip.htmlencode@1.0.1/HTMLEncode.openclipext.zip",
       "iconURL": "https://cdn.jsdelivr.net/gh/ganeshmshetty/openclip-extensions@main/published/icons/com.openclip.htmlencode.svg",
-      "publishedAt": "2026-10-08T16:12:50+05:30",
-      "addedAt": "2026-10-08T16:12:50+05:30"
+      "publishedAt": "2026-12-23T19:36:24+05:30",
+      "addedAt": "2026-10-08T16:12:50+05:30",
+      "minOpenClipVersion": "1.13.0"
     },
     {
       "id": "com.openclip.harper",
@@ -670,12 +721,13 @@
       "description": "Proofread the selection with Harper, the offline grammar checker.",
       "author": "OpenClip Team",
       "icon": "icon.svg",
-      "version": "1.1.0",
+      "version": "1.1.1",
       "downloadCount": 142,
-      "downloadURL": "https://github.com/ganeshmshetty/openclip-extensions/releases/download/com.openclip.harper@1.1.0/Harper.openclipext.zip",
+      "downloadURL": "https://github.com/ganeshmshetty/openclip-extensions/releases/download/com.openclip.harper@1.1.1/Harper.openclipext.zip",
       "iconURL": "https://cdn.jsdelivr.net/gh/ganeshmshetty/openclip-extensions@main/published/icons/com.openclip.harper.svg",
-      "publishedAt": "2026-09-24T23:46:29+05:30",
-      "addedAt": "2026-09-08T00:30:46+05:30"
+      "publishedAt": "2026-12-23T19:36:24+05:30",
+      "addedAt": "2026-09-08T00:30:46+05:30",
+      "minOpenClipVersion": "1.13.0"
     },
     {
       "id": "com.openclip.headerone",
@@ -683,12 +735,13 @@
       "description": "Format selected text as Markdown Header 1.",
       "author": "OpenClip Team",
       "icon": "icon.svg",
-      "version": "1.1.0",
+      "version": "1.1.1",
       "downloadCount": 81,
-      "downloadURL": "https://github.com/ganeshmshetty/openclip-extensions/releases/download/com.openclip.headerone@1.1.0/HeaderOne.openclipext.zip",
+      "downloadURL": "https://github.com/ganeshmshetty/openclip-extensions/releases/download/com.openclip.headerone@1.1.1/HeaderOne.openclipext.zip",
       "iconURL": "https://cdn.jsdelivr.net/gh/ganeshmshetty/openclip-extensions@main/published/icons/com.openclip.headerone.svg",
-      "publishedAt": "2026-09-24T23:46:29+05:30",
-      "addedAt": "2026-08-20T22:11:59+05:30"
+      "publishedAt": "2026-12-23T19:36:24+05:30",
+      "addedAt": "2026-08-20T22:11:59+05:30",
+      "minOpenClipVersion": "1.13.0"
     },
     {
       "id": "com.openclip.headerthree",
@@ -696,12 +749,13 @@
       "description": "Format selected text as Markdown Header 3.",
       "author": "OpenClip Team",
       "icon": "icon.svg",
-      "version": "1.1.0",
+      "version": "1.1.1",
       "downloadCount": 79,
-      "downloadURL": "https://github.com/ganeshmshetty/openclip-extensions/releases/download/com.openclip.headerthree@1.1.0/HeaderThree.openclipext.zip",
+      "downloadURL": "https://github.com/ganeshmshetty/openclip-extensions/releases/download/com.openclip.headerthree@1.1.1/HeaderThree.openclipext.zip",
       "iconURL": "https://cdn.jsdelivr.net/gh/ganeshmshetty/openclip-extensions@main/published/icons/com.openclip.headerthree.svg",
-      "publishedAt": "2026-09-24T23:46:29+05:30",
-      "addedAt": "2026-08-20T22:11:59+05:30"
+      "publishedAt": "2026-12-23T19:36:24+05:30",
+      "addedAt": "2026-08-20T22:11:59+05:30",
+      "minOpenClipVersion": "1.13.0"
     },
     {
       "id": "com.openclip.headertwo",
@@ -709,12 +763,13 @@
       "description": "Format selected text as Markdown Header 2.",
       "author": "OpenClip Team",
       "icon": "icon.svg",
-      "version": "1.1.0",
+      "version": "1.1.1",
       "downloadCount": 76,
-      "downloadURL": "https://github.com/ganeshmshetty/openclip-extensions/releases/download/com.openclip.headertwo@1.1.0/HeaderTwo.openclipext.zip",
+      "downloadURL": "https://github.com/ganeshmshetty/openclip-extensions/releases/download/com.openclip.headertwo@1.1.1/HeaderTwo.openclipext.zip",
       "iconURL": "https://cdn.jsdelivr.net/gh/ganeshmshetty/openclip-extensions@main/published/icons/com.openclip.headertwo.svg",
-      "publishedAt": "2026-09-24T23:46:29+05:30",
-      "addedAt": "2026-08-20T22:11:59+05:30"
+      "publishedAt": "2026-12-23T19:36:24+05:30",
+      "addedAt": "2026-08-20T22:11:59+05:30",
+      "minOpenClipVersion": "1.13.0"
     },
     {
       "id": "com.openclip.highlight",
@@ -722,12 +777,13 @@
       "description": "Highlight the selected text with the frontmost app's own shortcut.",
       "author": "thanhqtran",
       "icon": "icon.svg",
-      "version": "1.1.0",
+      "version": "1.1.1",
       "downloadCount": 65,
-      "downloadURL": "https://github.com/ganeshmshetty/openclip-extensions/releases/download/com.openclip.highlight@1.1.0/Highlight.openclipext.zip",
+      "downloadURL": "https://github.com/ganeshmshetty/openclip-extensions/releases/download/com.openclip.highlight@1.1.1/Highlight.openclipext.zip",
       "iconURL": "https://cdn.jsdelivr.net/gh/ganeshmshetty/openclip-extensions@main/published/icons/com.openclip.highlight.svg",
-      "publishedAt": "2026-12-10T16:59:27+05:30",
-      "addedAt": "2026-12-10T13:17:23+05:30"
+      "publishedAt": "2026-12-23T19:36:24+05:30",
+      "addedAt": "2026-12-10T13:17:23+05:30",
+      "minOpenClipVersion": "1.13.0"
     },
     {
       "id": "com.openclip.hyphenate",
@@ -735,12 +791,13 @@
       "description": "Replace spaces with hyphens.",
       "author": "OpenClip Team",
       "icon": "icon.svg",
-      "version": "1.1.0",
+      "version": "1.1.1",
       "downloadCount": 91,
-      "downloadURL": "https://github.com/ganeshmshetty/openclip-extensions/releases/download/com.openclip.hyphenate@1.1.0/Hyphenate.openclipext.zip",
+      "downloadURL": "https://github.com/ganeshmshetty/openclip-extensions/releases/download/com.openclip.hyphenate@1.1.1/Hyphenate.openclipext.zip",
       "iconURL": "https://cdn.jsdelivr.net/gh/ganeshmshetty/openclip-extensions@main/published/icons/com.openclip.hyphenate.svg",
-      "publishedAt": "2026-09-24T23:46:29+05:30",
-      "addedAt": "2026-08-20T21:44:44+05:30"
+      "publishedAt": "2026-12-23T19:36:24+05:30",
+      "addedAt": "2026-08-20T21:44:44+05:30",
+      "minOpenClipVersion": "1.13.0"
     },
     {
       "id": "com.openclip.inlinecode",
@@ -748,12 +805,13 @@
       "description": "Format selected text as inline Markdown code.",
       "author": "OpenClip Team",
       "icon": "icon.svg",
-      "version": "1.1.0",
+      "version": "1.1.1",
       "downloadCount": 123,
-      "downloadURL": "https://github.com/ganeshmshetty/openclip-extensions/releases/download/com.openclip.inlinecode@1.1.0/InlineCode.openclipext.zip",
+      "downloadURL": "https://github.com/ganeshmshetty/openclip-extensions/releases/download/com.openclip.inlinecode@1.1.1/InlineCode.openclipext.zip",
       "iconURL": "https://cdn.jsdelivr.net/gh/ganeshmshetty/openclip-extensions@main/published/icons/com.openclip.inlinecode.svg",
-      "publishedAt": "2026-09-24T23:46:29+05:30",
-      "addedAt": "2026-08-20T22:11:59+05:30"
+      "publishedAt": "2026-12-23T19:36:24+05:30",
+      "addedAt": "2026-08-20T22:11:59+05:30",
+      "minOpenClipVersion": "1.13.0"
     },
     {
       "id": "com.openclip.italic",
@@ -761,12 +819,13 @@
       "description": "Toggle italic formatting in rich text editors.",
       "author": "OpenClip Team",
       "icon": "italic",
-      "version": "1.2.0",
+      "version": "1.2.1",
       "downloadCount": 210,
-      "downloadURL": "https://github.com/ganeshmshetty/openclip-extensions/releases/download/com.openclip.italic@1.2.0/Italic.openclipext.zip",
+      "downloadURL": "https://github.com/ganeshmshetty/openclip-extensions/releases/download/com.openclip.italic@1.2.1/Italic.openclipext.zip",
       "iconURL": "https://cdn.jsdelivr.net/gh/ganeshmshetty/openclip-extensions@main/published/icons/com.openclip.italic.svg",
-      "publishedAt": "2026-10-03T20:43:55+05:30",
-      "addedAt": "2026-08-21T21:29:28+05:30"
+      "publishedAt": "2026-12-23T19:36:24+05:30",
+      "addedAt": "2026-08-21T21:29:28+05:30",
+      "minOpenClipVersion": "1.13.0"
     },
     {
       "id": "com.openclip.jwt",
@@ -774,12 +833,13 @@
       "description": "Decode JSON Web Tokens offline. Shows expiry at a glance.",
       "author": "OpenClip Team",
       "icon": "icon.svg",
-      "version": "2.0.0",
+      "version": "2.0.1",
       "downloadCount": 80,
-      "downloadURL": "https://github.com/ganeshmshetty/openclip-extensions/releases/download/com.openclip.jwt@2.0.0/JWT.openclipext.zip",
+      "downloadURL": "https://github.com/ganeshmshetty/openclip-extensions/releases/download/com.openclip.jwt@2.0.1/JWT.openclipext.zip",
       "iconURL": "https://cdn.jsdelivr.net/gh/ganeshmshetty/openclip-extensions@main/published/icons/com.openclip.jwt.svg",
-      "publishedAt": "2026-10-30T20:57:14+05:30",
-      "addedAt": "2026-09-10T21:43:36+02:00"
+      "publishedAt": "2026-12-23T19:36:24+05:30",
+      "addedAt": "2026-09-10T21:43:36+02:00",
+      "minOpenClipVersion": "1.13.0"
     },
     {
       "id": "com.openclip.jiraissue",
@@ -787,12 +847,13 @@
       "description": "Create a Jira issue from the selected text. The first line becomes the summary and the rest the description.",
       "author": "Ganesh M",
       "icon": "icon.svg",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "downloadCount": 12,
-      "downloadURL": "https://github.com/ganeshmshetty/openclip-extensions/releases/download/com.openclip.jiraissue@1.0.0/JiraIssue.openclipext.zip",
+      "downloadURL": "https://github.com/ganeshmshetty/openclip-extensions/releases/download/com.openclip.jiraissue@1.0.1/JiraIssue.openclipext.zip",
       "iconURL": "https://cdn.jsdelivr.net/gh/ganeshmshetty/openclip-extensions@main/published/icons/com.openclip.jiraissue.svg",
-      "publishedAt": "2026-10-20T22:41:43+05:30",
-      "addedAt": "2026-10-20T22:41:43+05:30"
+      "publishedAt": "2026-12-23T19:36:24+05:30",
+      "addedAt": "2026-10-20T22:41:43+05:30",
+      "minOpenClipVersion": "1.13.0"
     },
     {
       "id": "com.openclip.joincommas",
@@ -800,12 +861,13 @@
       "description": "Join lines into a comma-separated string.",
       "author": "OpenClip Team",
       "icon": "icon.svg",
-      "version": "1.1.0",
+      "version": "1.1.1",
       "downloadCount": 80,
-      "downloadURL": "https://github.com/ganeshmshetty/openclip-extensions/releases/download/com.openclip.joincommas@1.1.0/JoinCommas.openclipext.zip",
+      "downloadURL": "https://github.com/ganeshmshetty/openclip-extensions/releases/download/com.openclip.joincommas@1.1.1/JoinCommas.openclipext.zip",
       "iconURL": "https://cdn.jsdelivr.net/gh/ganeshmshetty/openclip-extensions@main/published/icons/com.openclip.joincommas.svg",
-      "publishedAt": "2026-09-24T23:46:29+05:30",
-      "addedAt": "2026-08-20T22:07:34+05:30"
+      "publishedAt": "2026-12-23T19:36:24+05:30",
+      "addedAt": "2026-08-20T22:07:34+05:30",
+      "minOpenClipVersion": "1.13.0"
     },
     {
       "id": "com.openclip.kebabcase",
@@ -813,12 +875,13 @@
       "description": "Convert selected text to kebab-case.",
       "author": "OpenClip Team",
       "icon": "icon.svg",
-      "version": "1.1.0",
+      "version": "1.1.1",
       "downloadCount": 97,
-      "downloadURL": "https://github.com/ganeshmshetty/openclip-extensions/releases/download/com.openclip.kebabcase@1.1.0/KebabCase.openclipext.zip",
+      "downloadURL": "https://github.com/ganeshmshetty/openclip-extensions/releases/download/com.openclip.kebabcase@1.1.1/KebabCase.openclipext.zip",
       "iconURL": "https://cdn.jsdelivr.net/gh/ganeshmshetty/openclip-extensions@main/published/icons/com.openclip.kebabcase.svg",
-      "publishedAt": "2026-09-24T23:46:29+05:30",
-      "addedAt": "2026-08-20T21:44:44+05:30"
+      "publishedAt": "2026-12-23T19:36:24+05:30",
+      "addedAt": "2026-08-20T21:44:44+05:30",
+      "minOpenClipVersion": "1.13.0"
     },
     {
       "id": "com.openclip.leafy",
@@ -826,12 +889,13 @@
       "description": "Look up, translate, or save the selected word with Leafy.",
       "author": "Jtobin",
       "icon": "leaf.fill",
-      "version": "1.1.0",
+      "version": "1.1.1",
       "downloadCount": 29,
-      "downloadURL": "https://github.com/ganeshmshetty/openclip-extensions/releases/download/com.openclip.leafy@1.1.0/Leafy.openclipext.zip",
+      "downloadURL": "https://github.com/ganeshmshetty/openclip-extensions/releases/download/com.openclip.leafy@1.1.1/Leafy.openclipext.zip",
       "iconURL": "https://cdn.jsdelivr.net/gh/ganeshmshetty/openclip-extensions@main/published/icons/com.openclip.leafy.svg",
-      "publishedAt": "2026-10-21T09:56:59+05:30",
-      "addedAt": "2026-09-06T17:11:07+05:30"
+      "publishedAt": "2026-12-23T19:36:24+05:30",
+      "addedAt": "2026-09-06T17:11:07+05:30",
+      "minOpenClipVersion": "1.13.0"
     },
     {
       "id": "com.openclip.linecount",
@@ -839,12 +903,13 @@
       "description": "Count the lines in the selected text.",
       "author": "OpenClip Team",
       "icon": "icon.svg",
-      "version": "1.3.0",
+      "version": "1.3.1",
       "downloadCount": 110,
-      "downloadURL": "https://github.com/ganeshmshetty/openclip-extensions/releases/download/com.openclip.linecount@1.3.0/LineCount.openclipext.zip",
+      "downloadURL": "https://github.com/ganeshmshetty/openclip-extensions/releases/download/com.openclip.linecount@1.3.1/LineCount.openclipext.zip",
       "iconURL": "https://cdn.jsdelivr.net/gh/ganeshmshetty/openclip-extensions@main/published/icons/com.openclip.linecount.svg",
-      "publishedAt": "2026-09-24T23:46:29+05:30",
-      "addedAt": "2026-08-20T22:15:43+05:30"
+      "publishedAt": "2026-12-23T19:36:24+05:30",
+      "addedAt": "2026-08-20T22:15:43+05:30",
+      "minOpenClipVersion": "1.13.0"
     },
     {
       "id": "com.openclip.linearissue",
@@ -852,12 +917,13 @@
       "description": "Create a Linear issue from the selected text. The first line becomes the title and the rest the description.",
       "author": "Ganesh M",
       "icon": "icon.svg",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "downloadCount": 12,
-      "downloadURL": "https://github.com/ganeshmshetty/openclip-extensions/releases/download/com.openclip.linearissue@1.0.0/LinearIssue.openclipext.zip",
+      "downloadURL": "https://github.com/ganeshmshetty/openclip-extensions/releases/download/com.openclip.linearissue@1.0.1/LinearIssue.openclipext.zip",
       "iconURL": "https://cdn.jsdelivr.net/gh/ganeshmshetty/openclip-extensions@main/published/icons/com.openclip.linearissue.svg",
-      "publishedAt": "2026-10-20T22:41:43+05:30",
-      "addedAt": "2026-10-20T22:41:43+05:30"
+      "publishedAt": "2026-12-23T19:36:24+05:30",
+      "addedAt": "2026-10-20T22:41:43+05:30",
+      "minOpenClipVersion": "1.13.0"
     },
     {
       "id": "com.openclip.logseqcapture",
@@ -865,12 +931,13 @@
       "description": "Send selected text to Logseq quick capture.",
       "author": "OpenClip Team",
       "icon": "icon.svg",
-      "version": "1.1.0",
+      "version": "1.1.1",
       "downloadCount": 33,
-      "downloadURL": "https://github.com/ganeshmshetty/openclip-extensions/releases/download/com.openclip.logseqcapture@1.1.0/LogseqCapture.openclipext.zip",
+      "downloadURL": "https://github.com/ganeshmshetty/openclip-extensions/releases/download/com.openclip.logseqcapture@1.1.1/LogseqCapture.openclipext.zip",
       "iconURL": "https://cdn.jsdelivr.net/gh/ganeshmshetty/openclip-extensions@main/published/icons/com.openclip.logseqcapture.svg",
-      "publishedAt": "2026-09-24T23:46:29+05:30",
-      "addedAt": "2026-08-20T22:28:33+05:30"
+      "publishedAt": "2026-12-23T19:36:24+05:30",
+      "addedAt": "2026-08-20T22:28:33+05:30",
+      "minOpenClipVersion": "1.13.0"
     },
     {
       "id": "com.openclip.longdate",
@@ -878,12 +945,13 @@
       "description": "Paste today's date written out in full, like \"Sunday, 25 October 2026\", in your language.",
       "author": "OpenClip Team",
       "icon": "icon.svg",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "downloadCount": 41,
-      "downloadURL": "https://github.com/ganeshmshetty/openclip-extensions/releases/download/com.openclip.longdate@1.0.0/LongDate.openclipext.zip",
+      "downloadURL": "https://github.com/ganeshmshetty/openclip-extensions/releases/download/com.openclip.longdate@1.0.1/LongDate.openclipext.zip",
       "iconURL": "https://cdn.jsdelivr.net/gh/ganeshmshetty/openclip-extensions@main/published/icons/com.openclip.longdate.svg",
-      "publishedAt": "2026-10-25T18:09:39+05:30",
-      "addedAt": "2026-10-25T18:09:39+05:30"
+      "publishedAt": "2026-12-23T19:36:24+05:30",
+      "addedAt": "2026-10-25T18:09:39+05:30",
+      "minOpenClipVersion": "1.13.0"
     },
     {
       "id": "com.openclip.lowercase",
@@ -891,12 +959,13 @@
       "description": "Convert selected text to lowercase.",
       "author": "OpenClip Team",
       "icon": "icon.svg",
-      "version": "1.1.0",
+      "version": "1.1.1",
       "downloadCount": 380,
-      "downloadURL": "https://github.com/ganeshmshetty/openclip-extensions/releases/download/com.openclip.lowercase@1.1.0/Lowercase.openclipext.zip",
+      "downloadURL": "https://github.com/ganeshmshetty/openclip-extensions/releases/download/com.openclip.lowercase@1.1.1/Lowercase.openclipext.zip",
       "iconURL": "https://cdn.jsdelivr.net/gh/ganeshmshetty/openclip-extensions@main/published/icons/com.openclip.lowercase.svg",
-      "publishedAt": "2026-09-24T23:46:29+05:30",
-      "addedAt": "2026-08-20T21:44:44+05:30"
+      "publishedAt": "2026-12-23T19:36:24+05:30",
+      "addedAt": "2026-08-20T21:44:44+05:30",
+      "minOpenClipVersion": "1.13.0"
     },
     {
       "id": "com.openclip.mailcompose",
@@ -904,12 +973,13 @@
       "description": "Create a new email draft with the selected text.",
       "author": "OpenClip Team",
       "icon": "icon.svg",
-      "version": "1.1.0",
+      "version": "1.1.1",
       "downloadCount": 144,
-      "downloadURL": "https://github.com/ganeshmshetty/openclip-extensions/releases/download/com.openclip.mailcompose@1.1.0/MailCompose.openclipext.zip",
+      "downloadURL": "https://github.com/ganeshmshetty/openclip-extensions/releases/download/com.openclip.mailcompose@1.1.1/MailCompose.openclipext.zip",
       "iconURL": "https://cdn.jsdelivr.net/gh/ganeshmshetty/openclip-extensions@main/published/icons/com.openclip.mailcompose.svg",
-      "publishedAt": "2026-09-24T23:46:29+05:30",
-      "addedAt": "2026-08-20T22:20:25+05:30"
+      "publishedAt": "2026-12-23T19:36:24+05:30",
+      "addedAt": "2026-08-20T22:20:25+05:30",
+      "minOpenClipVersion": "1.13.0"
     },
     {
       "id": "com.openclip.markdownblockquote",
@@ -917,12 +987,13 @@
       "description": "Format selected text as a Markdown blockquote.",
       "author": "OpenClip Team",
       "icon": "icon.svg",
-      "version": "1.1.0",
+      "version": "1.1.1",
       "downloadCount": 102,
-      "downloadURL": "https://github.com/ganeshmshetty/openclip-extensions/releases/download/com.openclip.markdownblockquote@1.1.0/MarkdownBlockquote.openclipext.zip",
+      "downloadURL": "https://github.com/ganeshmshetty/openclip-extensions/releases/download/com.openclip.markdownblockquote@1.1.1/MarkdownBlockquote.openclipext.zip",
       "iconURL": "https://cdn.jsdelivr.net/gh/ganeshmshetty/openclip-extensions@main/published/icons/com.openclip.markdownblockquote.svg",
-      "publishedAt": "2026-09-24T23:46:29+05:30",
-      "addedAt": "2026-08-20T22:11:59+05:30"
+      "publishedAt": "2026-12-23T19:36:24+05:30",
+      "addedAt": "2026-08-20T22:11:59+05:30",
+      "minOpenClipVersion": "1.13.0"
     },
     {
       "id": "com.openclip.markdownbold",
@@ -930,12 +1001,13 @@
       "description": "Format selected text as Markdown bold.",
       "author": "OpenClip Team",
       "icon": "icon.svg",
-      "version": "1.1.0",
+      "version": "1.1.1",
       "downloadCount": 94,
-      "downloadURL": "https://github.com/ganeshmshetty/openclip-extensions/releases/download/com.openclip.markdownbold@1.1.0/MarkdownBold.openclipext.zip",
+      "downloadURL": "https://github.com/ganeshmshetty/openclip-extensions/releases/download/com.openclip.markdownbold@1.1.1/MarkdownBold.openclipext.zip",
       "iconURL": "https://cdn.jsdelivr.net/gh/ganeshmshetty/openclip-extensions@main/published/icons/com.openclip.markdownbold.svg",
-      "publishedAt": "2026-09-24T23:46:29+05:30",
-      "addedAt": "2026-08-20T22:11:59+05:30"
+      "publishedAt": "2026-12-23T19:36:24+05:30",
+      "addedAt": "2026-08-20T22:11:59+05:30",
+      "minOpenClipVersion": "1.13.0"
     },
     {
       "id": "com.openclip.markdownitalic",
@@ -943,12 +1015,13 @@
       "description": "Format selected text as Markdown italic.",
       "author": "OpenClip Team",
       "icon": "icon.svg",
-      "version": "1.1.0",
+      "version": "1.1.1",
       "downloadCount": 83,
-      "downloadURL": "https://github.com/ganeshmshetty/openclip-extensions/releases/download/com.openclip.markdownitalic@1.1.0/MarkdownItalic.openclipext.zip",
+      "downloadURL": "https://github.com/ganeshmshetty/openclip-extensions/releases/download/com.openclip.markdownitalic@1.1.1/MarkdownItalic.openclipext.zip",
       "iconURL": "https://cdn.jsdelivr.net/gh/ganeshmshetty/openclip-extensions@main/published/icons/com.openclip.markdownitalic.svg",
-      "publishedAt": "2026-09-24T23:46:29+05:30",
-      "addedAt": "2026-08-20T22:11:59+05:30"
+      "publishedAt": "2026-12-23T19:36:24+05:30",
+      "addedAt": "2026-08-20T22:11:59+05:30",
+      "minOpenClipVersion": "1.13.0"
     },
     {
       "id": "com.openclip.markdownlink",
@@ -956,12 +1029,13 @@
       "description": "Format selected text as a Markdown link template.",
       "author": "OpenClip Team",
       "icon": "icon.svg",
-      "version": "1.1.0",
+      "version": "1.1.1",
       "downloadCount": 103,
-      "downloadURL": "https://github.com/ganeshmshetty/openclip-extensions/releases/download/com.openclip.markdownlink@1.1.0/MarkdownLink.openclipext.zip",
+      "downloadURL": "https://github.com/ganeshmshetty/openclip-extensions/releases/download/com.openclip.markdownlink@1.1.1/MarkdownLink.openclipext.zip",
       "iconURL": "https://cdn.jsdelivr.net/gh/ganeshmshetty/openclip-extensions@main/published/icons/com.openclip.markdownlink.svg",
-      "publishedAt": "2026-09-24T23:46:29+05:30",
-      "addedAt": "2026-08-20T22:11:59+05:30"
+      "publishedAt": "2026-12-23T19:36:24+05:30",
+      "addedAt": "2026-08-20T22:11:59+05:30",
+      "minOpenClipVersion": "1.13.0"
     },
     {
       "id": "com.openclip.markdownstrikethrough",
@@ -969,12 +1043,13 @@
       "description": "Format selected text as Markdown strikethrough.",
       "author": "OpenClip Team",
       "icon": "icon.svg",
-      "version": "1.1.0",
+      "version": "1.1.1",
       "downloadCount": 72,
-      "downloadURL": "https://github.com/ganeshmshetty/openclip-extensions/releases/download/com.openclip.markdownstrikethrough@1.1.0/MarkdownStrikethrough.openclipext.zip",
+      "downloadURL": "https://github.com/ganeshmshetty/openclip-extensions/releases/download/com.openclip.markdownstrikethrough@1.1.1/MarkdownStrikethrough.openclipext.zip",
       "iconURL": "https://cdn.jsdelivr.net/gh/ganeshmshetty/openclip-extensions@main/published/icons/com.openclip.markdownstrikethrough.svg",
-      "publishedAt": "2026-09-24T23:46:29+05:30",
-      "addedAt": "2026-08-20T22:11:59+05:30"
+      "publishedAt": "2026-12-23T19:36:24+05:30",
+      "addedAt": "2026-08-20T22:11:59+05:30",
+      "minOpenClipVersion": "1.13.0"
     },
     {
       "id": "com.openclip.mdndocs",
@@ -982,12 +1057,13 @@
       "description": "Search Web API, JavaScript, and CSS documentation on MDN.",
       "author": "OpenClip Team",
       "icon": "icon.svg",
-      "version": "1.1.0",
+      "version": "1.1.1",
       "downloadCount": 35,
-      "downloadURL": "https://github.com/ganeshmshetty/openclip-extensions/releases/download/com.openclip.mdndocs@1.1.0/MdnDocs.openclipext.zip",
+      "downloadURL": "https://github.com/ganeshmshetty/openclip-extensions/releases/download/com.openclip.mdndocs@1.1.1/MdnDocs.openclipext.zip",
       "iconURL": "https://cdn.jsdelivr.net/gh/ganeshmshetty/openclip-extensions@main/published/icons/com.openclip.mdndocs.svg",
-      "publishedAt": "2026-09-24T23:46:29+05:30",
-      "addedAt": "2026-08-20T22:24:26+05:30"
+      "publishedAt": "2026-12-23T19:36:24+05:30",
+      "addedAt": "2026-08-20T22:24:26+05:30",
+      "minOpenClipVersion": "1.13.0"
     },
     {
       "id": "com.openclip.normalizespaces",
@@ -995,12 +1071,13 @@
       "description": "Collapse consecutive whitespace into single spaces.",
       "author": "OpenClip Team",
       "icon": "icon.svg",
-      "version": "1.1.0",
+      "version": "1.1.1",
       "downloadCount": 174,
-      "downloadURL": "https://github.com/ganeshmshetty/openclip-extensions/releases/download/com.openclip.normalizespaces@1.1.0/NormalizeSpaces.openclipext.zip",
+      "downloadURL": "https://github.com/ganeshmshetty/openclip-extensions/releases/download/com.openclip.normalizespaces@1.1.1/NormalizeSpaces.openclipext.zip",
       "iconURL": "https://cdn.jsdelivr.net/gh/ganeshmshetty/openclip-extensions@main/published/icons/com.openclip.normalizespaces.svg",
-      "publishedAt": "2026-09-24T23:46:29+05:30",
-      "addedAt": "2026-08-20T21:44:44+05:30"
+      "publishedAt": "2026-12-23T19:36:24+05:30",
+      "addedAt": "2026-08-20T21:44:44+05:30",
+      "minOpenClipVersion": "1.13.0"
     },
     {
       "id": "com.openclip.notes",
@@ -1008,12 +1085,13 @@
       "description": "Open the inline Notes popup (New Note) for the selected text.",
       "author": "OpenClip Team",
       "icon": "note.text",
-      "version": "1.1.0",
+      "version": "1.1.1",
       "downloadCount": 249,
-      "downloadURL": "https://github.com/ganeshmshetty/openclip-extensions/releases/download/com.openclip.notes@1.1.0/Notes.openclipext.zip",
+      "downloadURL": "https://github.com/ganeshmshetty/openclip-extensions/releases/download/com.openclip.notes@1.1.1/Notes.openclipext.zip",
       "iconURL": "https://cdn.jsdelivr.net/gh/ganeshmshetty/openclip-extensions@main/published/icons/com.openclip.notes.svg",
-      "publishedAt": "2026-09-24T23:46:29+05:30",
-      "addedAt": "2026-08-20T08:37:35+05:30"
+      "publishedAt": "2026-12-23T19:36:24+05:30",
+      "addedAt": "2026-08-20T08:37:35+05:30",
+      "minOpenClipVersion": "1.13.0"
     },
     {
       "id": "com.openclip.npmsearch",
@@ -1021,12 +1099,13 @@
       "description": "Search JavaScript packages on npm registry.",
       "author": "OpenClip Team",
       "icon": "icon.svg",
-      "version": "1.1.0",
+      "version": "1.1.1",
       "downloadCount": 32,
-      "downloadURL": "https://github.com/ganeshmshetty/openclip-extensions/releases/download/com.openclip.npmsearch@1.1.0/NpmSearch.openclipext.zip",
+      "downloadURL": "https://github.com/ganeshmshetty/openclip-extensions/releases/download/com.openclip.npmsearch@1.1.1/NpmSearch.openclipext.zip",
       "iconURL": "https://cdn.jsdelivr.net/gh/ganeshmshetty/openclip-extensions@main/published/icons/com.openclip.npmsearch.svg",
-      "publishedAt": "2026-09-24T23:46:29+05:30",
-      "addedAt": "2026-08-20T22:24:26+05:30"
+      "publishedAt": "2026-12-23T19:36:24+05:30",
+      "addedAt": "2026-08-20T22:24:26+05:30",
+      "minOpenClipVersion": "1.13.0"
     },
     {
       "id": "com.openclip.numberlines",
@@ -1034,12 +1113,13 @@
       "description": "Prefix each line with sequential numbers.",
       "author": "OpenClip Team",
       "icon": "icon.svg",
-      "version": "1.1.0",
+      "version": "1.1.1",
       "downloadCount": 175,
-      "downloadURL": "https://github.com/ganeshmshetty/openclip-extensions/releases/download/com.openclip.numberlines@1.1.0/NumberLines.openclipext.zip",
+      "downloadURL": "https://github.com/ganeshmshetty/openclip-extensions/releases/download/com.openclip.numberlines@1.1.1/NumberLines.openclipext.zip",
       "iconURL": "https://cdn.jsdelivr.net/gh/ganeshmshetty/openclip-extensions@main/published/icons/com.openclip.numberlines.svg",
-      "publishedAt": "2026-09-24T23:46:29+05:30",
-      "addedAt": "2026-08-20T22:07:34+05:30"
+      "publishedAt": "2026-12-23T19:36:24+05:30",
+      "addedAt": "2026-08-20T22:07:34+05:30",
+      "minOpenClipVersion": "1.13.0"
     },
     {
       "id": "com.openclip.obsidiancapture",
@@ -1047,12 +1127,13 @@
       "description": "Capture selected text to an Obsidian vault note.",
       "author": "OpenClip Team",
       "icon": "icon.svg",
-      "version": "1.1.0",
+      "version": "1.1.1",
       "downloadCount": 300,
-      "downloadURL": "https://github.com/ganeshmshetty/openclip-extensions/releases/download/com.openclip.obsidiancapture@1.1.0/ObsidianCapture.openclipext.zip",
+      "downloadURL": "https://github.com/ganeshmshetty/openclip-extensions/releases/download/com.openclip.obsidiancapture@1.1.1/ObsidianCapture.openclipext.zip",
       "iconURL": "https://cdn.jsdelivr.net/gh/ganeshmshetty/openclip-extensions@main/published/icons/com.openclip.obsidiancapture.svg",
-      "publishedAt": "2026-09-24T23:46:29+05:30",
-      "addedAt": "2026-08-20T22:28:33+05:30"
+      "publishedAt": "2026-12-23T19:36:24+05:30",
+      "addedAt": "2026-08-20T22:28:33+05:30",
+      "minOpenClipVersion": "1.13.0"
     },
     {
       "id": "com.echohn.openclip.omnifocus",
@@ -1060,12 +1141,13 @@
       "description": "Send selected text to OmniFocus 4 as an Inbox task or via Quick Entry.",
       "author": "echohn",
       "icon": "omnitick.svg",
-      "version": "1.1.0",
+      "version": "1.1.1",
       "downloadCount": 29,
-      "downloadURL": "https://github.com/ganeshmshetty/openclip-extensions/releases/download/com.echohn.openclip.omnifocus@1.1.0/OmniFocus.openclipext.zip",
+      "downloadURL": "https://github.com/ganeshmshetty/openclip-extensions/releases/download/com.echohn.openclip.omnifocus@1.1.1/OmniFocus.openclipext.zip",
       "iconURL": "https://cdn.jsdelivr.net/gh/ganeshmshetty/openclip-extensions@main/published/icons/com.echohn.openclip.omnifocus.svg",
-      "publishedAt": "2026-09-24T23:46:29+05:30",
-      "addedAt": "2026-09-13T15:17:29+08:00"
+      "publishedAt": "2026-12-23T19:36:24+05:30",
+      "addedAt": "2026-09-13T15:17:29+08:00",
+      "minOpenClipVersion": "1.13.0"
     },
     {
       "id": "com.openclip.paragraphcount",
@@ -1073,12 +1155,13 @@
       "description": "Count the paragraphs in the selected text.",
       "author": "OpenClip Team",
       "icon": "icon.svg",
-      "version": "1.3.0",
+      "version": "1.3.1",
       "downloadCount": 74,
-      "downloadURL": "https://github.com/ganeshmshetty/openclip-extensions/releases/download/com.openclip.paragraphcount@1.3.0/ParagraphCount.openclipext.zip",
+      "downloadURL": "https://github.com/ganeshmshetty/openclip-extensions/releases/download/com.openclip.paragraphcount@1.3.1/ParagraphCount.openclipext.zip",
       "iconURL": "https://cdn.jsdelivr.net/gh/ganeshmshetty/openclip-extensions@main/published/icons/com.openclip.paragraphcount.svg",
-      "publishedAt": "2026-09-24T23:46:29+05:30",
-      "addedAt": "2026-08-20T22:15:43+05:30"
+      "publishedAt": "2026-12-23T19:36:24+05:30",
+      "addedAt": "2026-08-20T22:15:43+05:30",
+      "minOpenClipVersion": "1.13.0"
     },
     {
       "id": "com.openclip.pascalcase",
@@ -1086,12 +1169,13 @@
       "description": "Convert selected text to PascalCase.",
       "author": "OpenClip Team",
       "icon": "icon.svg",
-      "version": "1.1.0",
+      "version": "1.1.1",
       "downloadCount": 67,
-      "downloadURL": "https://github.com/ganeshmshetty/openclip-extensions/releases/download/com.openclip.pascalcase@1.1.0/PascalCase.openclipext.zip",
+      "downloadURL": "https://github.com/ganeshmshetty/openclip-extensions/releases/download/com.openclip.pascalcase@1.1.1/PascalCase.openclipext.zip",
       "iconURL": "https://cdn.jsdelivr.net/gh/ganeshmshetty/openclip-extensions@main/published/icons/com.openclip.pascalcase.svg",
-      "publishedAt": "2026-09-24T23:46:29+05:30",
-      "addedAt": "2026-08-20T21:44:44+05:30"
+      "publishedAt": "2026-12-23T19:36:24+05:30",
+      "addedAt": "2026-08-20T21:44:44+05:30",
+      "minOpenClipVersion": "1.13.0"
     },
     {
       "id": "com.openclip.pasteenter",
@@ -1099,12 +1183,13 @@
       "description": "Paste clipboard text and press Return.",
       "author": "OpenClip Team",
       "icon": "icon.svg",
-      "version": "1.2.0",
+      "version": "1.2.1",
       "downloadCount": 175,
-      "downloadURL": "https://github.com/ganeshmshetty/openclip-extensions/releases/download/com.openclip.pasteenter@1.2.0/PasteEnter.openclipext.zip",
+      "downloadURL": "https://github.com/ganeshmshetty/openclip-extensions/releases/download/com.openclip.pasteenter@1.2.1/PasteEnter.openclipext.zip",
       "iconURL": "https://cdn.jsdelivr.net/gh/ganeshmshetty/openclip-extensions@main/published/icons/com.openclip.pasteenter.svg",
-      "publishedAt": "2026-10-03T20:43:55+05:30",
-      "addedAt": "2026-08-20T22:20:25+05:30"
+      "publishedAt": "2026-12-23T19:36:24+05:30",
+      "addedAt": "2026-08-20T22:20:25+05:30",
+      "minOpenClipVersion": "1.13.0"
     },
     {
       "id": "com.openclip.pasteplaintext",
@@ -1112,12 +1197,13 @@
       "description": "Paste clipboard content as plain text, stripping formatting.",
       "author": "OpenClip Team",
       "icon": "icon.svg",
-      "version": "1.2.0",
+      "version": "1.2.1",
       "downloadCount": 494,
-      "downloadURL": "https://github.com/ganeshmshetty/openclip-extensions/releases/download/com.openclip.pasteplaintext@1.2.0/PastePlainText.openclipext.zip",
+      "downloadURL": "https://github.com/ganeshmshetty/openclip-extensions/releases/download/com.openclip.pasteplaintext@1.2.1/PastePlainText.openclipext.zip",
       "iconURL": "https://cdn.jsdelivr.net/gh/ganeshmshetty/openclip-extensions@main/published/icons/com.openclip.pasteplaintext.svg",
-      "publishedAt": "2026-10-03T20:43:55+05:30",
-      "addedAt": "2026-09-24T20:11:50+05:30"
+      "publishedAt": "2026-12-23T19:36:24+05:30",
+      "addedAt": "2026-09-24T20:11:50+05:30",
+      "minOpenClipVersion": "1.13.0"
     },
     {
       "id": "com.openclip.pypisearch",
@@ -1125,12 +1211,13 @@
       "description": "Search Python packages on PyPI.",
       "author": "OpenClip Team",
       "icon": "icon.svg",
-      "version": "1.1.0",
+      "version": "1.1.1",
       "downloadCount": 36,
-      "downloadURL": "https://github.com/ganeshmshetty/openclip-extensions/releases/download/com.openclip.pypisearch@1.1.0/PypiSearch.openclipext.zip",
+      "downloadURL": "https://github.com/ganeshmshetty/openclip-extensions/releases/download/com.openclip.pypisearch@1.1.1/PypiSearch.openclipext.zip",
       "iconURL": "https://cdn.jsdelivr.net/gh/ganeshmshetty/openclip-extensions@main/published/icons/com.openclip.pypisearch.svg",
-      "publishedAt": "2026-09-24T23:46:29+05:30",
-      "addedAt": "2026-08-20T22:24:26+05:30"
+      "publishedAt": "2026-12-23T19:36:24+05:30",
+      "addedAt": "2026-08-20T22:24:26+05:30",
+      "minOpenClipVersion": "1.13.0"
     },
     {
       "id": "com.openclip.qrcode",
@@ -1138,12 +1225,13 @@
       "description": "Generate a QR code from text or URL with live preview, save, copy, and drag support.",
       "author": "OpenClip Team",
       "icon": "icon.svg",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "downloadCount": 728,
-      "downloadURL": "https://github.com/ganeshmshetty/openclip-extensions/releases/download/com.openclip.qrcode@1.0.0/QRCode.openclipext.zip",
+      "downloadURL": "https://github.com/ganeshmshetty/openclip-extensions/releases/download/com.openclip.qrcode@1.0.1/QRCode.openclipext.zip",
       "iconURL": "https://cdn.jsdelivr.net/gh/ganeshmshetty/openclip-extensions@main/published/icons/com.openclip.qrcode.svg",
-      "publishedAt": "2026-09-27T10:45:34+05:30",
-      "addedAt": "2026-09-27T10:45:34+05:30"
+      "publishedAt": "2026-12-23T19:36:24+05:30",
+      "addedAt": "2026-09-27T10:45:34+05:30",
+      "minOpenClipVersion": "1.13.0"
     },
     {
       "id": "com.openclip.quickdecision",
@@ -1151,12 +1239,13 @@
       "description": "Make fast binary decisions on selected text.",
       "author": "OpenClip Team",
       "icon": "icon.svg",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "downloadCount": 282,
-      "downloadURL": "https://github.com/ganeshmshetty/openclip-extensions/releases/download/com.openclip.quickdecision@1.0.0/QuickDecision.openclipext.zip",
+      "downloadURL": "https://github.com/ganeshmshetty/openclip-extensions/releases/download/com.openclip.quickdecision@1.0.1/QuickDecision.openclipext.zip",
       "iconURL": "https://cdn.jsdelivr.net/gh/ganeshmshetty/openclip-extensions@main/published/icons/com.openclip.quickdecision.svg",
-      "publishedAt": "2026-09-28T17:04:05+05:30",
-      "addedAt": "2026-09-28T17:04:05+05:30"
+      "publishedAt": "2026-12-23T19:36:24+05:30",
+      "addedAt": "2026-09-28T17:04:05+05:30",
+      "minOpenClipVersion": "1.13.0"
     },
     {
       "id": "com.openclip.quickshell",
@@ -1164,25 +1253,27 @@
       "description": "Run shell commands silently in the background with adaptive visual feedback, status toasts, and prepend/append options.",
       "author": "OpenClip Team",
       "icon": "icon.svg",
-      "version": "1.1.0",
+      "version": "1.1.1",
       "downloadCount": 976,
-      "downloadURL": "https://github.com/ganeshmshetty/openclip-extensions/releases/download/com.openclip.quickshell@1.1.0/QuickShell.openclipext.zip",
+      "downloadURL": "https://github.com/ganeshmshetty/openclip-extensions/releases/download/com.openclip.quickshell@1.1.1/QuickShell.openclipext.zip",
       "iconURL": "https://cdn.jsdelivr.net/gh/ganeshmshetty/openclip-extensions@main/published/icons/com.openclip.quickshell.svg",
-      "publishedAt": "2026-09-24T23:46:29+05:30",
-      "addedAt": "2026-09-08T14:36:47+05:30"
+      "publishedAt": "2026-12-23T19:36:24+05:30",
+      "addedAt": "2026-09-08T14:36:47+05:30",
+      "minOpenClipVersion": "1.13.0"
     },
     {
       "id": "com.openclip.quick-translate",
       "name": "Quick Translate",
-      "description": "Translate the selected text instantly \u2014 result previewed in the popup or pasted in place. Fully keyless: cascades across Google, LibreTranslate, SimplyTranslate, and Lingva endpoints with source-language auto-detection.",
+      "description": "Translate the selected text instantly — result previewed in the popup or pasted in place. Fully keyless: cascades across Google, LibreTranslate, SimplyTranslate, and Lingva endpoints with source-language auto-detection.",
       "author": "OpenClip Team",
       "icon": "character.bubble",
-      "version": "1.4.0",
+      "version": "1.4.1",
       "downloadCount": 1725,
-      "downloadURL": "https://github.com/ganeshmshetty/openclip-extensions/releases/download/com.openclip.quick-translate@1.4.0/QuickTranslate.openclipext.zip",
+      "downloadURL": "https://github.com/ganeshmshetty/openclip-extensions/releases/download/com.openclip.quick-translate@1.4.1/QuickTranslate.openclipext.zip",
       "iconURL": "https://cdn.jsdelivr.net/gh/ganeshmshetty/openclip-extensions@main/published/icons/com.openclip.quick-translate.svg",
-      "publishedAt": "2026-10-21T22:58:52+05:30",
-      "addedAt": "2026-08-23T13:11:10+05:30"
+      "publishedAt": "2026-12-23T19:36:24+05:30",
+      "addedAt": "2026-08-23T13:11:10+05:30",
+      "minOpenClipVersion": "1.13.0"
     },
     {
       "id": "com.openclip.quotelines",
@@ -1190,12 +1281,13 @@
       "description": "Enclose every individual line in double quotes.",
       "author": "OpenClip Team",
       "icon": "icon.svg",
-      "version": "1.1.0",
+      "version": "1.1.1",
       "downloadCount": 89,
-      "downloadURL": "https://github.com/ganeshmshetty/openclip-extensions/releases/download/com.openclip.quotelines@1.1.0/QuoteLines.openclipext.zip",
+      "downloadURL": "https://github.com/ganeshmshetty/openclip-extensions/releases/download/com.openclip.quotelines@1.1.1/QuoteLines.openclipext.zip",
       "iconURL": "https://cdn.jsdelivr.net/gh/ganeshmshetty/openclip-extensions@main/published/icons/com.openclip.quotelines.svg",
-      "publishedAt": "2026-09-24T23:46:29+05:30",
-      "addedAt": "2026-08-20T22:07:34+05:30"
+      "publishedAt": "2026-12-23T19:36:24+05:30",
+      "addedAt": "2026-08-20T22:07:34+05:30",
+      "minOpenClipVersion": "1.13.0"
     },
     {
       "id": "com.openclip.readinglist",
@@ -1203,12 +1295,13 @@
       "description": "Save the selected URL to Safari Reading List.",
       "author": "OpenClip Team",
       "icon": "icon.svg",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "downloadCount": 27,
-      "downloadURL": "https://github.com/ganeshmshetty/openclip-extensions/releases/download/com.openclip.readinglist@1.0.0/ReadingList.openclipext.zip",
+      "downloadURL": "https://github.com/ganeshmshetty/openclip-extensions/releases/download/com.openclip.readinglist@1.0.1/ReadingList.openclipext.zip",
       "iconURL": "https://cdn.jsdelivr.net/gh/ganeshmshetty/openclip-extensions@main/published/icons/com.openclip.readinglist.svg",
-      "publishedAt": "2026-10-08T16:04:46+05:30",
-      "addedAt": "2026-10-08T16:04:46+05:30"
+      "publishedAt": "2026-12-23T19:36:24+05:30",
+      "addedAt": "2026-10-08T16:04:46+05:30",
+      "minOpenClipVersion": "1.13.0"
     },
     {
       "id": "com.openclip.refine",
@@ -1216,12 +1309,13 @@
       "description": "Open selected text in Refine to check and improve your writing.",
       "author": "Refine",
       "icon": "icon.png",
-      "version": "1.1.0",
+      "version": "1.1.1",
       "downloadCount": 147,
-      "downloadURL": "https://github.com/ganeshmshetty/openclip-extensions/releases/download/com.openclip.refine@1.1.0/Refine.openclipext.zip",
+      "downloadURL": "https://github.com/ganeshmshetty/openclip-extensions/releases/download/com.openclip.refine@1.1.1/Refine.openclipext.zip",
       "iconURL": "https://cdn.jsdelivr.net/gh/ganeshmshetty/openclip-extensions@main/published/icons/com.openclip.refine.svg",
-      "publishedAt": "2026-09-24T23:46:29+05:30",
-      "addedAt": "2026-09-06T09:08:26+05:30"
+      "publishedAt": "2026-12-23T19:36:24+05:30",
+      "addedAt": "2026-09-06T09:08:26+05:30",
+      "minOpenClipVersion": "1.13.0"
     },
     {
       "id": "com.openclip.removeallspaces",
@@ -1229,12 +1323,13 @@
       "description": "Strip all whitespace from the selected text.",
       "author": "OpenClip Team",
       "icon": "icon.svg",
-      "version": "1.1.0",
+      "version": "1.1.1",
       "downloadCount": 136,
-      "downloadURL": "https://github.com/ganeshmshetty/openclip-extensions/releases/download/com.openclip.removeallspaces@1.1.0/RemoveAllSpaces.openclipext.zip",
+      "downloadURL": "https://github.com/ganeshmshetty/openclip-extensions/releases/download/com.openclip.removeallspaces@1.1.1/RemoveAllSpaces.openclipext.zip",
       "iconURL": "https://cdn.jsdelivr.net/gh/ganeshmshetty/openclip-extensions@main/published/icons/com.openclip.removeallspaces.svg",
-      "publishedAt": "2026-09-24T23:46:29+05:30",
-      "addedAt": "2026-08-20T21:44:44+05:30"
+      "publishedAt": "2026-12-23T19:36:24+05:30",
+      "addedAt": "2026-08-20T21:44:44+05:30",
+      "minOpenClipVersion": "1.13.0"
     },
     {
       "id": "com.openclip.removelinebreaks",
@@ -1242,12 +1337,13 @@
       "description": "Replace line breaks with spaces.",
       "author": "OpenClip Team",
       "icon": "icon.svg",
-      "version": "1.2.0",
+      "version": "1.2.1",
       "downloadCount": 268,
-      "downloadURL": "https://github.com/ganeshmshetty/openclip-extensions/releases/download/com.openclip.removelinebreaks@1.2.0/RemoveLineBreaks.openclipext.zip",
+      "downloadURL": "https://github.com/ganeshmshetty/openclip-extensions/releases/download/com.openclip.removelinebreaks@1.2.1/RemoveLineBreaks.openclipext.zip",
       "iconURL": "https://cdn.jsdelivr.net/gh/ganeshmshetty/openclip-extensions@main/published/icons/com.openclip.removelinebreaks.svg",
-      "publishedAt": "2026-10-16T15:54:08Z",
-      "addedAt": "2026-08-20T21:44:44+05:30"
+      "publishedAt": "2026-12-23T19:36:24+05:30",
+      "addedAt": "2026-08-20T21:44:44+05:30",
+      "minOpenClipVersion": "1.13.0"
     },
     {
       "id": "com.openclip.removequotemarkers",
@@ -1255,12 +1351,13 @@
       "description": "Strip email-style \"> \" quote markers, including nested ones, from the start of each line.",
       "author": "OpenClip Team",
       "icon": "icon.svg",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "downloadCount": 25,
-      "downloadURL": "https://github.com/ganeshmshetty/openclip-extensions/releases/download/com.openclip.removequotemarkers@1.0.0/RemoveQuoteMarkers.openclipext.zip",
+      "downloadURL": "https://github.com/ganeshmshetty/openclip-extensions/releases/download/com.openclip.removequotemarkers@1.0.1/RemoveQuoteMarkers.openclipext.zip",
       "iconURL": "https://cdn.jsdelivr.net/gh/ganeshmshetty/openclip-extensions@main/published/icons/com.openclip.removequotemarkers.svg",
-      "publishedAt": "2026-10-25T18:10:57+05:30",
-      "addedAt": "2026-10-25T18:10:57+05:30"
+      "publishedAt": "2026-12-23T19:36:24+05:30",
+      "addedAt": "2026-10-25T18:10:57+05:30",
+      "minOpenClipVersion": "1.13.0"
     },
     {
       "id": "com.openclip.render-html",
@@ -1268,12 +1365,13 @@
       "description": "Interpret the selected HTML markup and paste it as rendered rich text.",
       "author": "OpenClip Team",
       "icon": "icon.svg",
-      "version": "1.2.0",
+      "version": "1.2.1",
       "downloadCount": 79,
-      "downloadURL": "https://github.com/ganeshmshetty/openclip-extensions/releases/download/com.openclip.render-html@1.2.0/RenderHTML.openclipext.zip",
+      "downloadURL": "https://github.com/ganeshmshetty/openclip-extensions/releases/download/com.openclip.render-html@1.2.1/RenderHTML.openclipext.zip",
       "iconURL": "https://cdn.jsdelivr.net/gh/ganeshmshetty/openclip-extensions@main/published/icons/com.openclip.render-html.svg",
-      "publishedAt": "2026-09-24T23:46:29+05:30",
-      "addedAt": "2026-08-22T10:44:48+05:30"
+      "publishedAt": "2026-12-23T19:36:24+05:30",
+      "addedAt": "2026-08-22T10:44:48+05:30",
+      "minOpenClipVersion": "1.13.0"
     },
     {
       "id": "com.openclip.render-latex-math",
@@ -1281,12 +1379,13 @@
       "description": "Turn selected LaTeX math into an SVG image, offline with MathJax. Math only, not full LaTeX documents.",
       "author": "OpenClip Team",
       "icon": "icon.svg",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "downloadCount": 41,
-      "downloadURL": "https://github.com/ganeshmshetty/openclip-extensions/releases/download/com.openclip.render-latex-math@1.0.0/RenderLaTeXMath.openclipext.zip",
+      "downloadURL": "https://github.com/ganeshmshetty/openclip-extensions/releases/download/com.openclip.render-latex-math@1.0.1/RenderLaTeXMath.openclipext.zip",
       "iconURL": "https://cdn.jsdelivr.net/gh/ganeshmshetty/openclip-extensions@main/published/icons/com.openclip.render-latex-math.svg",
-      "publishedAt": "2026-10-25T19:07:15+05:30",
-      "addedAt": "2026-10-25T18:32:10+05:30"
+      "publishedAt": "2026-12-23T19:36:24+05:30",
+      "addedAt": "2026-10-25T18:32:10+05:30",
+      "minOpenClipVersion": "1.13.0"
     },
     {
       "id": "com.openclip.render-markdown",
@@ -1294,12 +1393,13 @@
       "description": "Interpret the selected Markdown source and paste it as rendered rich text.",
       "author": "OpenClip Team",
       "icon": "icon.svg",
-      "version": "1.1.0",
+      "version": "1.1.1",
       "downloadCount": 111,
-      "downloadURL": "https://github.com/ganeshmshetty/openclip-extensions/releases/download/com.openclip.render-markdown@1.1.0/RenderMarkdown.openclipext.zip",
+      "downloadURL": "https://github.com/ganeshmshetty/openclip-extensions/releases/download/com.openclip.render-markdown@1.1.1/RenderMarkdown.openclipext.zip",
       "iconURL": "https://cdn.jsdelivr.net/gh/ganeshmshetty/openclip-extensions@main/published/icons/com.openclip.render-markdown.svg",
-      "publishedAt": "2026-09-24T23:46:29+05:30",
-      "addedAt": "2026-08-22T10:44:48+05:30"
+      "publishedAt": "2026-12-23T19:36:24+05:30",
+      "addedAt": "2026-08-22T10:44:48+05:30",
+      "minOpenClipVersion": "1.13.0"
     },
     {
       "id": "com.openclip.render-mermaid",
@@ -1307,12 +1407,13 @@
       "description": "Turn selected Mermaid code into SVG or PNG diagrams, offline with Mermaid 13.",
       "author": "OpenClip Team",
       "icon": "icon.svg",
-      "version": "1.2.0",
+      "version": "1.2.1",
       "downloadCount": 667,
-      "downloadURL": "https://github.com/ganeshmshetty/openclip-extensions/releases/download/com.openclip.render-mermaid@1.2.0/RenderMermaid.openclipext.zip",
+      "downloadURL": "https://github.com/ganeshmshetty/openclip-extensions/releases/download/com.openclip.render-mermaid@1.2.1/RenderMermaid.openclipext.zip",
       "iconURL": "https://cdn.jsdelivr.net/gh/ganeshmshetty/openclip-extensions@main/published/icons/com.openclip.render-mermaid.svg",
-      "publishedAt": "2026-12-18T18:34:07+05:30",
-      "addedAt": "2026-10-18T13:29:53+05:30"
+      "publishedAt": "2026-12-23T19:36:24+05:30",
+      "addedAt": "2026-10-18T13:29:53+05:30",
+      "minOpenClipVersion": "1.13.0"
     },
     {
       "id": "com.openclip.reverselines",
@@ -1320,12 +1421,13 @@
       "description": "Reverse the vertical order of lines.",
       "author": "OpenClip Team",
       "icon": "icon.svg",
-      "version": "1.1.0",
+      "version": "1.1.1",
       "downloadCount": 54,
-      "downloadURL": "https://github.com/ganeshmshetty/openclip-extensions/releases/download/com.openclip.reverselines@1.1.0/ReverseLines.openclipext.zip",
+      "downloadURL": "https://github.com/ganeshmshetty/openclip-extensions/releases/download/com.openclip.reverselines@1.1.1/ReverseLines.openclipext.zip",
       "iconURL": "https://cdn.jsdelivr.net/gh/ganeshmshetty/openclip-extensions@main/published/icons/com.openclip.reverselines.svg",
-      "publishedAt": "2026-09-24T23:46:29+05:30",
-      "addedAt": "2026-08-20T22:07:34+05:30"
+      "publishedAt": "2026-12-23T19:36:24+05:30",
+      "addedAt": "2026-08-20T22:07:34+05:30",
+      "minOpenClipVersion": "1.13.0"
     },
     {
       "id": "com.openclip.reversetext",
@@ -1333,12 +1435,13 @@
       "description": "Reverse the entire string character-by-character.",
       "author": "OpenClip Team",
       "icon": "icon.svg",
-      "version": "1.1.0",
+      "version": "1.1.1",
       "downloadCount": 50,
-      "downloadURL": "https://github.com/ganeshmshetty/openclip-extensions/releases/download/com.openclip.reversetext@1.1.0/ReverseText.openclipext.zip",
+      "downloadURL": "https://github.com/ganeshmshetty/openclip-extensions/releases/download/com.openclip.reversetext@1.1.1/ReverseText.openclipext.zip",
       "iconURL": "https://cdn.jsdelivr.net/gh/ganeshmshetty/openclip-extensions@main/published/icons/com.openclip.reversetext.svg",
-      "publishedAt": "2026-09-24T23:46:29+05:30",
-      "addedAt": "2026-08-20T21:44:44+05:30"
+      "publishedAt": "2026-12-23T19:36:24+05:30",
+      "addedAt": "2026-08-20T21:44:44+05:30",
+      "minOpenClipVersion": "1.13.0"
     },
     {
       "id": "com.openclip.reversewords",
@@ -1346,12 +1449,13 @@
       "description": "Reverse word order while keeping word characters intact.",
       "author": "OpenClip Team",
       "icon": "icon.svg",
-      "version": "1.1.0",
+      "version": "1.1.1",
       "downloadCount": 47,
-      "downloadURL": "https://github.com/ganeshmshetty/openclip-extensions/releases/download/com.openclip.reversewords@1.1.0/ReverseWords.openclipext.zip",
+      "downloadURL": "https://github.com/ganeshmshetty/openclip-extensions/releases/download/com.openclip.reversewords@1.1.1/ReverseWords.openclipext.zip",
       "iconURL": "https://cdn.jsdelivr.net/gh/ganeshmshetty/openclip-extensions@main/published/icons/com.openclip.reversewords.svg",
-      "publishedAt": "2026-09-24T23:46:29+05:30",
-      "addedAt": "2026-08-20T21:44:44+05:30"
+      "publishedAt": "2026-12-23T19:36:24+05:30",
+      "addedAt": "2026-08-20T21:44:44+05:30",
+      "minOpenClipVersion": "1.13.0"
     },
     {
       "id": "com.openclip.rot13",
@@ -1359,12 +1463,13 @@
       "description": "Apply ROT13 substitution cipher to selected text.",
       "author": "OpenClip Team",
       "icon": "icon.svg",
-      "version": "1.1.0",
+      "version": "1.1.1",
       "downloadCount": 26,
-      "downloadURL": "https://github.com/ganeshmshetty/openclip-extensions/releases/download/com.openclip.rot13@1.1.0/Rot13.openclipext.zip",
+      "downloadURL": "https://github.com/ganeshmshetty/openclip-extensions/releases/download/com.openclip.rot13@1.1.1/Rot13.openclipext.zip",
       "iconURL": "https://cdn.jsdelivr.net/gh/ganeshmshetty/openclip-extensions@main/published/icons/com.openclip.rot13.svg",
-      "publishedAt": "2026-09-24T23:46:29+05:30",
-      "addedAt": "2026-08-20T21:44:44+05:30"
+      "publishedAt": "2026-12-23T19:36:24+05:30",
+      "addedAt": "2026-08-20T21:44:44+05:30",
+      "minOpenClipVersion": "1.13.0"
     },
     {
       "id": "com.openclip.roundbrackets",
@@ -1372,12 +1477,13 @@
       "description": "Wrap selected text in round brackets.",
       "author": "OpenClip Team",
       "icon": "icon.svg",
-      "version": "1.1.0",
+      "version": "1.1.1",
       "downloadCount": 138,
-      "downloadURL": "https://github.com/ganeshmshetty/openclip-extensions/releases/download/com.openclip.roundbrackets@1.1.0/RoundBrackets.openclipext.zip",
+      "downloadURL": "https://github.com/ganeshmshetty/openclip-extensions/releases/download/com.openclip.roundbrackets@1.1.1/RoundBrackets.openclipext.zip",
       "iconURL": "https://cdn.jsdelivr.net/gh/ganeshmshetty/openclip-extensions@main/published/icons/com.openclip.roundbrackets.svg",
-      "publishedAt": "2026-09-24T23:46:29+05:30",
-      "addedAt": "2026-08-21T21:29:28+05:30"
+      "publishedAt": "2026-12-23T19:36:24+05:30",
+      "addedAt": "2026-08-21T21:29:28+05:30",
+      "minOpenClipVersion": "1.13.0"
     },
     {
       "id": "com.openclip.runcommand",
@@ -1385,12 +1491,13 @@
       "description": "Run the selected text as a command in the active terminal window with optional prepend/append text. Supports Terminal, iTerm2, Warp, Ghostty, kitty, and cmux.",
       "author": "OpenClip Team",
       "icon": "icon.svg",
-      "version": "1.1.0",
+      "version": "1.1.1",
       "downloadCount": 746,
-      "downloadURL": "https://github.com/ganeshmshetty/openclip-extensions/releases/download/com.openclip.runcommand@1.1.0/RunCommand.openclipext.zip",
+      "downloadURL": "https://github.com/ganeshmshetty/openclip-extensions/releases/download/com.openclip.runcommand@1.1.1/RunCommand.openclipext.zip",
       "iconURL": "https://cdn.jsdelivr.net/gh/ganeshmshetty/openclip-extensions@main/published/icons/com.openclip.runcommand.svg",
-      "publishedAt": "2026-09-24T23:46:29+05:30",
-      "addedAt": "2026-09-08T13:38:44+05:30"
+      "publishedAt": "2026-12-23T19:36:24+05:30",
+      "addedAt": "2026-09-08T13:38:44+05:30",
+      "minOpenClipVersion": "1.13.0"
     },
     {
       "id": "com.openclip.scratchpad",
@@ -1398,12 +1505,13 @@
       "description": "Append the selected text to Scratchpad.",
       "author": "OpenClip Team",
       "icon": "icon.svg",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "downloadCount": 26,
-      "downloadURL": "https://github.com/ganeshmshetty/openclip-extensions/releases/download/com.openclip.scratchpad@1.0.0/Scratchpad.openclipext.zip",
+      "downloadURL": "https://github.com/ganeshmshetty/openclip-extensions/releases/download/com.openclip.scratchpad@1.0.1/Scratchpad.openclipext.zip",
       "iconURL": "https://cdn.jsdelivr.net/gh/ganeshmshetty/openclip-extensions@main/published/icons/com.openclip.scratchpad.svg",
-      "publishedAt": "2026-10-22T14:27:19+05:30",
-      "addedAt": "2026-10-22T14:27:19+05:30"
+      "publishedAt": "2026-12-23T19:36:24+05:30",
+      "addedAt": "2026-10-22T14:27:19+05:30",
+      "minOpenClipVersion": "1.13.0"
     },
     {
       "id": "com.openclip.youtube",
@@ -1411,12 +1519,13 @@
       "description": "Search YouTube for the selected text.",
       "author": "OpenClip Team",
       "icon": "play.circle",
-      "version": "1.1.0",
+      "version": "1.1.1",
       "downloadCount": 377,
-      "downloadURL": "https://github.com/ganeshmshetty/openclip-extensions/releases/download/com.openclip.youtube@1.1.0/SearchYouTube.openclipext.zip",
+      "downloadURL": "https://github.com/ganeshmshetty/openclip-extensions/releases/download/com.openclip.youtube@1.1.1/SearchYouTube.openclipext.zip",
       "iconURL": "https://cdn.jsdelivr.net/gh/ganeshmshetty/openclip-extensions@main/published/icons/com.openclip.youtube.svg",
-      "publishedAt": "2026-09-24T23:46:29+05:30",
-      "addedAt": "2026-08-05T22:25:01+05:30"
+      "publishedAt": "2026-12-23T19:36:24+05:30",
+      "addedAt": "2026-08-05T22:25:01+05:30",
+      "minOpenClipVersion": "1.13.0"
     },
     {
       "id": "com.openclip.selectall",
@@ -1424,12 +1533,13 @@
       "description": "Select all content in the current application.",
       "author": "OpenClip Team",
       "icon": "icon.svg",
-      "version": "1.2.0",
+      "version": "1.2.1",
       "downloadCount": 266,
-      "downloadURL": "https://github.com/ganeshmshetty/openclip-extensions/releases/download/com.openclip.selectall@1.2.0/SelectAll.openclipext.zip",
+      "downloadURL": "https://github.com/ganeshmshetty/openclip-extensions/releases/download/com.openclip.selectall@1.2.1/SelectAll.openclipext.zip",
       "iconURL": "https://cdn.jsdelivr.net/gh/ganeshmshetty/openclip-extensions@main/published/icons/com.openclip.selectall.svg",
-      "publishedAt": "2026-10-03T20:43:55+05:30",
-      "addedAt": "2026-08-20T22:20:25+05:30"
+      "publishedAt": "2026-12-23T19:36:24+05:30",
+      "addedAt": "2026-08-20T22:20:25+05:30",
+      "minOpenClipVersion": "1.13.0"
     },
     {
       "id": "com.openclip.semanticversion",
@@ -1437,12 +1547,13 @@
       "description": "Bump the major, minor, patch or pre-release part of a selected semantic version.",
       "author": "OpenClip Team",
       "icon": "icon.svg",
-      "version": "1.1.0",
+      "version": "1.1.1",
       "downloadCount": 52,
-      "downloadURL": "https://github.com/ganeshmshetty/openclip-extensions/releases/download/com.openclip.semanticversion@1.1.0/SemanticVersion.openclipext.zip",
+      "downloadURL": "https://github.com/ganeshmshetty/openclip-extensions/releases/download/com.openclip.semanticversion@1.1.1/SemanticVersion.openclipext.zip",
       "iconURL": "https://cdn.jsdelivr.net/gh/ganeshmshetty/openclip-extensions@main/published/icons/com.openclip.semanticversion.svg",
-      "publishedAt": "2026-09-24T23:46:29+05:30",
-      "addedAt": "2026-09-18T19:01:06+05:30"
+      "publishedAt": "2026-12-23T19:36:24+05:30",
+      "addedAt": "2026-09-18T19:01:06+05:30",
+      "minOpenClipVersion": "1.13.0"
     },
     {
       "id": "com.openclip.sentencecase",
@@ -1450,12 +1561,13 @@
       "description": "Capitalize the first letter of each sentence.",
       "author": "OpenClip Team",
       "icon": "icon.svg",
-      "version": "1.1.0",
+      "version": "1.1.1",
       "downloadCount": 277,
-      "downloadURL": "https://github.com/ganeshmshetty/openclip-extensions/releases/download/com.openclip.sentencecase@1.1.0/SentenceCase.openclipext.zip",
+      "downloadURL": "https://github.com/ganeshmshetty/openclip-extensions/releases/download/com.openclip.sentencecase@1.1.1/SentenceCase.openclipext.zip",
       "iconURL": "https://cdn.jsdelivr.net/gh/ganeshmshetty/openclip-extensions@main/published/icons/com.openclip.sentencecase.svg",
-      "publishedAt": "2026-09-24T23:46:29+05:30",
-      "addedAt": "2026-08-20T21:44:44+05:30"
+      "publishedAt": "2026-12-23T19:36:24+05:30",
+      "addedAt": "2026-08-20T21:44:44+05:30",
+      "minOpenClipVersion": "1.13.0"
     },
     {
       "id": "com.openclip.shortenlink",
@@ -1463,12 +1575,13 @@
       "description": "Shorten the selected URL using is.gd or v.gd, with optional automatic fallback.",
       "author": "OpenClip Team",
       "icon": "icon.svg",
-      "version": "1.2.3",
+      "version": "1.2.4",
       "downloadCount": 1368,
-      "downloadURL": "https://github.com/ganeshmshetty/openclip-extensions/releases/download/com.openclip.shortenlink@1.2.3/ShortenLink.openclipext.zip",
+      "downloadURL": "https://github.com/ganeshmshetty/openclip-extensions/releases/download/com.openclip.shortenlink@1.2.4/ShortenLink.openclipext.zip",
       "iconURL": "https://cdn.jsdelivr.net/gh/ganeshmshetty/openclip-extensions@main/published/icons/com.openclip.shortenlink.svg",
-      "publishedAt": "2026-10-01T22:56:21+05:30",
-      "addedAt": "2026-09-06T23:51:16+05:30"
+      "publishedAt": "2026-12-23T19:36:24+05:30",
+      "addedAt": "2026-09-06T23:51:16+05:30",
+      "minOpenClipVersion": "1.13.0"
     },
     {
       "id": "com.openclip.shufflelines",
@@ -1476,12 +1589,13 @@
       "description": "Randomize the order of lines in the selected text.",
       "author": "OpenClip Team",
       "icon": "icon.svg",
-      "version": "1.1.0",
+      "version": "1.1.1",
       "downloadCount": 43,
-      "downloadURL": "https://github.com/ganeshmshetty/openclip-extensions/releases/download/com.openclip.shufflelines@1.1.0/ShuffleLines.openclipext.zip",
+      "downloadURL": "https://github.com/ganeshmshetty/openclip-extensions/releases/download/com.openclip.shufflelines@1.1.1/ShuffleLines.openclipext.zip",
       "iconURL": "https://cdn.jsdelivr.net/gh/ganeshmshetty/openclip-extensions@main/published/icons/com.openclip.shufflelines.svg",
-      "publishedAt": "2026-09-24T23:46:29+05:30",
-      "addedAt": "2026-08-20T22:07:34+05:30"
+      "publishedAt": "2026-12-23T19:36:24+05:30",
+      "addedAt": "2026-08-20T22:07:34+05:30",
+      "minOpenClipVersion": "1.13.0"
     },
     {
       "id": "com.openclip.singlequotes",
@@ -1489,12 +1603,13 @@
       "description": "Wrap selected text in single quotes.",
       "author": "OpenClip Team",
       "icon": "icon.svg",
-      "version": "1.1.0",
+      "version": "1.1.1",
       "downloadCount": 116,
-      "downloadURL": "https://github.com/ganeshmshetty/openclip-extensions/releases/download/com.openclip.singlequotes@1.1.0/SingleQuotes.openclipext.zip",
+      "downloadURL": "https://github.com/ganeshmshetty/openclip-extensions/releases/download/com.openclip.singlequotes@1.1.1/SingleQuotes.openclipext.zip",
       "iconURL": "https://cdn.jsdelivr.net/gh/ganeshmshetty/openclip-extensions@main/published/icons/com.openclip.singlequotes.svg",
-      "publishedAt": "2026-09-24T23:46:29+05:30",
-      "addedAt": "2026-08-20T22:11:59+05:30"
+      "publishedAt": "2026-12-23T19:36:24+05:30",
+      "addedAt": "2026-08-20T22:11:59+05:30",
+      "minOpenClipVersion": "1.13.0"
     },
     {
       "id": "com.opeclip.slugify",
@@ -1502,12 +1617,13 @@
       "description": "Replace spaces with hyphens, remove special characters, and downcase.",
       "author": "OpenClip Team",
       "icon": "snail.svg",
-      "version": "1.1.0",
+      "version": "1.1.1",
       "downloadCount": 94,
-      "downloadURL": "https://github.com/ganeshmshetty/openclip-extensions/releases/download/com.opeclip.slugify@1.1.0/Slugify.openclipext.zip",
+      "downloadURL": "https://github.com/ganeshmshetty/openclip-extensions/releases/download/com.opeclip.slugify@1.1.1/Slugify.openclipext.zip",
       "iconURL": "https://cdn.jsdelivr.net/gh/ganeshmshetty/openclip-extensions@main/published/icons/com.opeclip.slugify.svg",
-      "publishedAt": "2026-09-24T23:46:29+05:30",
-      "addedAt": "2026-08-20T08:37:35+05:30"
+      "publishedAt": "2026-12-23T19:36:24+05:30",
+      "addedAt": "2026-08-20T08:37:35+05:30",
+      "minOpenClipVersion": "1.13.0"
     },
     {
       "id": "com.openclip.smartquotes",
@@ -1515,12 +1631,13 @@
       "description": "Convert straight quotes to curly quotes, or curly quotes back to straight.",
       "author": "OpenClip Team",
       "icon": "icon.svg",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "downloadCount": 44,
-      "downloadURL": "https://github.com/ganeshmshetty/openclip-extensions/releases/download/com.openclip.smartquotes@1.0.0/SmartQuotes.openclipext.zip",
+      "downloadURL": "https://github.com/ganeshmshetty/openclip-extensions/releases/download/com.openclip.smartquotes@1.0.1/SmartQuotes.openclipext.zip",
       "iconURL": "https://cdn.jsdelivr.net/gh/ganeshmshetty/openclip-extensions@main/published/icons/com.openclip.smartquotes.svg",
-      "publishedAt": "2026-10-25T18:08:41+05:30",
-      "addedAt": "2026-10-25T18:08:41+05:30"
+      "publishedAt": "2026-12-23T19:36:24+05:30",
+      "addedAt": "2026-10-25T18:08:41+05:30",
+      "minOpenClipVersion": "1.13.0"
     },
     {
       "id": "com.openclip.snakecase",
@@ -1528,12 +1645,13 @@
       "description": "Convert selected text to snake_case.",
       "author": "OpenClip Team",
       "icon": "icon.svg",
-      "version": "1.1.0",
+      "version": "1.1.1",
       "downloadCount": 97,
-      "downloadURL": "https://github.com/ganeshmshetty/openclip-extensions/releases/download/com.openclip.snakecase@1.1.0/SnakeCase.openclipext.zip",
+      "downloadURL": "https://github.com/ganeshmshetty/openclip-extensions/releases/download/com.openclip.snakecase@1.1.1/SnakeCase.openclipext.zip",
       "iconURL": "https://cdn.jsdelivr.net/gh/ganeshmshetty/openclip-extensions@main/published/icons/com.openclip.snakecase.svg",
-      "publishedAt": "2026-09-24T23:46:29+05:30",
-      "addedAt": "2026-08-20T21:44:44+05:30"
+      "publishedAt": "2026-12-23T19:36:24+05:30",
+      "addedAt": "2026-08-20T21:44:44+05:30",
+      "minOpenClipVersion": "1.13.0"
     },
     {
       "id": "com.openclip.sortalphabetical",
@@ -1541,12 +1659,13 @@
       "description": "Sort lines alphabetically (A to Z).",
       "author": "OpenClip Team",
       "icon": "icon.svg",
-      "version": "1.1.0",
+      "version": "1.1.1",
       "downloadCount": 201,
-      "downloadURL": "https://github.com/ganeshmshetty/openclip-extensions/releases/download/com.openclip.sortalphabetical@1.1.0/SortAlphabetical.openclipext.zip",
+      "downloadURL": "https://github.com/ganeshmshetty/openclip-extensions/releases/download/com.openclip.sortalphabetical@1.1.1/SortAlphabetical.openclipext.zip",
       "iconURL": "https://cdn.jsdelivr.net/gh/ganeshmshetty/openclip-extensions@main/published/icons/com.openclip.sortalphabetical.svg",
-      "publishedAt": "2026-09-24T23:46:29+05:30",
-      "addedAt": "2026-08-20T22:07:34+05:30"
+      "publishedAt": "2026-12-23T19:36:24+05:30",
+      "addedAt": "2026-08-20T22:07:34+05:30",
+      "minOpenClipVersion": "1.13.0"
     },
     {
       "id": "com.openclip.sortnumerical",
@@ -1554,12 +1673,13 @@
       "description": "Sort lines in numerical order.",
       "author": "OpenClip Team",
       "icon": "icon.svg",
-      "version": "1.1.0",
+      "version": "1.1.1",
       "downloadCount": 152,
-      "downloadURL": "https://github.com/ganeshmshetty/openclip-extensions/releases/download/com.openclip.sortnumerical@1.1.0/SortNumerical.openclipext.zip",
+      "downloadURL": "https://github.com/ganeshmshetty/openclip-extensions/releases/download/com.openclip.sortnumerical@1.1.1/SortNumerical.openclipext.zip",
       "iconURL": "https://cdn.jsdelivr.net/gh/ganeshmshetty/openclip-extensions@main/published/icons/com.openclip.sortnumerical.svg",
-      "publishedAt": "2026-09-24T23:46:29+05:30",
-      "addedAt": "2026-08-20T22:07:34+05:30"
+      "publishedAt": "2026-12-23T19:36:24+05:30",
+      "addedAt": "2026-08-20T22:07:34+05:30",
+      "minOpenClipVersion": "1.13.0"
     },
     {
       "id": "com.openclip.speakselection",
@@ -1567,12 +1687,13 @@
       "description": "Text-to-speech using system voice.",
       "author": "OpenClip Team",
       "icon": "icon.svg",
-      "version": "1.1.0",
+      "version": "1.1.1",
       "downloadCount": 566,
-      "downloadURL": "https://github.com/ganeshmshetty/openclip-extensions/releases/download/com.openclip.speakselection@1.1.0/SpeakSelection.openclipext.zip",
+      "downloadURL": "https://github.com/ganeshmshetty/openclip-extensions/releases/download/com.openclip.speakselection@1.1.1/SpeakSelection.openclipext.zip",
       "iconURL": "https://cdn.jsdelivr.net/gh/ganeshmshetty/openclip-extensions@main/published/icons/com.openclip.speakselection.svg",
-      "publishedAt": "2026-09-24T23:46:29+05:30",
-      "addedAt": "2026-08-20T22:20:25+05:30"
+      "publishedAt": "2026-12-23T19:36:24+05:30",
+      "addedAt": "2026-08-20T22:20:25+05:30",
+      "minOpenClipVersion": "1.13.0"
     },
     {
       "id": "com.openclip.splitcommas",
@@ -1580,12 +1701,13 @@
       "description": "Split a comma-separated list into separate lines.",
       "author": "OpenClip Team",
       "icon": "icon.svg",
-      "version": "1.1.0",
+      "version": "1.1.1",
       "downloadCount": 120,
-      "downloadURL": "https://github.com/ganeshmshetty/openclip-extensions/releases/download/com.openclip.splitcommas@1.1.0/SplitCommas.openclipext.zip",
+      "downloadURL": "https://github.com/ganeshmshetty/openclip-extensions/releases/download/com.openclip.splitcommas@1.1.1/SplitCommas.openclipext.zip",
       "iconURL": "https://cdn.jsdelivr.net/gh/ganeshmshetty/openclip-extensions@main/published/icons/com.openclip.splitcommas.svg",
-      "publishedAt": "2026-09-24T23:46:29+05:30",
-      "addedAt": "2026-08-20T22:07:34+05:30"
+      "publishedAt": "2026-12-23T19:36:24+05:30",
+      "addedAt": "2026-08-20T22:07:34+05:30",
+      "minOpenClipVersion": "1.13.0"
     },
     {
       "id": "com.openclip.squarebrackets",
@@ -1593,12 +1715,13 @@
       "description": "Wrap selected text in square brackets.",
       "author": "OpenClip Team",
       "icon": "icon.svg",
-      "version": "1.1.0",
+      "version": "1.1.1",
       "downloadCount": 117,
-      "downloadURL": "https://github.com/ganeshmshetty/openclip-extensions/releases/download/com.openclip.squarebrackets@1.1.0/SquareBrackets.openclipext.zip",
+      "downloadURL": "https://github.com/ganeshmshetty/openclip-extensions/releases/download/com.openclip.squarebrackets@1.1.1/SquareBrackets.openclipext.zip",
       "iconURL": "https://cdn.jsdelivr.net/gh/ganeshmshetty/openclip-extensions@main/published/icons/com.openclip.squarebrackets.svg",
-      "publishedAt": "2026-09-24T23:46:29+05:30",
-      "addedAt": "2026-08-20T22:11:59+05:30"
+      "publishedAt": "2026-12-23T19:36:24+05:30",
+      "addedAt": "2026-08-20T22:11:59+05:30",
+      "minOpenClipVersion": "1.13.0"
     },
     {
       "id": "com.openclip.stackclipboard",
@@ -1606,12 +1729,13 @@
       "description": "Stack selected text onto your clipboard. Right-click or Shift-click to stack on top.",
       "author": "OpenClip Team",
       "icon": "icon.svg",
-      "version": "1.1.0",
+      "version": "1.1.1",
       "downloadCount": 151,
-      "downloadURL": "https://github.com/ganeshmshetty/openclip-extensions/releases/download/com.openclip.stackclipboard@1.1.0/StackClipboard.openclipext.zip",
+      "downloadURL": "https://github.com/ganeshmshetty/openclip-extensions/releases/download/com.openclip.stackclipboard@1.1.1/StackClipboard.openclipext.zip",
       "iconURL": "https://cdn.jsdelivr.net/gh/ganeshmshetty/openclip-extensions@main/published/icons/com.openclip.stackclipboard.svg",
-      "publishedAt": "2026-09-24T23:46:29+05:30",
-      "addedAt": "2026-09-06T01:11:00+05:30"
+      "publishedAt": "2026-12-23T19:36:24+05:30",
+      "addedAt": "2026-09-06T01:11:00+05:30",
+      "minOpenClipVersion": "1.13.0"
     },
     {
       "id": "com.openclip.stackoverflow",
@@ -1619,12 +1743,13 @@
       "description": "Search Stack Overflow for the selected code or error message.",
       "author": "OpenClip Team",
       "icon": "icon.svg",
-      "version": "1.1.0",
+      "version": "1.1.1",
       "downloadCount": 30,
-      "downloadURL": "https://github.com/ganeshmshetty/openclip-extensions/releases/download/com.openclip.stackoverflow@1.1.0/StackOverflow.openclipext.zip",
+      "downloadURL": "https://github.com/ganeshmshetty/openclip-extensions/releases/download/com.openclip.stackoverflow@1.1.1/StackOverflow.openclipext.zip",
       "iconURL": "https://cdn.jsdelivr.net/gh/ganeshmshetty/openclip-extensions@main/published/icons/com.openclip.stackoverflow.svg",
-      "publishedAt": "2026-09-24T23:46:29+05:30",
-      "addedAt": "2026-08-20T22:24:26+05:30"
+      "publishedAt": "2026-12-23T19:36:24+05:30",
+      "addedAt": "2026-08-20T22:24:26+05:30",
+      "minOpenClipVersion": "1.13.0"
     },
     {
       "id": "com.openclip.strikethrough",
@@ -1632,12 +1757,13 @@
       "description": "Toggle strikethrough formatting in rich text editors.",
       "author": "OpenClip Team",
       "icon": "strikethrough",
-      "version": "1.2.1",
+      "version": "1.2.2",
       "downloadCount": 177,
-      "downloadURL": "https://github.com/ganeshmshetty/openclip-extensions/releases/download/com.openclip.strikethrough@1.2.1/Strikethrough.openclipext.zip",
+      "downloadURL": "https://github.com/ganeshmshetty/openclip-extensions/releases/download/com.openclip.strikethrough@1.2.2/Strikethrough.openclipext.zip",
       "iconURL": "https://cdn.jsdelivr.net/gh/ganeshmshetty/openclip-extensions@main/published/icons/com.openclip.strikethrough.svg",
-      "publishedAt": "2026-11-16T12:30:14+05:30",
-      "addedAt": "2026-08-21T21:29:28+05:30"
+      "publishedAt": "2026-12-23T19:36:24+05:30",
+      "addedAt": "2026-08-21T21:29:28+05:30",
+      "minOpenClipVersion": "1.13.0"
     },
     {
       "id": "com.openclip.tasklines",
@@ -1645,12 +1771,13 @@
       "description": "Prefix each line with a Markdown task checkbox.",
       "author": "OpenClip Team",
       "icon": "icon.svg",
-      "version": "1.1.0",
+      "version": "1.1.1",
       "downloadCount": 131,
-      "downloadURL": "https://github.com/ganeshmshetty/openclip-extensions/releases/download/com.openclip.tasklines@1.1.0/TaskLines.openclipext.zip",
+      "downloadURL": "https://github.com/ganeshmshetty/openclip-extensions/releases/download/com.openclip.tasklines@1.1.1/TaskLines.openclipext.zip",
       "iconURL": "https://cdn.jsdelivr.net/gh/ganeshmshetty/openclip-extensions@main/published/icons/com.openclip.tasklines.svg",
-      "publishedAt": "2026-09-24T23:46:29+05:30",
-      "addedAt": "2026-08-20T22:07:34+05:30"
+      "publishedAt": "2026-12-23T19:36:24+05:30",
+      "addedAt": "2026-08-20T22:07:34+05:30",
+      "minOpenClipVersion": "1.13.0"
     },
     {
       "id": "com.openclip.textedit",
@@ -1658,12 +1785,13 @@
       "description": "Create a new TextEdit document containing the selected text.",
       "author": "OpenClip Team",
       "icon": "icon.svg",
-      "version": "1.0.1",
+      "version": "1.0.2",
       "downloadCount": 61,
-      "downloadURL": "https://github.com/ganeshmshetty/openclip-extensions/releases/download/com.openclip.textedit@1.0.1/TextEdit.openclipext.zip",
+      "downloadURL": "https://github.com/ganeshmshetty/openclip-extensions/releases/download/com.openclip.textedit@1.0.2/TextEdit.openclipext.zip",
       "iconURL": "https://cdn.jsdelivr.net/gh/ganeshmshetty/openclip-extensions@main/published/icons/com.openclip.textedit.svg",
-      "publishedAt": "2026-10-08T16:12:33+05:30",
-      "addedAt": "2026-10-08T16:12:33+05:30"
+      "publishedAt": "2026-12-23T19:36:24+05:30",
+      "addedAt": "2026-10-08T16:12:33+05:30",
+      "minOpenClipVersion": "1.13.0"
     },
     {
       "id": "com.openclip.things",
@@ -1671,12 +1799,13 @@
       "description": "Quickly add a to-do to Things 3, or right-click to open Quick Entry.",
       "author": "OpenClip Team",
       "icon": "icon.svg",
-      "version": "1.2.0",
+      "version": "1.2.1",
       "downloadCount": 98,
-      "downloadURL": "https://github.com/ganeshmshetty/openclip-extensions/releases/download/com.openclip.things@1.2.0/ThingsThree.openclipext.zip",
+      "downloadURL": "https://github.com/ganeshmshetty/openclip-extensions/releases/download/com.openclip.things@1.2.1/ThingsThree.openclipext.zip",
       "iconURL": "https://cdn.jsdelivr.net/gh/ganeshmshetty/openclip-extensions@main/published/icons/com.openclip.things.svg",
-      "publishedAt": "2026-09-24T23:46:29+05:30",
-      "addedAt": "2026-08-20T22:28:33+05:30"
+      "publishedAt": "2026-12-23T19:36:24+05:30",
+      "addedAt": "2026-08-20T22:28:33+05:30",
+      "minOpenClipVersion": "1.13.0"
     },
     {
       "id": "com.openclip.ticktick",
@@ -1684,12 +1813,13 @@
       "description": "Add the selection to TickTick as a task.",
       "author": "OpenClip Team",
       "icon": "icon.svg",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "downloadCount": 22,
-      "downloadURL": "https://github.com/ganeshmshetty/openclip-extensions/releases/download/com.openclip.ticktick@1.0.0/TickTick.openclipext.zip",
+      "downloadURL": "https://github.com/ganeshmshetty/openclip-extensions/releases/download/com.openclip.ticktick@1.0.1/TickTick.openclipext.zip",
       "iconURL": "https://cdn.jsdelivr.net/gh/ganeshmshetty/openclip-extensions@main/published/icons/com.openclip.ticktick.svg",
-      "publishedAt": "2026-11-23T16:05:37+05:30",
-      "addedAt": "2026-11-23T16:05:37+05:30"
+      "publishedAt": "2026-12-23T19:36:24+05:30",
+      "addedAt": "2026-11-23T16:05:37+05:30",
+      "minOpenClipVersion": "1.13.0"
     },
     {
       "id": "com.openclip.timezone-converter",
@@ -1702,7 +1832,8 @@
       "downloadURL": "https://github.com/ganeshmshetty/openclip-extensions/releases/download/com.openclip.timezone-converter@1.2.0/TimeZoneConverter.openclipext.zip",
       "iconURL": "https://cdn.jsdelivr.net/gh/ganeshmshetty/openclip-extensions@main/published/icons/com.openclip.timezone-converter.svg",
       "publishedAt": "2026-12-22T23:26:22+05:30",
-      "addedAt": "2026-09-11T11:33:18+05:30"
+      "addedAt": "2026-09-11T11:33:18+05:30",
+      "minOpenClipVersion": "1.13.0"
     },
     {
       "id": "com.openclip.timestamp",
@@ -1710,12 +1841,13 @@
       "description": "Paste the current date and time at the cursor.",
       "author": "OpenClip Team",
       "icon": "icon.svg",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "downloadCount": 73,
-      "downloadURL": "https://github.com/ganeshmshetty/openclip-extensions/releases/download/com.openclip.timestamp@1.0.0/Timestamp.openclipext.zip",
+      "downloadURL": "https://github.com/ganeshmshetty/openclip-extensions/releases/download/com.openclip.timestamp@1.0.1/Timestamp.openclipext.zip",
       "iconURL": "https://cdn.jsdelivr.net/gh/ganeshmshetty/openclip-extensions@main/published/icons/com.openclip.timestamp.svg",
-      "publishedAt": "2026-10-08T16:12:15+05:30",
-      "addedAt": "2026-10-08T16:12:15+05:30"
+      "publishedAt": "2026-12-23T19:36:24+05:30",
+      "addedAt": "2026-10-08T16:12:15+05:30",
+      "minOpenClipVersion": "1.13.0"
     },
     {
       "id": "com.tinycast.openclip",
@@ -1723,12 +1855,13 @@
       "description": "Send selected text to Tinycast search palette.",
       "author": "OpenClip Community",
       "icon": "icon.svg",
-      "version": "1.0.1",
+      "version": "1.0.2",
       "downloadCount": 51,
-      "downloadURL": "https://github.com/ganeshmshetty/openclip-extensions/releases/download/com.tinycast.openclip@1.0.1/Tinycast.openclipext.zip",
+      "downloadURL": "https://github.com/ganeshmshetty/openclip-extensions/releases/download/com.tinycast.openclip@1.0.2/Tinycast.openclipext.zip",
       "iconURL": "https://cdn.jsdelivr.net/gh/ganeshmshetty/openclip-extensions@main/published/icons/com.tinycast.openclip.svg",
-      "publishedAt": "2026-11-08T15:33:14+05:30",
-      "addedAt": "2026-11-08T11:14:03+05:30"
+      "publishedAt": "2026-12-23T19:36:24+05:30",
+      "addedAt": "2026-11-08T11:14:03+05:30",
+      "minOpenClipVersion": "1.13.0"
     },
     {
       "id": "com.openclip.titlecase",
@@ -1736,12 +1869,13 @@
       "description": "Capitalize words according to English title conventions.",
       "author": "OpenClip Team",
       "icon": "icon.svg",
-      "version": "1.1.0",
+      "version": "1.1.1",
       "downloadCount": 318,
-      "downloadURL": "https://github.com/ganeshmshetty/openclip-extensions/releases/download/com.openclip.titlecase@1.1.0/TitleCase.openclipext.zip",
+      "downloadURL": "https://github.com/ganeshmshetty/openclip-extensions/releases/download/com.openclip.titlecase@1.1.1/TitleCase.openclipext.zip",
       "iconURL": "https://cdn.jsdelivr.net/gh/ganeshmshetty/openclip-extensions@main/published/icons/com.openclip.titlecase.svg",
-      "publishedAt": "2026-09-24T23:46:29+05:30",
-      "addedAt": "2026-08-20T21:44:44+05:30"
+      "publishedAt": "2026-12-23T19:36:24+05:30",
+      "addedAt": "2026-08-20T21:44:44+05:30",
+      "minOpenClipVersion": "1.13.0"
     },
     {
       "id": "com.openclip.todoist",
@@ -1749,12 +1883,13 @@
       "description": "Add a quick task to Todoist.",
       "author": "OpenClip Team",
       "icon": "icon.svg",
-      "version": "1.1.0",
+      "version": "1.1.1",
       "downloadCount": 63,
-      "downloadURL": "https://github.com/ganeshmshetty/openclip-extensions/releases/download/com.openclip.todoist@1.1.0/TodoistTask.openclipext.zip",
+      "downloadURL": "https://github.com/ganeshmshetty/openclip-extensions/releases/download/com.openclip.todoist@1.1.1/TodoistTask.openclipext.zip",
       "iconURL": "https://cdn.jsdelivr.net/gh/ganeshmshetty/openclip-extensions@main/published/icons/com.openclip.todoist.svg",
-      "publishedAt": "2026-09-24T23:46:29+05:30",
-      "addedAt": "2026-08-20T22:28:33+05:30"
+      "publishedAt": "2026-12-23T19:36:24+05:30",
+      "addedAt": "2026-08-20T22:28:33+05:30",
+      "minOpenClipVersion": "1.13.0"
     },
     {
       "id": "com.openclip.tot",
@@ -1762,12 +1897,13 @@
       "description": "Append the selected text to a chosen dot in Tot.",
       "author": "OpenClip Team",
       "icon": "icon.svg",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "downloadCount": 17,
-      "downloadURL": "https://github.com/ganeshmshetty/openclip-extensions/releases/download/com.openclip.tot@1.0.0/Tot.openclipext.zip",
+      "downloadURL": "https://github.com/ganeshmshetty/openclip-extensions/releases/download/com.openclip.tot@1.0.1/Tot.openclipext.zip",
       "iconURL": "https://cdn.jsdelivr.net/gh/ganeshmshetty/openclip-extensions@main/published/icons/com.openclip.tot.svg",
-      "publishedAt": "2026-10-08T16:11:58+05:30",
-      "addedAt": "2026-10-08T16:11:58+05:30"
+      "publishedAt": "2026-12-23T19:36:24+05:30",
+      "addedAt": "2026-10-08T16:11:58+05:30",
+      "minOpenClipVersion": "1.13.0"
     },
     {
       "id": "com.openclip.trimlines",
@@ -1775,12 +1911,13 @@
       "description": "Strip leading and/or trailing whitespace from every line.",
       "author": "OpenClip Team",
       "icon": "icon.svg",
-      "version": "1.2.0",
+      "version": "1.2.1",
       "downloadCount": 157,
-      "downloadURL": "https://github.com/ganeshmshetty/openclip-extensions/releases/download/com.openclip.trimlines@1.2.0/TrimLines.openclipext.zip",
+      "downloadURL": "https://github.com/ganeshmshetty/openclip-extensions/releases/download/com.openclip.trimlines@1.2.1/TrimLines.openclipext.zip",
       "iconURL": "https://cdn.jsdelivr.net/gh/ganeshmshetty/openclip-extensions@main/published/icons/com.openclip.trimlines.svg",
-      "publishedAt": "2026-10-25T18:11:13+05:30",
-      "addedAt": "2026-08-20T22:07:34+05:30"
+      "publishedAt": "2026-12-23T19:36:24+05:30",
+      "addedAt": "2026-08-20T22:07:34+05:30",
+      "minOpenClipVersion": "1.13.0"
     },
     {
       "id": "com.openclip.urlencode",
@@ -1788,12 +1925,13 @@
       "description": "Percent-encode or decode the selected text.",
       "author": "OpenClip Team",
       "icon": "icon.svg",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "downloadCount": 37,
-      "downloadURL": "https://github.com/ganeshmshetty/openclip-extensions/releases/download/com.openclip.urlencode@1.0.0/URLEncode.openclipext.zip",
+      "downloadURL": "https://github.com/ganeshmshetty/openclip-extensions/releases/download/com.openclip.urlencode@1.0.1/URLEncode.openclipext.zip",
       "iconURL": "https://cdn.jsdelivr.net/gh/ganeshmshetty/openclip-extensions@main/published/icons/com.openclip.urlencode.svg",
-      "publishedAt": "2026-10-08T16:13:06+05:30",
-      "addedAt": "2026-10-08T16:13:06+05:30"
+      "publishedAt": "2026-12-23T19:36:24+05:30",
+      "addedAt": "2026-10-08T16:13:06+05:30",
+      "minOpenClipVersion": "1.13.0"
     },
     {
       "id": "com.openclip.underline",
@@ -1801,12 +1939,13 @@
       "description": "Toggle underline formatting in rich text editors.",
       "author": "OpenClip Team",
       "icon": "underline",
-      "version": "1.2.0",
+      "version": "1.2.1",
       "downloadCount": 156,
-      "downloadURL": "https://github.com/ganeshmshetty/openclip-extensions/releases/download/com.openclip.underline@1.2.0/Underline.openclipext.zip",
+      "downloadURL": "https://github.com/ganeshmshetty/openclip-extensions/releases/download/com.openclip.underline@1.2.1/Underline.openclipext.zip",
       "iconURL": "https://cdn.jsdelivr.net/gh/ganeshmshetty/openclip-extensions@main/published/icons/com.openclip.underline.svg",
-      "publishedAt": "2026-10-03T20:43:55+05:30",
-      "addedAt": "2026-08-21T21:29:28+05:30"
+      "publishedAt": "2026-12-23T19:36:24+05:30",
+      "addedAt": "2026-08-21T21:29:28+05:30",
+      "minOpenClipVersion": "1.13.0"
     },
     {
       "id": "com.openclip.underscore",
@@ -1814,12 +1953,13 @@
       "description": "Replace spaces with underscores, and vice versa.",
       "author": "OpenClip Team",
       "icon": "icon.svg",
-      "version": "1.2.0",
+      "version": "1.2.1",
       "downloadCount": 155,
-      "downloadURL": "https://github.com/ganeshmshetty/openclip-extensions/releases/download/com.openclip.underscore@1.2.0/Underscore.openclipext.zip",
+      "downloadURL": "https://github.com/ganeshmshetty/openclip-extensions/releases/download/com.openclip.underscore@1.2.1/Underscore.openclipext.zip",
       "iconURL": "https://cdn.jsdelivr.net/gh/ganeshmshetty/openclip-extensions@main/published/icons/com.openclip.underscore.svg",
-      "publishedAt": "2026-12-10T16:43:27+05:30",
-      "addedAt": "2026-08-20T21:44:44+05:30"
+      "publishedAt": "2026-12-23T19:36:24+05:30",
+      "addedAt": "2026-08-20T21:44:44+05:30",
+      "minOpenClipVersion": "1.13.0"
     },
     {
       "id": "com.openclip.unixtime",
@@ -1827,12 +1967,13 @@
       "description": "Convert Unix timestamp in seconds or milliseconds to a readable UTC date.",
       "author": "OpenClip Team",
       "icon": "icon.svg",
-      "version": "1.1.0",
+      "version": "1.1.1",
       "downloadCount": 45,
-      "downloadURL": "https://github.com/ganeshmshetty/openclip-extensions/releases/download/com.openclip.unixtime@1.1.0/UnixTime.openclipext.zip",
+      "downloadURL": "https://github.com/ganeshmshetty/openclip-extensions/releases/download/com.openclip.unixtime@1.1.1/UnixTime.openclipext.zip",
       "iconURL": "https://cdn.jsdelivr.net/gh/ganeshmshetty/openclip-extensions@main/published/icons/com.openclip.unixtime.svg",
-      "publishedAt": "2026-10-08T16:18:07+05:30",
-      "addedAt": "2026-10-08T16:18:07+05:30"
+      "publishedAt": "2026-12-23T19:36:24+05:30",
+      "addedAt": "2026-10-08T16:18:07+05:30",
+      "minOpenClipVersion": "1.13.0"
     },
     {
       "id": "com.openclip.unwrapparagraphs",
@@ -1840,12 +1981,13 @@
       "description": "Join hard-wrapped lines into one line per paragraph, keeping paragraph breaks and list items.",
       "author": "OpenClip Team",
       "icon": "icon.svg",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "downloadCount": 46,
-      "downloadURL": "https://github.com/ganeshmshetty/openclip-extensions/releases/download/com.openclip.unwrapparagraphs@1.0.0/UnwrapParagraphs.openclipext.zip",
+      "downloadURL": "https://github.com/ganeshmshetty/openclip-extensions/releases/download/com.openclip.unwrapparagraphs@1.0.1/UnwrapParagraphs.openclipext.zip",
       "iconURL": "https://cdn.jsdelivr.net/gh/ganeshmshetty/openclip-extensions@main/published/icons/com.openclip.unwrapparagraphs.svg",
-      "publishedAt": "2026-10-25T18:10:32+05:30",
-      "addedAt": "2026-10-25T18:10:32+05:30"
+      "publishedAt": "2026-12-23T19:36:24+05:30",
+      "addedAt": "2026-10-25T18:10:32+05:30",
+      "minOpenClipVersion": "1.13.0"
     },
     {
       "id": "com.openclip.upnote",
@@ -1853,12 +1995,13 @@
       "description": "Create a new note in UpNote.",
       "author": "OpenClip Team",
       "icon": "icon.svg",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "downloadCount": 25,
-      "downloadURL": "https://github.com/ganeshmshetty/openclip-extensions/releases/download/com.openclip.upnote@1.0.0/UpNote.openclipext.zip",
+      "downloadURL": "https://github.com/ganeshmshetty/openclip-extensions/releases/download/com.openclip.upnote@1.0.1/UpNote.openclipext.zip",
       "iconURL": "https://cdn.jsdelivr.net/gh/ganeshmshetty/openclip-extensions@main/published/icons/com.openclip.upnote.svg",
-      "publishedAt": "2026-11-15T17:48:53+05:30",
-      "addedAt": "2026-11-15T17:48:53+05:30"
+      "publishedAt": "2026-12-23T19:36:24+05:30",
+      "addedAt": "2026-11-15T17:48:53+05:30",
+      "minOpenClipVersion": "1.13.0"
     },
     {
       "id": "com.openclip.uppercase",
@@ -1866,12 +2009,13 @@
       "description": "Convert selected text to uppercase.",
       "author": "OpenClip Team",
       "icon": "icon.svg",
-      "version": "1.1.0",
+      "version": "1.1.1",
       "downloadCount": 372,
-      "downloadURL": "https://github.com/ganeshmshetty/openclip-extensions/releases/download/com.openclip.uppercase@1.1.0/Uppercase.openclipext.zip",
+      "downloadURL": "https://github.com/ganeshmshetty/openclip-extensions/releases/download/com.openclip.uppercase@1.1.1/Uppercase.openclipext.zip",
       "iconURL": "https://cdn.jsdelivr.net/gh/ganeshmshetty/openclip-extensions@main/published/icons/com.openclip.uppercase.svg",
-      "publishedAt": "2026-09-24T23:46:29+05:30",
-      "addedAt": "2026-08-20T21:44:44+05:30"
+      "publishedAt": "2026-12-23T19:36:24+05:30",
+      "addedAt": "2026-08-20T21:44:44+05:30",
+      "minOpenClipVersion": "1.13.0"
     },
     {
       "id": "com.openclip.viewtext",
@@ -1879,12 +2023,13 @@
       "description": "View the selected text in a result card.",
       "author": "OpenClip Team",
       "icon": "icon.svg",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "downloadCount": 67,
-      "downloadURL": "https://github.com/ganeshmshetty/openclip-extensions/releases/download/com.openclip.viewtext@1.0.0/ViewText.openclipext.zip",
+      "downloadURL": "https://github.com/ganeshmshetty/openclip-extensions/releases/download/com.openclip.viewtext@1.0.1/ViewText.openclipext.zip",
       "iconURL": "https://cdn.jsdelivr.net/gh/ganeshmshetty/openclip-extensions@main/published/icons/com.openclip.viewtext.svg",
-      "publishedAt": "2026-10-10T22:36:38+05:30",
-      "addedAt": "2026-10-10T22:36:38+05:30"
+      "publishedAt": "2026-12-23T19:36:24+05:30",
+      "addedAt": "2026-10-10T22:36:38+05:30",
+      "minOpenClipVersion": "1.13.0"
     },
     {
       "id": "com.openclip.waybackmachine",
@@ -1892,12 +2037,13 @@
       "description": "View historical web archives on the Wayback Machine.",
       "author": "OpenClip Team",
       "icon": "icon.svg",
-      "version": "1.1.0",
+      "version": "1.1.1",
       "downloadCount": 104,
-      "downloadURL": "https://github.com/ganeshmshetty/openclip-extensions/releases/download/com.openclip.waybackmachine@1.1.0/WaybackMachine.openclipext.zip",
+      "downloadURL": "https://github.com/ganeshmshetty/openclip-extensions/releases/download/com.openclip.waybackmachine@1.1.1/WaybackMachine.openclipext.zip",
       "iconURL": "https://cdn.jsdelivr.net/gh/ganeshmshetty/openclip-extensions@main/published/icons/com.openclip.waybackmachine.svg",
-      "publishedAt": "2026-09-24T23:46:29+05:30",
-      "addedAt": "2026-08-20T22:24:26+05:30"
+      "publishedAt": "2026-12-23T19:36:24+05:30",
+      "addedAt": "2026-08-20T22:24:26+05:30",
+      "minOpenClipVersion": "1.13.0"
     },
     {
       "id": "com.openclip.wikipedia",
@@ -1905,12 +2051,13 @@
       "description": "Look up the selected text on Wikipedia.",
       "author": "OpenClip Team",
       "icon": "book",
-      "version": "1.1.0",
+      "version": "1.1.1",
       "downloadCount": 252,
-      "downloadURL": "https://github.com/ganeshmshetty/openclip-extensions/releases/download/com.openclip.wikipedia@1.1.0/WikipediaSearch.openclipext.zip",
+      "downloadURL": "https://github.com/ganeshmshetty/openclip-extensions/releases/download/com.openclip.wikipedia@1.1.1/WikipediaSearch.openclipext.zip",
       "iconURL": "https://cdn.jsdelivr.net/gh/ganeshmshetty/openclip-extensions@main/published/icons/com.openclip.wikipedia.svg",
-      "publishedAt": "2026-09-24T23:46:29+05:30",
-      "addedAt": "2026-08-05T22:25:01+05:30"
+      "publishedAt": "2026-12-23T19:36:24+05:30",
+      "addedAt": "2026-08-05T22:25:01+05:30",
+      "minOpenClipVersion": "1.13.0"
     },
     {
       "id": "com.openclip.wolframalpha",
@@ -1918,12 +2065,13 @@
       "description": "Computational knowledge engine queries on Wolfram Alpha.",
       "author": "OpenClip Team",
       "icon": "icon.svg",
-      "version": "1.1.0",
+      "version": "1.1.1",
       "downloadCount": 59,
-      "downloadURL": "https://github.com/ganeshmshetty/openclip-extensions/releases/download/com.openclip.wolframalpha@1.1.0/WolframAlpha.openclipext.zip",
+      "downloadURL": "https://github.com/ganeshmshetty/openclip-extensions/releases/download/com.openclip.wolframalpha@1.1.1/WolframAlpha.openclipext.zip",
       "iconURL": "https://cdn.jsdelivr.net/gh/ganeshmshetty/openclip-extensions@main/published/icons/com.openclip.wolframalpha.svg",
-      "publishedAt": "2026-09-24T23:46:29+05:30",
-      "addedAt": "2026-08-20T22:24:26+05:30"
+      "publishedAt": "2026-12-23T19:36:24+05:30",
+      "addedAt": "2026-08-20T22:24:26+05:30",
+      "minOpenClipVersion": "1.13.0"
     },
     {
       "id": "com.openclip.wordcount",
@@ -1931,12 +2079,13 @@
       "description": "Count the words in the selected text.",
       "author": "OpenClip Team",
       "icon": "text.alignleft",
-      "version": "1.2.0",
+      "version": "1.2.1",
       "downloadCount": 700,
-      "downloadURL": "https://github.com/ganeshmshetty/openclip-extensions/releases/download/com.openclip.wordcount@1.2.0/WordCount.openclipext.zip",
+      "downloadURL": "https://github.com/ganeshmshetty/openclip-extensions/releases/download/com.openclip.wordcount@1.2.1/WordCount.openclipext.zip",
       "iconURL": "https://cdn.jsdelivr.net/gh/ganeshmshetty/openclip-extensions@main/published/icons/com.openclip.wordcount.svg",
-      "publishedAt": "2026-09-24T23:46:29+05:30",
-      "addedAt": "2026-08-05T22:25:01+05:30"
+      "publishedAt": "2026-12-23T19:36:24+05:30",
+      "addedAt": "2026-08-05T22:25:01+05:30",
+      "minOpenClipVersion": "1.13.0"
     },
     {
       "id": "com.openclip.youtube-thumbnail",
@@ -1944,12 +2093,13 @@
       "description": "Download the full-resolution thumbnail image of a selected YouTube video link.",
       "author": "OpenClip Team",
       "icon": "icon.svg",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "downloadCount": 44,
-      "downloadURL": "https://github.com/ganeshmshetty/openclip-extensions/releases/download/com.openclip.youtube-thumbnail@1.0.0/YouTubeThumbnail.openclipext.zip",
+      "downloadURL": "https://github.com/ganeshmshetty/openclip-extensions/releases/download/com.openclip.youtube-thumbnail@1.0.1/YouTubeThumbnail.openclipext.zip",
       "iconURL": "https://cdn.jsdelivr.net/gh/ganeshmshetty/openclip-extensions@main/published/icons/com.openclip.youtube-thumbnail.svg",
-      "publishedAt": "2026-10-08T17:24:15+05:30",
-      "addedAt": "2026-10-08T15:56:28+05:30"
+      "publishedAt": "2026-12-23T19:36:24+05:30",
+      "addedAt": "2026-10-08T15:56:28+05:30",
+      "minOpenClipVersion": "1.13.0"
     },
     {
       "id": "com.openclip.zapier",
@@ -1957,12 +2107,13 @@
       "description": "Send selected text directly to automated Zapier workflows and webhooks.",
       "author": "OpenClip Community",
       "icon": "icon.svg",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "downloadCount": 14,
-      "downloadURL": "https://github.com/ganeshmshetty/openclip-extensions/releases/download/com.openclip.zapier@1.0.0/Zapier.openclipext.zip",
+      "downloadURL": "https://github.com/ganeshmshetty/openclip-extensions/releases/download/com.openclip.zapier@1.0.1/Zapier.openclipext.zip",
       "iconURL": "https://cdn.jsdelivr.net/gh/ganeshmshetty/openclip-extensions@main/published/icons/com.openclip.zapier.svg",
-      "publishedAt": "2026-10-08T16:02:55+05:30",
-      "addedAt": "2026-10-08T16:02:55+05:30"
+      "publishedAt": "2026-12-23T19:36:24+05:30",
+      "addedAt": "2026-10-08T16:02:55+05:30",
+      "minOpenClipVersion": "1.13.0"
     }
   ]
 }
