@@ -1,0 +1,72 @@
+{
+  "identifier": "com.krk.sendtoopentodo",
+  "name": {
+    "en": "Send to OpenTodo",
+    "zh-Hans": "发送到 OpenTodo",
+    "zh-Hant": "傳送到 OpenTodo",
+    "fr": "Envoyer vers OpenTodo",
+    "ja": "OpenTodo に送信"
+  },
+  "description": {
+    "en": "Add the selected text as a task in your OpenTodo Inbox. First line is the title, the rest the note.",
+    "zh-Hans": "将所选文本添加为 OpenTodo 收件箱中的任务。第一行为标题，其余为备注。",
+    "zh-Hant": "將選取的文字新增為 OpenTodo 收件匣中的任務。第一行為標題，其餘為備註。",
+    "fr": "Ajoute le texte sélectionné comme tâche dans la boîte OpenTodo. 1re ligne : titre, le reste : note.",
+    "ja": "選択したテキストを OpenTodo の受信箱にタスクとして追加します。1行目がタイトル、残りがメモ。"
+  },
+  "version": "1.0.0",
+  "releaseNotes": "First release: send the selection to a self-hosted OpenTodo Inbox.",
+  "minOpenClipVersion": "1.1.0",
+  "author": "krk",
+  "keywords": ["opentodo", "todo", "task", "inbox", "self-hosted"],
+  "options": [
+    {
+      "identifier": "server",
+      "label": {
+        "en": "Server URL (e.g. http://localhost:8080)",
+        "zh-Hans": "服务器地址（例如 http://localhost:8080）",
+        "zh-Hant": "伺服器位址（例如 http://localhost:8080）",
+        "fr": "URL du serveur (ex. http://localhost:8080)",
+        "ja": "サーバー URL（例: http://localhost:8080）"
+      },
+      "type": "string"
+    },
+    {
+      "identifier": "token",
+      "label": {
+        "en": "API Token",
+        "zh-Hans": "API 令牌",
+        "zh-Hant": "API 權杖",
+        "fr": "Jeton d'API",
+        "ja": "API トークン"
+      },
+      "type": "secret"
+    }
+  ],
+  "action": {
+    "id": "send",
+    "title": {
+      "en": "Send to OpenTodo",
+      "zh-Hans": "发送到 OpenTodo",
+      "zh-Hant": "傳送到 OpenTodo",
+      "fr": "Envoyer vers OpenTodo",
+      "ja": "OpenTodo に送信"
+    },
+    "icon": "symbol(checklist)",
+    "type": "shell",
+    "script": "send.sh",
+    "output": "none",
+    "loading": true,
+    "loadingMessage": {
+      "en": "Sending to OpenTodo…",
+      "zh-Hans": "正在发送到 OpenTodo…",
+      "zh-Hant": "正在傳送到 OpenTodo…",
+      "fr": "Envoi vers OpenTodo…",
+      "ja": "OpenTodo に送信中…"
+    },
+    "keywords": ["opentodo", "todo", "task", "inbox", "任务", "任務", "tâche", "タスク"],
+    "requirements": {
+      "requiredOptions": ["server", "token"]
+    }
+  }
+}
