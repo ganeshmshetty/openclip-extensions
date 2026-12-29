@@ -1,0 +1,21 @@
+{
+  "identifier": "com.krk.openineditor",
+  "name": "Open in Editor",
+  "description": "Open the selected file or folder path in your code editor.",
+  "version": "1.0.0",
+  "releaseNotes": "First release.",
+  "minOpenClipVersion": "1.9.0",
+  "keywords": ["editor", "path", "zed", "vscode", "sublime"],
+  "options": [
+    { "identifier": "editor", "label": "Editor path", "type": "string", "default": "/Applications/Zed.app" },
+    { "identifier": "window", "label": "Window", "type": "multiple", "values": ["new", "reuse"], "default": "new" }
+  ],
+  "action": {
+    "title": "Open in Editor",
+    "icon": "symbol(arrow.up.forward.square)",
+    "type": "script",
+    "script": "open.sh",
+    "output": "none",
+    "requirements": { "content": ["path"] }
+  }
+}
