@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T19:50:18Z",
+  "updatedAt": "2026-12-30T20:00:46Z",
   "extensions": [
     {
       "id": "com.openclip.alternatingcase",
@@ -319,7 +319,7 @@
       "downloadCount": 141,
       "downloadURL": "https://github.com/ganeshmshetty/openclip-extensions/releases/download/com.openclip.colorpeek@1.0.2/ColorPeek.openclipext.zip",
       "iconURL": "https://cdn.jsdelivr.net/gh/ganeshmshetty/openclip-extensions@main/published/icons/com.openclip.colorpeek.svg",
-      "publishedAt": "2026-12-23T19:36:24+05:30",
+      "publishedAt": "2026-12-31T01:30:07+05:30",
       "addedAt": "2026-11-15T21:45:21+05:30",
       "minOpenClipVersion": "1.13.0"
     },
