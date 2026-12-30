@@ -9,6 +9,8 @@ on:
 
 permissions:
   contents: write
+  pages: write
+  id-token: write
 
 concurrency:
   group: extensions-stats
@@ -137,3 +139,28 @@ jobs:
               exit 1
             fi
           fi
+
+      - name: Build store catalog
+        run: node scripts/build-store.mjs
+
+      - name: Configure GitHub Pages
+        uses: actions/configure-pages@v5
+
+      - name: Upload store artifact
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: store
+
+  deploy-store:
+    needs: stats
+    runs-on: ubuntu-latest
+    concurrency:
+      group: extensions-store-pages
+      cancel-in-progress: false
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Deploy store to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4

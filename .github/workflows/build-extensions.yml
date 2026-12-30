@@ -8,11 +8,16 @@ on:
     branches: [main]
     paths:
       - 'raw/**'
+      - 'published/featured.json'
+      - 'published/extension-stats.json'
+      - 'scripts/build-store.mjs'
       - '.github/workflows/build-extensions.yml'
   workflow_dispatch:
 
 permissions:
   contents: write
+  pages: write
+  id-token: write
 
 concurrency:
   group: extensions-build
@@ -289,6 +294,17 @@ jobs:
             fi
           fi
 
+      - name: Build store catalog
+        run: node scripts/build-store.mjs
+
+      - name: Configure GitHub Pages
+        uses: actions/configure-pages@v5
+
+      - name: Upload store artifact
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: store
+
       - name: Trigger web store sync
         continue-on-error: true
         env:
@@ -303,3 +319,17 @@ jobs:
             -H "Accept: application/vnd.github+json" \
             "repos/ganeshmshetty/openclip-web/dispatches" \
             -f event_type=extensions-published
+
+  deploy-store:
+    needs: build
+    runs-on: ubuntu-latest
+    concurrency:
+      group: extensions-store-pages
+      cancel-in-progress: false
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Deploy store to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4

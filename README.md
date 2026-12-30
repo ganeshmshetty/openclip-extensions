@@ -116,7 +116,12 @@ Use the repository scripts under `scripts/` to create, test, and validate extens
 
 # Verify entire catalog
 ./scripts/validate.sh --all
+
+# Generate the in-app store artifacts (store/catalog.json + store/details/)
+node scripts/build-store.mjs
 ```
+
+See [docs/store-catalog.md](docs/store-catalog.md) for the store catalog schema, field sources, and Pages deploy workflow.
 
 ---
 
