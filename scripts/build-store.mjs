@@ -101,11 +101,18 @@ function resolveText(val, enLocale) {
   return '';
 }
 
-function determineActionType(manifest) {
-  const action = manifest.action;
-  const actions = manifest.actions;
+function manifestActions(manifest) {
+  if (Array.isArray(manifest.actions) && manifest.actions.length > 0) return manifest.actions;
+  return manifest.action ? [manifest.action] : [];
+}
 
-  if (action?.type) {
+function determineActionType(manifest) {
+  const actions = manifestActions(manifest);
+  if (actions.length > 1) return 'Action Group';
+  const action = actions[0];
+  if (!action) return 'Native Action';
+
+  if (action.type) {
     switch (String(action.type).toLowerCase()) {
       case 'javascript':
         return 'JavaScript';
@@ -128,15 +135,14 @@ function determineActionType(manifest) {
     }
   }
 
-  if (action?.url) return 'URL Template';
-  if (typeof action?.script === 'string') {
+  if (action.url) return 'URL Template';
+  if (typeof action.script === 'string') {
     if (action.script.endsWith('.js')) return 'JavaScript';
     if (action.script.endsWith('.sh') || action.script.endsWith('.zsh')) return 'Shell Script';
     if (action.script.endsWith('.applescript') || action.script.endsWith('.scpt')) return 'AppleScript';
     if (action.script.endsWith('.py')) return 'Python Script';
   }
-  if (actions && Array.isArray(actions)) return 'Action Group';
-  if (action?.keyCodes || action?.keyEquivalent) return 'Keypress Simulation';
+  if (action.keyCodes || action.keyEquivalent) return 'Keypress Simulation';
 
   return 'Native Action';
 }
@@ -296,10 +302,12 @@ function resolveDetailsFields(pkg) {
     : [];
 
   const actionType = determineActionType(manifest);
+  const actions = manifestActions(manifest);
 
   const subActions = [];
-  if (manifest.action?.type === 'group' && Array.isArray(manifest.action.subActions)) {
-    for (const sa of manifest.action.subActions) {
+  const groupAction = actions.find((action) => action?.type === 'group');
+  if (groupAction && Array.isArray(groupAction.subActions)) {
+    for (const sa of groupAction.subActions) {
       subActions.push({
         id: sa.id,
         title: resolveText(sa.title, enLocale) || sa.id || 'Action',
@@ -307,8 +315,8 @@ function resolveDetailsFields(pkg) {
         icon: sa.icon,
       });
     }
-  } else if (Array.isArray(manifest.actions)) {
-    for (const sa of manifest.actions) {
+  } else if (actions.length > 1) {
+    for (const sa of actions) {
       subActions.push({
         id: sa.identifier || sa.id,
         title: resolveText(sa.title, enLocale) || sa.identifier || 'Action',
@@ -318,7 +326,7 @@ function resolveDetailsFields(pkg) {
     }
   }
 
-  const requirements = manifest.requirements || manifest.action?.requirements;
+  const requirements = manifest.requirements || actions[0]?.requirements;
 
   const readmePath = path.join(dir, 'README.md');
   let hasAuthoredReadme = false;
