@@ -93,7 +93,9 @@ jobs:
               # Only upload if the release does not already have the zip asset attached.
               # Clobbering an existing asset deletes it and resets GitHub's download counter to 0.
               if gh release view "$tag" --json assets --jq '.assets[] | select(.name == "'"$pkg_name.zip"'") | .name' 2>/dev/null | grep -q "$pkg_name.zip"; then
-                echo "Release $tag already has $pkg_name.zip; skipping upload to preserve download counts."
+                echo "Release $tag already has $pkg_name.zip; syncing published copy from the release asset."
+                gh release download "$tag" --repo "$GITHUB_REPOSITORY" --pattern "$pkg_name.zip" --dir "$ROOT/published" --clobber
+                CHANGED_ZIPS="$CHANGED_ZIPS published/$pkg_name.zip"
                 continue
               fi
               echo "Release $tag missing asset; uploading $pkg_name.zip."
