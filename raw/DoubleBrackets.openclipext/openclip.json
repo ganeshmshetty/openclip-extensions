@@ -1,0 +1,61 @@
+{
+  "identifier": "com.lifein.doublebrackets",
+  "name": {
+    "en": "Double Brackets",
+    "zh-Hans": "双括号",
+    "zh-Hant": "雙括號",
+    "ja": "二重角括弧",
+    "fr": "Doubles crochets"
+  },
+  "version": "1.0.0",
+  "releaseNotes": "Initial release: wrap the selection in [[ ]], with optional whitespace trimming and unwrap toggle.",
+  "minOpenClipVersion": "1.1.0",
+  "author": "lifein",
+  "description": {
+    "en": "Wrap selected text in double brackets [[ ]]. Great for wiki links in Obsidian, Logseq and Roam.",
+    "zh-Hans": "用双括号 [[ ]] 包裹选中文字，适合 Obsidian、Logseq、Roam 的 wiki 链接。",
+    "zh-Hant": "用雙括號 [[ ]] 包裹選取文字，適合 Obsidian、Logseq、Roam 的 wiki 連結。",
+    "ja": "選択したテキストを二重角括弧 [[ ]] で囲みます。",
+    "fr": "Entoure le texte sélectionné de doubles crochets [[ ]]."
+  },
+  "options": [
+    {
+      "identifier": "trim",
+      "label": {
+        "en": "Trim surrounding whitespace",
+        "zh-Hans": "自动去除首尾空白",
+        "zh-Hant": "自動去除首尾空白",
+        "ja": "前後の空白を削除",
+        "fr": "Supprimer les espaces autour"
+      },
+      "type": "boolean",
+      "default": "true"
+    },
+    {
+      "identifier": "toggle",
+      "label": {
+        "en": "Unwrap when already [[ wrapped ]]",
+        "zh-Hans": "已是 [[ ]] 时改为取消",
+        "zh-Hant": "已是 [[ ]] 時改為取消",
+        "ja": "既に [[ ]] なら解除",
+        "fr": "Retirer si déjà [[ encadré ]]"
+      },
+      "type": "boolean",
+      "default": "true"
+    }
+  ],
+  "action": {
+    "title": {
+      "en": "Double Brackets",
+      "zh-Hans": "双括号",
+      "zh-Hant": "雙括號",
+      "ja": "二重角括弧",
+      "fr": "Doubles crochets"
+    },
+    "icon": "icon.svg",
+    "type": "javascript",
+    "script": "main.js",
+    "output": "text",
+    "result": "paste-or-copy"
+  }
+}
