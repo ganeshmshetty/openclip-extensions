@@ -1,6 +1,6 @@
 # Leafy
 
-Adds a **Leafy** button to the popup bar for [Leafy](https://leafyapp.uk), a
+Adds a **Leafy** button to the popup bar for [Leafy](https://getleafyapp.com), a
 vocabulary app for macOS.
 
 Select a word anywhere on your Mac, open the Leafy menu, and you get:
@@ -30,12 +30,12 @@ based on.
 
 ## Requirements
 
-Leafy must be installed. Free while in beta, macOS 14 or later. Download it from
-[leafyapp.uk](https://leafyapp.uk).
+Leafy must be installed. 12 look-ups a day are free, with a free account. It needs
+macOS 14 or later on Apple silicon. Download it from [getleafyapp.com](https://getleafyapp.com).
 
 Leafy has a selection bar of its own. If you leave it on, two floating bars appear
 when you select text. Turn Leafy's off under Settings › Selection toolbar › Show toolbar.
 
 ## Author
 
-Jtobin, <https://leafyapp.uk>
+Jtobin, <https://getleafyapp.com>
