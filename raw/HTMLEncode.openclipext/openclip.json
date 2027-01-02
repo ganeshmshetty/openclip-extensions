@@ -1,7 +1,7 @@
 {
   "identifier": "com.openclip.htmlencode",
   "name": "%name%",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "minOpenClipVersion": "1.13.0",
   "author": "OpenClip Team",
   "description": "%description%",
@@ -31,5 +31,5 @@
       }
     ]
   },
-  "releaseNotes": "Localize strings with shared locale files."
+  "releaseNotes": "Fix decoding hexadecimal HTML entities."
 }
