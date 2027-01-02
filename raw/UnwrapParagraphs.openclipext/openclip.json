@@ -1,7 +1,7 @@
 {
   "identifier": "com.openclip.unwrapparagraphs",
   "name": "%name%",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "minOpenClipVersion": "1.13.0",
   "author": "OpenClip Team",
   "description": "%description%",
@@ -15,5 +15,5 @@
       "regex": "\\S[^\\S\\r\\n]*\\r?\\n[^\\S\\r\\n]*\\S"
     }
   },
-  "releaseNotes": "Localize strings with shared locale files."
+  "releaseNotes": "Join hyphenated word wraps while preserving printed hyphens and paragraph breaks."
 }

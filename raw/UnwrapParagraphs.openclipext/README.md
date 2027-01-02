@@ -9,6 +9,8 @@ Fix text that was copied from a PDF, an email or a terminal with a line break at
 
 Unlike Remove Line Breaks, which flattens everything into a single line, this keeps the document's structure.
 
+A hyphen at the end of a line is kept, including one added only to split a word (`infor-mation`), so check those. Before common English and German suspended-hyphen words such as `and`, `or`, `to`, `und`, or `oder`, a space is added (`pre- and post-war`; suspended hyphens in other languages or phrases split across extra line breaks are not detected automatically). A discretionary soft hyphen at a word wrap is removed.
+
 ## Requirements
 
-- OpenClip 1.1.0 or later.
+- OpenClip 1.13.0 or later.
